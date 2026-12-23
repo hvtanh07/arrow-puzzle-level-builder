@@ -379,19 +379,26 @@ npm run build
 
 ## 12. Premade Level Progression & Intentional Design Decisions
 
-Levels 1-10 were redesigned for the passenger mechanic (2026-12): boards are lower than they are wide (7-9 columns × 5-7 rows) to leave room for the passenger canvas and the rail, most trains face outward, and untangling is light. The puzzle moves to reading the passenger colors and picking which train to send. "Random win" is the share of random plays (any free train, any order) that finish without getting stuck.
+Levels 1-10 were redesigned for the passenger mechanic (2026-12) and redone the same day after review:
 
-| Level | Name | Grid | Trains | Random win | Design focus |
+- **Full, symmetric boards.** From level 2 on, trains fill every cell of the board, and the left half mirrors the right half. Trains bend (L, U and hook shapes) and nest inside each other, like levels 12-40. Level 1 is two mirrored U-shaped trains.
+- **Lower than wide.** 6-10 columns × 3-7 rows, to leave room for the passenger canvas and the rail.
+- **Bigger passenger canvas.** At least 20 columns (20-24) and 3-10 rows, with a mirror-symmetric pattern (vertical stripes, blocks or bands).
+- **Capacity is set per train** (`capacity`), roughly 2-3 passengers per car, so the totals fill the canvas exactly. Levels 1-5 give mirrored trains the same color; levels 6-10 color each train on its own to raise difficulty.
+
+"Random win" is the share of random plays (any free train, any order) that finish without getting stuck.
+
+| Level | Name | Grid | Trains | Passengers | Random win |
 |---|---|---|---|---|---|
-| 1 | First Ride | 7×5 | 2 | 100% | Tap a train, watch it pick up its color. Red row in front, blue behind. |
-| 2 | Pick a Color | 7×5 | 3 | 100% | Blue is blocked by yellow; the front row asks for yellow and green. |
-| 3 | Wait Your Turn | 8×5 | 4 | 100% | Red is blocked by green; red passengers sit in the back rows. |
-| 4 | Clear the Way | 8×6 | 5 | 100% | One train (red) frees two others. |
-| 5 | Mind the Slots | 8×6 | 6 | ~80% | First level where a bad order can fill the rail. |
-| 6 | Two Doors | 9×6 | 7 | ~75% | The long pink train blocks three others. |
-| 7 | Crossing Yard | 9×6 | 8 | ~90% | One long chain (red → pink → green → red → orange) inside an easy board. |
-| 8 | Side Tracks | 9×7 | 9 | ~60% | Blue column on the right gates four trains. |
-| 9 | Rush Hour | 9×7 | 10 | ~50% | Six free trains: the choice is all about colors. |
-| 10 | Grand Station | 9×7 | 11 | ~50% | Three short chains; front rows mix colors. |
+| 1 | First Ride | 6×3 | 2 | 20×3 | 100% |
+| 2 | Pick a Color | 6×5 | 6 | 20×4 | 100% |
+| 3 | Wait Your Turn | 8×5 | 8 | 20×5 | 100% |
+| 4 | Clear the Way | 8×6 | 10 | 20×6 | 100% |
+| 5 | Mind the Slots | 8×6 | 10 | 20×7 | ~100% |
+| 6 | Two Doors | 10×6 | 10 | 20×8 | ~80% |
+| 7 | Crossing Yard | 10×6 | 12 | 20×9 | ~70% |
+| 8 | Side Tracks | 10×7 | 12 | 22×9 | ~65% |
+| 9 | Rush Hour | 10×7 | 12 | 22×10 | ~55% |
+| 10 | Grand Station | 10×7 | 14 | 24×10 | ~50% |
 
 Levels 11-40 are unchanged and have no passenger data yet: Play Test generates their passengers automatically.
