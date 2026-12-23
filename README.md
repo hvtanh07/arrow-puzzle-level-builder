@@ -299,10 +299,10 @@ Authentic casual mobile game UI featuring:
     - `computePolylineLengths(track)`: Computes cumulative arc lengths along the polyline.
     - `slicePolyline(track, cumLengths, sStart, sEnd)`: Slices the moving window $[s, s + L]$ of the arrow, preserving all intermediate corner vertices between tail and head.
   - Overflows smoothly outside the game board (`style={{ overflow: 'visible' }}`).
-- **Exactly 3 Boosters**:
-  1. 💡 **Hint**: Locates a currently free arrow and pulses it in gold/emerald.
-  2. ✂️ **Remove Any Arrow**: Activates target removal mode. Tapping any arrow removes it directly from the board.
-  3. 🛣️ **Highlight Path**: Toggles visual escape trajectory rays for every arrow on the board in that arrow's specific color.
+- **Exactly 3 Boosters** (logic in `src/utils/boosters.ts`):
+  1. ✂️ **Remove**: a random free train leaves the board together with as many passengers of its color as its capacity (front passengers first). It does not use a rail slot.
+  2. 🔀 **Shuffle**: the trains that can leave the board now take the colors of up to 3 colors waiting at the front of the queues (read row by row from the bottom). Color + capacity are swapped with blocked trains, so passengers per color still match the trains.
+  3. ⚡ **Highlight**: up to 3 trains on the rail with the most seats left leave the rail together with that many passengers of their color.
 - **Lives System**: 3 Hearts (❤️❤️❤️). Blocked arrows wobble, play bump sound, and deduct 1 life.
 - **Sound Engine (`sound.ts`)**: Procedural audio using `AudioContext` oscillators (whoosh, bump, pop, click, victory fanfare).
 

@@ -4,8 +4,6 @@ import { ArrowRenderer } from './ArrowRenderer';
 import {
   analyzeArrowExit,
   buildBoardIndex,
-  getDirectionVector,
-  getHeadDirection,
   getReverseHeadDirection,
   getEffectiveLayer,
   getExtendedTrack,
@@ -29,22 +27,21 @@ import {
 } from '../utils/railSim';
 import { getEffectivePassengerGrid, getRailSlots, getTrainCapacity } from '../utils/passengers';
 import { getColorId } from '../constants/colors';
+import { frontColors, pickRailTrainsToClear, removePassengersOfColor, shuffleFreeTrains } from '../utils/boosters';
 import confetti from 'canvas-confetti';
 import {
   RotateCcw,
   ArrowLeft,
   Heart,
-  Lightbulb,
-  Sparkles,
   Smartphone,
   Maximize2,
   Trophy,
   Frown,
   Settings,
   Scissors,
-  Route,
-  X,
   TrainFront,
+  Shuffle,
+  Zap,
 } from 'lucide-react';
 
 interface PlayTestViewProps {
@@ -156,9 +153,13 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
     };
   }, []);
 
-  // The 3 Boosters States
-  const [isRemovalMode, setIsRemovalMode] = useState<boolean>(false);
-  const [showPathsHighlight, setShowPathsHighlight] = useState<boolean>(false);
+  // Short label shown after a booster is used (e.g. "No free train")
+  const [boosterToast, setBoosterToast] = useState<{ text: string; at: number } | null>(null);
+  const showBoosterToast = (text: string) => {
+    const at = Date.now();
+    setBoosterToast({ text, at });
+    setTimeout(() => setBoosterToast((b) => (b && b.at === at ? null : b)), 1400);
+  };
 
   // Initialize level
   useEffect(() => {
@@ -183,37 +184,35 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
     setIsWon(false);
     setIsGameOver(false);
     setMovesCount(0);
-    setIsRemovalMode(false);
-    setShowPathsHighlight(false);
+    setBoosterToast(null);
   };
 
-  const handleArrowTap = (arrowId: string) => {
+  /**
+   * byRemoveBooster: the Remove booster takes this (free) train off the board together with
+   * passengers of its color instead of sending it to the rail.
+   */
+  const handleArrowTap = (arrowId: string, byRemoveBooster = false) => {
     if (isWon || isGameOver || escapingAnimState) return;
-
-    // Booster 2: If in "Remove Any Arrow" mode, remove tapped arrow directly!
-    if (isRemovalMode) {
-      const removed = activeArrows.find((a) => a.id === arrowId);
-      if (!removed || !sendToRail([removed])) return;
-      sound.playPop();
-      setIsRemovalMode(false);
-      const remaining = activeArrows.filter((a) => a.id !== arrowId);
-      setActiveArrows(remaining);
-      activeArrowsRef.current = remaining;
-      return;
-    }
 
     const arrow = activeArrows.find((a) => a.id === arrowId);
     if (!arrow) return;
 
-    setMovesCount((prev) => prev + 1);
+    if (!byRemoveBooster) setMovesCount((prev) => prev + 1);
 
     // Element 2: Linked arrows group
     const targetArrows = arrow.linkedGroupId
       ? activeArrows.filter((a) => a.linkedGroupId === arrow.linkedGroupId)
       : [arrow];
 
+    if (byRemoveBooster) {
+      for (const t of targetArrows) {
+        removePassengersOfColor(simRef.current, getColorId(t.color), getTrainCapacity(t));
+      }
+      sound.playPop();
+    }
+
     // Rail is full: angry emoji + "Railway is full!" popup, the train stays on the board
-    if (!sendToRail(targetArrows, true)) {
+    if (!byRemoveBooster && !sendToRail(targetArrows, true)) {
       showRailFull();
       return;
     }
@@ -256,7 +255,7 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
     }
 
     // ALL TARGET ARROWS UNBLOCKED! ESCAPE! The token train enters the rail right away.
-    sendToRail(targetArrows);
+    if (!byRemoveBooster) sendToRail(targetArrows);
     sound.playTrain();
     setHintArrowId(null);
 
@@ -369,82 +368,68 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
     animFrameRef.current = requestAnimationFrame(animateStep);
   };
 
-  // Booster 1: Hint
-  const handleHintBooster = () => {
-    if (isWon || isGameOver) return;
-    sound.playPop();
-
-    // Find any currently unblocked arrow
+  const freeBoardArrows = () => {
     const board = buildBoardIndex(activeArrows);
-    const freeArrows = activeArrows.filter(
-      (a) => !analyzeArrowExit(a, activeArrows, level.gridSize, board).isBlocked
-    );
-    const fronts = new Set(
-      simRef.current.columns.filter((q) => q.length > 0).map((q) => q[0].color)
-    );
-    const free = freeArrows.find((a) => fronts.has(getColorId(a.color))) || freeArrows[0];
+    return activeArrows.filter((a) => !analyzeArrowExit(a, activeArrows, level.gridSize, board).isBlocked);
+  };
 
-    if (free) {
-      setHintArrowId(free.id);
-      setTimeout(() => setHintArrowId(null), 3000);
+  // Booster 1: Remove: a random free train leaves with passengers of its color (fills it)
+  const handleRemoveBooster = () => {
+    if (isWon || isGameOver || escapingAnimState) return;
+    const free = freeBoardArrows();
+    // Linked trains count only when the whole group is free
+    const candidates = free.filter(
+      (a) => !a.linkedGroupId || activeArrows.filter((b) => b.linkedGroupId === a.linkedGroupId).every((b) => free.includes(b))
+    );
+    if (candidates.length === 0) {
+      sound.playBump();
+      showBoosterToast('No free train');
+      return;
     }
+    const pick = candidates[Math.floor(Math.random() * candidates.length)];
+    handleArrowTap(pick.id, true);
   };
 
-  // Booster 2: Remove Any Arrow Mode Toggle
-  const handleRemoveArrowBooster = () => {
-    if (isWon || isGameOver || activeArrows.length === 0) return;
+  // Booster 2: Shuffle: free trains take the colors of up to 3 colors at the front of the queues
+  const handleShuffleBooster = () => {
+    if (isWon || isGameOver || escapingAnimState) return;
+    const freeIds = new Set(freeBoardArrows().map((a) => a.id));
+    const targets = frontColors(simRef.current, 3);
+    const { arrows: next, changed } = shuffleFreeTrains(activeArrows, freeIds, targets);
+    if (changed === 0) {
+      sound.playBump();
+      showBoosterToast('Nothing to shuffle');
+      return;
+    }
     sound.playClick();
-    setIsRemovalMode(!isRemovalMode);
+    setActiveArrows(next);
+    activeArrowsRef.current = next;
+    showBoosterToast(`Shuffled ${changed} train${changed > 1 ? 's' : ''}`);
   };
 
-  // Booster 3: Highlight Paths Toggle
-  const handleHighlightPathsBooster = () => {
-    sound.playClick();
-    setShowPathsHighlight(!showPathsHighlight);
+  // Booster 3: Highlight (rail clear): up to 3 rail trains with the most seats left leave with their passengers
+  const handleRailClearBooster = () => {
+    if (isWon || isGameOver) return;
+    const sim = simRef.current;
+    const picks = pickRailTrainsToClear(sim, 3);
+    if (picks.length === 0) {
+      sound.playBump();
+      showBoosterToast('Rail is empty');
+      return;
+    }
+    const ids = new Set(picks.map((t) => t.id));
+    for (const t of picks) removePassengersOfColor(sim, t.color, t.remaining);
+    sim.trains = sim.trains.filter((t) => !ids.has(t.id));
+    sim.pending = sim.pending.filter((t) => !ids.has(t.id));
+    sim.flyers = sim.flyers.filter((f) => !ids.has(f.trainId));
+    sound.playPop();
+    showBoosterToast(`Cleared ${picks.length} train${picks.length > 1 ? 's' : ''} from the rail`);
   };
 
   const cellSize = 54;
   const padding = 45;
   const boardWidth = level.gridSize.width * cellSize + padding * 2;
   const boardHeight = level.gridSize.height * cellSize + padding * 2;
-
-  // Compute highlighted path trajectories for all active arrows
-  const trajectoryBoard = showPathsHighlight ? buildBoardIndex(activeArrows) : null;
-  const arrowTrajectories = trajectoryBoard
-    ? activeArrows.map((arr) => {
-        const analysis = analyzeArrowExit(arr, activeArrows, level.gridSize, trajectoryBoard);
-        const head = arr.points[arr.points.length - 1];
-        const dir = getHeadDirection(arr);
-        const v = getDirectionVector(dir);
-
-        let endX = head.x;
-        let endY = head.y;
-
-        if (analysis.firstObstacle) {
-          endX = analysis.firstObstacle.x;
-          endY = analysis.firstObstacle.y;
-        } else {
-          // off board
-          while (
-            endX >= 0 &&
-            endX < level.gridSize.width &&
-            endY >= 0 &&
-            endY < level.gridSize.height
-          ) {
-            endX += v.x;
-            endY += v.y;
-          }
-        }
-
-        return {
-          arrow: arr,
-          isBlocked: analysis.isBlocked,
-          color: getColorHex(arr.color),
-          start: head,
-          end: { x: endX, y: endY },
-        };
-      })
-    : [];
 
   return (
     <div className="flex flex-col h-full bg-slate-900 select-none">
@@ -492,22 +477,6 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
               : 'bg-white rounded-3xl shadow-2xl p-6 flex flex-col items-center'
           }`}
         >
-          {/* Removal Mode Indicator Banner */}
-          {isRemovalMode && (
-            <div className="bg-rose-500 text-white px-4 py-1.5 text-xs font-bold flex items-center justify-between shadow-xs z-30 animate-in slide-in-from-top duration-150">
-              <div className="flex items-center gap-1.5">
-                <Scissors className="w-3.5 h-3.5" />
-                <span>Booster Active: Tap ANY arrow to eliminate it!</span>
-              </div>
-              <button
-                onClick={() => setIsRemovalMode(false)}
-                className="p-0.5 hover:bg-rose-600 rounded"
-              >
-                <X className="w-3.5 h-3.5" />
-              </button>
-            </div>
-          )}
-
           {/* In-Game Header: compact so the passenger canvas and rail fit */}
           <div className="w-full px-4 pt-3 pb-2 bg-gradient-to-b from-slate-50 to-white flex items-center justify-between gap-2 border-b border-slate-100">
             <button className="w-8 h-8 rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-indigo-500 shadow-2xs">
@@ -622,40 +591,6 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
                 ))
               )}
 
-              {/* Booster 3: Highlight Paths in Arrow Colors */}
-              {showPathsHighlight &&
-                arrowTrajectories.map((traj, idx) => {
-                  const sx = padding + traj.start.x * cellSize;
-                  const sy = padding + traj.start.y * cellSize;
-                  const ex = padding + traj.end.x * cellSize;
-                  const ey = padding + traj.end.y * cellSize;
-
-                  return (
-                    <g key={`traj-${idx}`} className="pointer-events-none">
-                      <line
-                        x1={sx}
-                        y1={sy}
-                        x2={ex}
-                        y2={ey}
-                        stroke={traj.color}
-                        strokeWidth={3}
-                        strokeDasharray="6 4"
-                        strokeOpacity={0.8}
-                      />
-                      {traj.isBlocked && (
-                        <circle
-                          cx={ex}
-                          cy={ey}
-                          r={6}
-                          fill="#ef4444"
-                          stroke="#ffffff"
-                          strokeWidth={2}
-                        />
-                      )}
-                    </g>
-                  );
-                })}
-
               {/* Element 2: Linked Arrows Visual Link Lines in PlayTest */}
               {activeArrows.map((a1, idx) => {
                 if (!a1.linkedGroupId) return null;
@@ -697,7 +632,7 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
                       isBlockedTap={isBlockedTap}
                       isEscaping={false}
                       isHinted={isHinted}
-                      isTargetForRemoval={isRemovalMode}
+                      isTargetForRemoval={false}
                       onClick={() => handleArrowTap(arr.id)}
                       counter={getTrainCapacity(arr)}
                     />
@@ -720,67 +655,46 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
             </svg>
           </div>
 
-          {/* Bottom Game Power-ups Bar: STRICTLY 3 BOOSTERS */}
-          <div className="w-full px-6 py-2 bg-white border-t border-slate-100 flex items-center justify-around">
-            {/* Booster 1: Hint */}
-            <button
-              onClick={handleHintBooster}
-              className="group flex flex-col items-center gap-1 active:scale-95 transition-transform"
-              title="Hint Booster: Highlight free arrow"
-            >
-              <div className="w-14 h-14 rounded-2xl bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-500 shadow-xs relative group-hover:bg-amber-100">
-                <Lightbulb className="w-7 h-7 fill-amber-400 stroke-amber-600" />
-                <span className="absolute -top-1.5 -right-1.5 bg-emerald-500 text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">
-                  2
-                </span>
-              </div>
-              <span className="text-[11px] font-bold text-slate-600">Hint</span>
-            </button>
-
-            {/* Booster 2: Remove Any Arrow */}
-            <button
-              onClick={handleRemoveArrowBooster}
-              className={`group flex flex-col items-center gap-1 active:scale-95 transition-transform`}
-              title="Booster: Remove any arrow from board"
-            >
+          {/* Bottom Game Power-ups Bar: 3 boosters */}
+          <div className="relative w-full px-6 py-2 bg-white border-t border-slate-100 flex items-center justify-around">
+            {boosterToast && (
               <div
-                className={`w-14 h-14 rounded-2xl border flex items-center justify-center shadow-xs relative transition-colors ${
-                  isRemovalMode
-                    ? 'bg-rose-500 text-white border-rose-600 ring-2 ring-rose-400/40'
-                    : 'bg-rose-50 border-rose-200 text-rose-500 group-hover:bg-rose-100'
-                }`}
+                key={boosterToast.at}
+                className="absolute -top-9 left-1/2 -translate-x-1/2 px-3 py-1 rounded-xl bg-slate-900/85 text-white text-xs font-bold whitespace-nowrap pointer-events-none"
+                role="status"
               >
-                <Scissors className={`w-7 h-7 ${isRemovalMode ? 'stroke-white' : 'stroke-rose-600'}`} />
-                <span className="absolute -top-1.5 -right-1.5 bg-emerald-500 text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">
-                  3
-                </span>
+                {boosterToast.text}
               </div>
-              <span className="text-[11px] font-bold text-slate-600">Remove Arrow</span>
-            </button>
-
-            {/* Booster 3: Highlight Paths in Arrow Colors */}
+            )}
             <button
-              onClick={handleHighlightPathsBooster}
+              onClick={handleRemoveBooster}
               className="group flex flex-col items-center gap-1 active:scale-95 transition-transform"
-              title="Booster: Highlight arrow paths in their colors"
+              title="Remove: a random free train leaves with passengers of its color"
             >
-              <div
-                className={`w-14 h-14 rounded-2xl border flex items-center justify-center shadow-xs relative transition-colors ${
-                  showPathsHighlight
-                    ? 'bg-blue-600 text-white border-blue-700 ring-2 ring-blue-400/40'
-                    : 'bg-blue-50 border-blue-200 text-blue-500 group-hover:bg-blue-100'
-                }`}
-              >
-                <Route className={`w-7 h-7 ${showPathsHighlight ? 'stroke-white' : 'stroke-blue-600'}`} />
-                <span
-                  className={`absolute -top-1.5 -right-1.5 text-white text-[9px] font-bold px-1 py-0.5 rounded-full flex items-center justify-center ${
-                    showPathsHighlight ? 'bg-amber-500' : 'bg-emerald-500'
-                  }`}
-                >
-                  {showPathsHighlight ? 'ON' : '2'}
-                </span>
+              <div className="w-14 h-14 rounded-2xl bg-rose-50 border-rose-200 hover:bg-rose-100 border flex items-center justify-center shadow-xs relative">
+                <Scissors className="w-7 h-7 stroke-rose-600" />
               </div>
-              <span className="text-[11px] font-bold text-slate-600">Highlight Path</span>
+              <span className="text-[11px] font-bold text-slate-600">Remove</span>
+            </button>
+            <button
+              onClick={handleShuffleBooster}
+              className="group flex flex-col items-center gap-1 active:scale-95 transition-transform"
+              title="Shuffle: free trains take the colors waiting at the front"
+            >
+              <div className="w-14 h-14 rounded-2xl bg-amber-50 border-amber-200 hover:bg-amber-100 border flex items-center justify-center shadow-xs relative">
+                <Shuffle className="w-7 h-7 stroke-amber-600" />
+              </div>
+              <span className="text-[11px] font-bold text-slate-600">Shuffle</span>
+            </button>
+            <button
+              onClick={handleRailClearBooster}
+              className="group flex flex-col items-center gap-1 active:scale-95 transition-transform"
+              title="Highlight: up to 3 rail trains with the most seats left leave with their passengers"
+            >
+              <div className="w-14 h-14 rounded-2xl bg-blue-50 border-blue-200 hover:bg-blue-100 border flex items-center justify-center shadow-xs relative">
+                <Zap className="w-7 h-7 stroke-blue-600" />
+              </div>
+              <span className="text-[11px] font-bold text-slate-600">Highlight</span>
             </button>
           </div>
 
