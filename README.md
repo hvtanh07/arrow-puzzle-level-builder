@@ -379,26 +379,27 @@ npm run build
 
 ## 12. Premade Level Progression & Intentional Design Decisions
 
-Levels 1-10 were redesigned for the passenger mechanic (2026-12) and redone the same day after review:
+Levels 1-10 were redesigned for the passenger mechanic (2026-12), then redone after review so that every level has its own layout:
 
-- **Full, symmetric boards.** From level 2 on, trains fill every cell of the board, and the left half mirrors the right half. Trains bend (L, U and hook shapes) and nest inside each other, like levels 12-40. Level 1 is two mirrored U-shaped trains.
+- **Full boards with bent trains.** From level 2 on, trains fill every cell and bend into L, U, S and hook shapes. Level 1 is two mirrored U-shaped trains.
+- **One layout idea per level.** Each level uses a different symmetry or train direction (see the table), so no two levels look alike.
 - **Lower than wide.** 6-10 columns × 3-7 rows, to leave room for the passenger canvas and the rail.
-- **Bigger passenger canvas.** At least 20 columns (20-24) and 3-10 rows, with a mirror-symmetric pattern (vertical stripes, blocks or bands).
-- **Capacity is set per train** (`capacity`), roughly 2-3 passengers per car, so the totals fill the canvas exactly. Levels 1-5 give mirrored trains the same color; levels 6-10 color each train on its own to raise difficulty.
+- **Bigger passenger canvas.** 20-24 columns × 3-10 rows, in mirror-symmetric patterns (stripes, blocks or bands).
+- **Capacity is set per train** (`capacity`), about 2-3 passengers per car, so the totals fill the canvas exactly.
 
 "Random win" is the share of random plays (any free train, any order) that finish without getting stuck.
 
-| Level | Name | Grid | Trains | Passengers | Random win |
-|---|---|---|---|---|---|
-| 1 | First Ride | 6×3 | 2 | 20×3 | 100% |
-| 2 | Pick a Color | 6×5 | 6 | 20×4 | 100% |
-| 3 | Wait Your Turn | 8×5 | 8 | 20×5 | 100% |
-| 4 | Clear the Way | 8×6 | 10 | 20×6 | 100% |
-| 5 | Mind the Slots | 8×6 | 10 | 20×7 | ~100% |
-| 6 | Two Doors | 10×6 | 10 | 20×8 | ~80% |
-| 7 | Crossing Yard | 10×6 | 12 | 20×9 | ~70% |
-| 8 | Side Tracks | 10×7 | 12 | 22×9 | ~65% |
-| 9 | Rush Hour | 10×7 | 12 | 22×10 | ~55% |
-| 10 | Grand Station | 10×7 | 14 | 24×10 | ~50% |
+| Level | Name | Grid | Trains | Layout | Passengers | Random win |
+|---|---|---|---|---|---|---|
+| 1 | First Ride | 6×3 | 2 | Two mirrored U cups | 20×3 | 100% |
+| 2 | Pick a Color | 6×5 | 6 | Nested arches, left-right mirror | 20×4 | 100% |
+| 3 | Wait Your Turn | 8×5 | 8 | Two interlocked hooks, half-turn symmetry | 20×5 | 100% |
+| 4 | Clear the Way | 10×6 | 8 | Long horizontal trains, top-bottom mirror | 20×6 | ~95% |
+| 5 | Mind the Slots | 10×6 | 10 | Tall vertical columns, left-right mirror | 20×7 | ~90% |
+| 6 | Two Doors | 8×6 | 10 | Pinwheel, half-turn symmetry | 20×7 | ~80% |
+| 7 | Crossing Yard | 10×6 | 12 | Four mirrored quadrants of S-hooks | 20×9 | ~70% |
+| 8 | Side Tracks | 10×7 | 12 | Cross in the center with arms turning around it | 22×9 | ~65% |
+| 9 | Rush Hour | 10×7 | 12 | Free-form spiral frame, no symmetry | 22×10 | ~55% |
+| 10 | Grand Station | 10×7 | 12 | Two interlocked spirals, half-turn symmetry | 24×10 | ~50% |
 
 Levels 11-40 are unchanged and have no passenger data yet: Play Test generates their passengers automatically.
