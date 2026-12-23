@@ -15,6 +15,20 @@ import {
 } from '../utils/geometry';
 import { getColorHex } from '../constants/colors';
 import { sound } from '../utils/sound';
+import { RailScene } from './RailScene';
+import {
+  RailSim,
+  createRailSim,
+  isRailStuck,
+  isRailSettled,
+  passengersLeft,
+  sendTrain,
+  slotColors,
+  slotsUsed,
+  stepRailSim,
+} from '../utils/railSim';
+import { getEffectivePassengerGrid, getRailSlots, getTrainCapacity } from '../utils/passengers';
+import { getColorId } from '../constants/colors';
 import confetti from 'canvas-confetti';
 import {
   RotateCcw,
@@ -30,6 +44,7 @@ import {
   Scissors,
   Route,
   X,
+  TrainFront,
 } from 'lucide-react';
 
 interface PlayTestViewProps {
@@ -60,6 +75,77 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
 
   const animFrameRef = useRef<number | null>(null);
 
+  // Passenger rail simulation (mutable, re-rendered every frame)
+  const simRef = useRef<RailSim>(createRailSim([], 5));
+  const [, setFrame] = useState(0);
+  const [gameOverReason, setGameOverReason] = useState<'lives' | 'stuck'>('lives');
+  const [railFullAt, setRailFullAt] = useState<number | null>(null);
+  const activeArrowsRef = useRef<Arrow[]>([]);
+  const endedRef = useRef(false);
+  const escapingRef = useRef(false);
+  useEffect(() => {
+    activeArrowsRef.current = activeArrows;
+  }, [activeArrows]);
+  useEffect(() => {
+    escapingRef.current = escapingAnimState !== null;
+  }, [escapingAnimState]);
+
+  // Rail loop: moves the token trains, boards passengers, detects win / stuck
+  useEffect(() => {
+    let raf = 0;
+    let last = performance.now();
+    const loop = (now: number) => {
+      const dt = Math.min(0.05, (now - last) / 1000);
+      last = now;
+      const sim = simRef.current;
+      if (!endedRef.current) {
+        const boarded = stepRailSim(sim, dt);
+        if (boarded > 0) sound.playPop();
+
+        const boardEmpty = activeArrowsRef.current.length === 0 && !escapingRef.current;
+        const railEmpty = sim.trains.length === 0 && sim.pending.length === 0;
+        if (boardEmpty && railEmpty && passengersLeft(sim) === 0) {
+          endedRef.current = true;
+          sound.playVictory();
+          setIsWon(true);
+          confetti({ particleCount: 120, spread: 70, origin: { y: 0.6 } });
+        } else if (
+          isRailStuck(sim) ||
+          (boardEmpty && !escapingRef.current && isRailSettled(sim) && (sim.trains.length > 0 || passengersLeft(sim) > 0))
+        ) {
+          endedRef.current = true;
+          sound.playGameOver();
+          setGameOverReason('stuck');
+          setIsGameOver(true);
+        }
+      }
+      setFrame((f) => (f + 1) % 1000000);
+      raf = requestAnimationFrame(loop);
+    };
+    raf = requestAnimationFrame(loop);
+    return () => cancelAnimationFrame(raf);
+  }, []);
+
+  const railSlots = getRailSlots(level);
+  const showRailFull = () => {
+    sound.playBump();
+    setRailFullAt(Date.now());
+    setTimeout(() => setRailFullAt((t) => (t && Date.now() - t >= 1500 ? null : t)), 1600);
+  };
+
+  /** Puts cleared trains on the rail. Returns false (and shows the popup) when there is no room. */
+  const sendToRail = (trains: Arrow[], dryRun = false): boolean => {
+    const sim = simRef.current;
+    if (slotsUsed(sim) + trains.length > sim.slots) {
+      if (!dryRun) showRailFull();
+      return false;
+    }
+    if (!dryRun) {
+      for (const t of trains) sendTrain(sim, t.id, getColorId(t.color), getTrainCapacity(t));
+    }
+    return true;
+  };
+
   // Decode the train sound early; clean up animation on unmount
   useEffect(() => {
     sound.preloadTrain();
@@ -85,6 +171,11 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
       animFrameRef.current = null;
     }
     setActiveArrows([...level.arrows]);
+    activeArrowsRef.current = [...level.arrows];
+    simRef.current = createRailSim(getEffectivePassengerGrid(level).grid, getRailSlots(level));
+    endedRef.current = false;
+    setGameOverReason('lives');
+    setRailFullAt(null);
     setLives(3);
     setBlockedTapId(null);
     setEscapingAnimState(null);
@@ -101,19 +192,13 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
 
     // Booster 2: If in "Remove Any Arrow" mode, remove tapped arrow directly!
     if (isRemovalMode) {
+      const removed = activeArrows.find((a) => a.id === arrowId);
+      if (!removed || !sendToRail([removed])) return;
       sound.playPop();
       setIsRemovalMode(false);
       const remaining = activeArrows.filter((a) => a.id !== arrowId);
       setActiveArrows(remaining);
-      if (remaining.length === 0) {
-        sound.playVictory();
-        setIsWon(true);
-        confetti({
-          particleCount: 120,
-          spread: 70,
-          origin: { y: 0.6 },
-        });
-      }
+      activeArrowsRef.current = remaining;
       return;
     }
 
@@ -126,6 +211,12 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
     const targetArrows = arrow.linkedGroupId
       ? activeArrows.filter((a) => a.linkedGroupId === arrow.linkedGroupId)
       : [arrow];
+
+    // Rail is full: angry emoji + "Railway is full!" popup, the train stays on the board
+    if (!sendToRail(targetArrows, true)) {
+      showRailFull();
+      return;
+    }
 
     // Check if any arrow in target group is blocked
     let blockedTarget: Arrow | null = null;
@@ -156,13 +247,16 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
       setLives(newLives);
 
       if (newLives <= 0) {
+        endedRef.current = true;
         sound.playGameOver();
+        setGameOverReason('lives');
         setIsGameOver(true);
       }
       return;
     }
 
-    // ALL TARGET ARROWS UNBLOCKED! ESCAPE!
+    // ALL TARGET ARROWS UNBLOCKED! ESCAPE! The token train enters the rail right away.
+    sendToRail(targetArrows);
     sound.playTrain();
     setHintArrowId(null);
 
@@ -265,20 +359,13 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
         const targetIds = new Set(targetArrows.map((a) => a.id));
         const remaining = activeArrows.filter((a) => !targetIds.has(a.id));
         setActiveArrows(remaining);
-
-        // Check victory
-        if (remaining.length === 0) {
-          sound.playVictory();
-          setIsWon(true);
-          confetti({
-            particleCount: 120,
-            spread: 70,
-            origin: { y: 0.6 },
-          });
-        }
+        activeArrowsRef.current = remaining;
+        escapingRef.current = false;
+        // Victory / stuck are checked by the rail loop
       }
     };
 
+    escapingRef.current = true;
     animFrameRef.current = requestAnimationFrame(animateStep);
   };
 
@@ -289,9 +376,13 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
 
     // Find any currently unblocked arrow
     const board = buildBoardIndex(activeArrows);
-    const free = activeArrows.find(
+    const freeArrows = activeArrows.filter(
       (a) => !analyzeArrowExit(a, activeArrows, level.gridSize, board).isBlocked
     );
+    const fronts = new Set(
+      simRef.current.columns.filter((q) => q.length > 0).map((q) => q[0].color)
+    );
+    const free = freeArrows.find((a) => fronts.has(getColorId(a.color))) || freeArrows[0];
 
     if (free) {
       setHintArrowId(free.id);
@@ -417,73 +508,88 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
             </div>
           )}
 
-          {/* In-Game Header (Matching Screenshot) */}
-          <div className="w-full px-6 pt-5 pb-3 bg-gradient-to-b from-slate-50 to-white flex flex-col gap-3 border-b border-slate-100">
-            {/* Top Stat Bar */}
-            <div className="flex items-center justify-between">
-              <button className="w-9 h-9 rounded-2xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-indigo-500 shadow-2xs">
-                <Settings className="w-5 h-5" />
-              </button>
-
-              <div className="flex items-center gap-1.5 bg-white border border-slate-200 px-3 py-1 rounded-full shadow-2xs">
-                <span className="text-base">🪙</span>
-                <span className="text-xs font-black text-slate-700">800</span>
-              </div>
-
-              <div className="flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-full shadow-2xs">
-                <span className="text-xs font-black text-emerald-700">$95,34</span>
-                <span className="text-[10px] bg-emerald-600 text-white font-bold px-1 rounded">Tiền</span>
-              </div>
-
-              <button
-                onClick={resetGame}
-                className="w-9 h-9 rounded-2xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-indigo-500 shadow-2xs hover:bg-indigo-100 transition-all"
-                title="Reset Level"
-              >
-                <RotateCcw className="w-5 h-5" />
-              </button>
-            </div>
-
-            {/* Level Title & Progress */}
+          {/* In-Game Header: compact so the passenger canvas and rail fit */}
+          <div className="w-full px-4 pt-3 pb-2 bg-gradient-to-b from-slate-50 to-white flex items-center justify-between gap-2 border-b border-slate-100">
+            <button className="w-8 h-8 rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-indigo-500 shadow-2xs">
+              <Settings className="w-4 h-4" />
+            </button>
             <div className="flex flex-col items-center">
-              <span className="text-base font-black text-slate-800 tracking-wide">
+              <span className="text-sm font-black text-slate-800 tracking-wide leading-tight">
                 {level.name.includes(':') ? level.name.split(':')[0] : level.name}
               </span>
-              <div className="w-44 h-2 bg-indigo-100 rounded-full mt-1.5 overflow-hidden p-0.5">
-                <div
-                  className="h-full bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full transition-all duration-300"
-                  style={{
-                    width: `${
-                      level.arrows.length > 0
-                        ? ((level.arrows.length - activeArrows.length) / level.arrows.length) * 100
-                        : 0
-                    }%`,
-                  }}
-                />
-              </div>
-            </div>
-
-            {/* Lives Display (3 Hearts) */}
-            <div className="flex items-center justify-center gap-2">
-              {[1, 2, 3].map((h) => (
-                <div
-                  key={h}
-                  className={`transition-all duration-300 transform ${
-                    h <= lives ? 'scale-100 text-rose-500' : 'scale-90 text-slate-300 opacity-50'
-                  }`}
-                >
+              <div className="flex items-center gap-1 mt-0.5">
+                {[1, 2, 3].map((h) => (
                   <Heart
-                    className={`w-7 h-7 drop-shadow-sm ${
-                      h <= lives ? 'fill-rose-500 stroke-rose-600' : 'fill-slate-200 stroke-slate-300'
+                    key={h}
+                    className={`w-4 h-4 transition-all duration-300 ${
+                      h <= lives ? 'fill-rose-500 stroke-rose-600' : 'fill-slate-200 stroke-slate-300 opacity-60'
                     }`}
                   />
-                </div>
-              ))}
+                ))}
+              </div>
             </div>
+            <button
+              onClick={resetGame}
+              className="w-8 h-8 rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-indigo-500 shadow-2xs hover:bg-indigo-100 transition-all"
+              title="Reset Level"
+            >
+              <RotateCcw className="w-4 h-4" />
+            </button>
           </div>
 
+          {/* Passenger canvas + rail */}
+          <div className="w-full shrink-0">
+            <RailScene sim={simRef.current} />
+          </div>
+
+          {/* Rail slots: one silhouette per slot, filled with the color of the train using it */}
+          <div className="relative w-full flex items-center justify-center gap-1.5 py-1.5 bg-[#f6d9a8]/40 border-b border-amber-100">
+            {Array.from({ length: railSlots }).map((_, i) => {
+              const colors = slotColors(simRef.current);
+              const c = colors[i];
+              const filled = c !== undefined;
+              return (
+                <div
+                  key={i}
+                  className={`w-8 h-7 rounded-lg flex items-center justify-center transition-all duration-200 ${
+                    filled ? 'bg-white shadow-xs scale-100' : 'bg-slate-200/70 scale-95'
+                  }`}
+                  title={filled ? 'Slot in use' : 'Free slot'}
+                >
+                  <TrainFront
+                    className="w-5 h-5"
+                    style={
+                      filled
+                        ? { color: getColorHex(c), fill: getColorHex(c), fillOpacity: 0.35 }
+                        : { color: '#94a3b8', fill: '#cbd5e1', fillOpacity: 0.6 }
+                    }
+                  />
+                </div>
+              );
+            })}
+            {railFullAt !== null && (
+              <span
+                key={railFullAt}
+                className="absolute -top-6 right-6 text-3xl animate-bounce pointer-events-none"
+                aria-hidden
+              >
+                😡
+              </span>
+            )}
+          </div>
+
+          {railFullAt !== null && (
+            <div
+              key={`toast-${railFullAt}`}
+              className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-40 px-5 py-3 rounded-2xl bg-slate-900/90 text-white text-base font-black shadow-2xl pointer-events-none animate-in fade-in zoom-in-95 duration-150"
+              role="status"
+            >
+              Railway is full!
+            </div>
+          )}
+
           {/* SVG Game Board */}
-          <div className="flex-1 flex items-center justify-center p-3 overflow-hidden">
+          <div className="flex-1 min-h-0 flex items-center justify-center p-2 overflow-hidden">
             <svg
               width={boardWidth}
               height={boardHeight}
@@ -593,6 +699,7 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
                       isHinted={isHinted}
                       isTargetForRemoval={isRemovalMode}
                       onClick={() => handleArrowTap(arr.id)}
+                      counter={getTrainCapacity(arr)}
                     />
                   );
                 })}
@@ -614,7 +721,7 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
           </div>
 
           {/* Bottom Game Power-ups Bar: STRICTLY 3 BOOSTERS */}
-          <div className="w-full px-6 py-4 bg-white border-t border-slate-100 flex items-center justify-around">
+          <div className="w-full px-6 py-2 bg-white border-t border-slate-100 flex items-center justify-around">
             {/* Booster 1: Hint */}
             <button
               onClick={handleHintBooster}
@@ -740,9 +847,13 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
                   <Frown className="w-9 h-9" />
                 </div>
 
-                <h3 className="text-xl font-black text-slate-800">OUT OF LIVES!</h3>
+                <h3 className="text-xl font-black text-slate-800">
+                  {gameOverReason === 'stuck' ? 'RAILWAY STUCK!' : 'OUT OF LIVES!'}
+                </h3>
                 <p className="text-xs text-slate-500 mt-1">
-                  You bumped into obstacles 3 times.
+                  {gameOverReason === 'stuck'
+                    ? 'Every rail slot is taken and no train can pick up the passengers in front.'
+                    : 'You bumped into obstacles 3 times.'}
                 </p>
 
                 <div className="flex flex-col gap-2 w-full mt-5">

@@ -15,7 +15,10 @@ export interface ExportedLevel {
     isDoubleHeaded?: boolean;
     linkedGroupId?: string;
     layer?: number;
+    capacity?: number;
   }[];
+  passengers?: { grid: number[][] };
+  railSlots?: number;
 }
 
 /**
@@ -36,7 +39,10 @@ export function exportLevelToJson(level: Level): string {
       ...(arrow.isDoubleHeaded ? { isDoubleHeaded: true } : {}),
       ...(arrow.linkedGroupId ? { linkedGroupId: arrow.linkedGroupId } : {}),
       ...(typeof arrow.layer === 'number' && arrow.layer !== 0 ? { layer: arrow.layer } : {}),
+      ...(typeof arrow.capacity === 'number' && arrow.capacity > 0 ? { capacity: arrow.capacity } : {}),
     })),
+    ...(level.passengers && level.passengers.grid.length > 0 ? { passengers: { grid: level.passengers.grid } } : {}),
+    ...(typeof level.railSlots === 'number' && level.railSlots > 0 ? { railSlots: level.railSlots } : {}),
   };
 
   return JSON.stringify(minimalData, null, 2);
@@ -60,7 +66,10 @@ export function exportAllLevelsToJson(levels: Level[]): string {
       ...(arrow.isDoubleHeaded ? { isDoubleHeaded: true } : {}),
       ...(arrow.linkedGroupId ? { linkedGroupId: arrow.linkedGroupId } : {}),
       ...(typeof arrow.layer === 'number' && arrow.layer !== 0 ? { layer: arrow.layer } : {}),
+      ...(typeof arrow.capacity === 'number' && arrow.capacity > 0 ? { capacity: arrow.capacity } : {}),
     })),
+    ...(lvl.passengers && lvl.passengers.grid.length > 0 ? { passengers: { grid: lvl.passengers.grid } } : {}),
+    ...(typeof lvl.railSlots === 'number' && lvl.railSlots > 0 ? { railSlots: lvl.railSlots } : {}),
   }));
 
   return JSON.stringify(minimalList, null, 2);
@@ -189,6 +198,9 @@ function validateSingleLevel(
         ? arrowObj.layer
         : undefined;
 
+    const capacity =
+      typeof arrowObj.capacity === 'number' && arrowObj.capacity > 0 ? Math.round(arrowObj.capacity) : undefined;
+
     arrows.push({
       id: arrowId,
       color,
@@ -196,8 +208,27 @@ function validateSingleLevel(
       ...(isDoubleHeaded ? { isDoubleHeaded } : {}),
       ...(linkedGroupId ? { linkedGroupId } : {}),
       ...(typeof layer === 'number' ? { layer } : {}),
+      ...(capacity ? { capacity } : {}),
     });
   }
+
+  // Passenger canvas (optional)
+  let passengers: Level['passengers'];
+  if (obj.passengers !== undefined) {
+    const rawP = obj.passengers as Record<string, unknown>;
+    const rawGrid = rawP && Array.isArray(rawP.grid) ? (rawP.grid as unknown[]) : null;
+    if (!rawGrid || !rawGrid.every((r) => Array.isArray(r))) {
+      return { valid: false, error: `${prefix}: "passengers.grid" must be an array of rows` };
+    }
+    const grid = (rawGrid as unknown[][]).map((row) =>
+      row.map((c) => (typeof c === 'number' && Number.isInteger(c) && c >= 0 && c <= 7 ? c : -1))
+    );
+    if (grid.length > 0) passengers = { grid };
+  }
+  const railSlots =
+    typeof obj.railSlots === 'number' && Number.isInteger(obj.railSlots) && obj.railSlots > 0
+      ? obj.railSlots
+      : undefined;
 
   return {
     valid: true,
@@ -206,6 +237,8 @@ function validateSingleLevel(
       name,
       gridSize: { width, height },
       arrows,
+      ...(passengers ? { passengers } : {}),
+      ...(railSlots ? { railSlots } : {}),
     },
   };
 }

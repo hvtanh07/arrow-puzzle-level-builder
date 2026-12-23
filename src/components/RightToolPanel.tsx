@@ -65,6 +65,7 @@ interface RightToolPanelProps {
   linkingSourceArrowId?: string | null;
   onStartLinking?: (sourceArrowId: string) => void;
   onCancelLinking?: () => void;
+  passengerPanel?: React.ReactNode;
 }
 
 export const RightToolPanel: React.FC<RightToolPanelProps> = ({
@@ -108,6 +109,7 @@ export const RightToolPanel: React.FC<RightToolPanelProps> = ({
   linkingSourceArrowId,
   onStartLinking,
   onCancelLinking,
+  passengerPanel,
 }) => {
   const effectiveAreas = prebuildAreas || (prebuildArea ? [prebuildArea] : []);
   const totalAreaCells = effectiveAreas.reduce(
@@ -606,6 +608,9 @@ export const RightToolPanel: React.FC<RightToolPanelProps> = ({
           </div>
         )}
 
+        {/* Passenger canvas, rail slots and train capacity */}
+        {passengerPanel}
+
         {/* Grid Size Configuration: Manual X and Y inputs */}
         <div>
           <label className="text-xs font-bold text-slate-500 uppercase tracking-wider flex items-center gap-1.5 mb-2">
@@ -685,11 +690,12 @@ export const RightToolPanel: React.FC<RightToolPanelProps> = ({
           {/* Quick presets */}
           <div className="flex flex-wrap gap-1">
             {[
-              { label: '6×6', w: 6, h: 6 },
-              { label: '7×7', w: 7, h: 7 },
+              { label: '6×5', w: 6, h: 5 },
+              { label: '7×5', w: 7, h: 5 },
+              { label: '8×6', w: 8, h: 6 },
+              { label: '9×6', w: 9, h: 6 },
+              { label: '9×7', w: 9, h: 7 },
               { label: '8×8', w: 8, h: 8 },
-              { label: '8×9 (Game)', w: 8, h: 9 },
-              { label: '10×10', w: 10, h: 10 },
             ].map((preset) => (
               <button
                 key={preset.label}
