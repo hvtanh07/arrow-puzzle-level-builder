@@ -23,6 +23,7 @@ interface ArrowRendererProps {
   showHandles?: boolean;
   isDragging?: boolean;
   interactive?: boolean;
+  counter?: number; // Passenger counter shown on the locomotive (head)
 }
 
 export const ArrowRenderer: React.FC<ArrowRendererProps> = ({
@@ -45,6 +46,7 @@ export const ArrowRenderer: React.FC<ArrowRendererProps> = ({
   showHandles = false,
   isDragging = false,
   interactive = true,
+  counter,
 }) => {
   if (arrow.points.length < 2) return null;
 
@@ -264,6 +266,31 @@ export const ArrowRenderer: React.FC<ArrowRendererProps> = ({
             strokeLinecap="round"
             fill="none"
           />
+        </g>
+      )}
+
+      {/* Passenger counter on the locomotive */}
+      {typeof counter === 'number' && (
+        <g
+          transform={`translate(${headPoint.x - dirVec.x * cellSize * 0.62}, ${headPoint.y - dirVec.y * cellSize * 0.62})`}
+          className="pointer-events-none"
+        >
+          <circle
+            r={cellSize * 0.26}
+            fill="#ffffff"
+            stroke={baseColor}
+            strokeWidth={2.5}
+            style={{ filter: 'drop-shadow(0 1px 2px rgba(0,0,0,0.35))' }}
+          />
+          <text
+            textAnchor="middle"
+            dy={cellSize * 0.1}
+            fill="#0f172a"
+            fontSize={cellSize * (counter >= 10 ? 0.24 : 0.3)}
+            fontWeight={900}
+          >
+            {counter}
+          </text>
         </g>
       )}
 

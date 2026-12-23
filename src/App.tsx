@@ -1,6 +1,8 @@
 import React, { useState, useEffect, useMemo, useCallback } from 'react';
-import { Arrow, EditorTool, GridSize, Level, SelectionArea } from './types';
+import { Arrow, EditorTool, GridSize, Level, PassengerLayout, SelectionArea } from './types';
 import { PREMADE_LEVELS } from './data/premadeLevels';
+import { PassengerPanel } from './components/PassengerPanel';
+import { DEFAULT_RAIL_SLOTS } from './utils/passengers';
 import { CanvasEditor } from './components/CanvasEditor';
 import { LeftLevelPanel } from './components/LeftLevelPanel';
 import { RightToolPanel } from './components/RightToolPanel';
@@ -18,7 +20,8 @@ import {
   Compass,
 } from 'lucide-react';
 
-const STORAGE_KEY = 'arrow_levels_v3';
+// v4: passenger mechanic + redesigned levels 1-10 (custom levels from v3 are kept)
+const STORAGE_KEY = 'arrow_levels_v4';
 
 export const App: React.FC = () => {
   // Level manager state
@@ -33,7 +36,10 @@ export const App: React.FC = () => {
       }
     }
     // Check previous versions to preserve any custom user levels, while updating premade levels
-    const oldSaved = localStorage.getItem('arrow_levels_v2') || localStorage.getItem('arrow_levels');
+    const oldSaved =
+      localStorage.getItem('arrow_levels_v3') ||
+      localStorage.getItem('arrow_levels_v2') ||
+      localStorage.getItem('arrow_levels');
     if (oldSaved) {
       try {
         const oldParsed: Level[] = JSON.parse(oldSaved);
@@ -433,13 +439,42 @@ export const App: React.FC = () => {
     }
   };
 
+  // Passenger mechanic edits (not part of the arrow undo history)
+  const updateCurrentLevel = (patch: (lvl: Level) => Level) => {
+    setLevels((prev) => prev.map((lvl) => (lvl.id === currentLevel.id ? patch(lvl) : lvl)));
+  };
+
+  const handleChangePassengers = (passengers: PassengerLayout | undefined) => {
+    updateCurrentLevel((lvl) => {
+      const { passengers: _old, ...rest } = lvl;
+      return passengers ? { ...rest, passengers } : rest;
+    });
+  };
+
+  const handleChangeRailSlots = (slots: number | undefined) => {
+    updateCurrentLevel((lvl) => {
+      const { railSlots: _old, ...rest } = lvl;
+      return slots && slots !== DEFAULT_RAIL_SLOTS ? { ...rest, railSlots: slots } : rest;
+    });
+  };
+
+  const handleChangeArrowCapacity = (arrowId: string, capacity: number | undefined) => {
+    updateCurrentLevelArrows(
+      currentLevel.arrows.map((a) => {
+        if (a.id !== arrowId) return a;
+        const { capacity: _old, ...rest } = a;
+        return capacity ? { ...rest, capacity } : rest;
+      })
+    );
+  };
+
   // Create new level
   const handleCreateLevel = () => {
     const newId = `level_${Date.now().toString(36)}`;
     const newLvl: Level = {
       id: newId,
       name: `Level ${levels.length + 1}`,
-      gridSize: { width: 8, height: 8 },
+      gridSize: { width: 8, height: 6 },
       arrows: [],
     };
     setLevels([...levels, newLvl]);
@@ -771,6 +806,16 @@ export const App: React.FC = () => {
           linkingSourceArrowId={linkingSourceArrowId}
           onStartLinking={handleStartLinking}
           onCancelLinking={handleCancelLinking}
+          passengerPanel={
+            <PassengerPanel
+              level={currentLevel}
+              activeColorId={activeColorId}
+              selectedArrow={selectedArrow}
+              onChangePassengers={handleChangePassengers}
+              onChangeRailSlots={handleChangeRailSlots}
+              onChangeArrowCapacity={handleChangeArrowCapacity}
+            />
+          }
         />
       </div>
     </div>

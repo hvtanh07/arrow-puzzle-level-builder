@@ -12,6 +12,7 @@ export interface Arrow {
   isDoubleHeaded?: boolean; // Element 1: Two-headed arrow (heads at both points[0] and points[len-1])
   linkedGroupId?: string; // Element 2: Linked arrows group ID
   layer?: number; // Element 3: Overlap layer (higher layer is on top of lower layer)
+  capacity?: number; // Passengers this train must pick up before it leaves the rail (default: its number of cars/cells)
 }
 
 export interface GridSize {
@@ -19,11 +20,23 @@ export interface GridSize {
   height: number;
 }
 
+/**
+ * Passenger canvas shown above the rail.
+ * grid[row][col] is a color id (0..7) or -1 for an empty seat; row 0 is the top row,
+ * the last row is the one next to the rail (the front of each column's queue).
+ * Passengers fall down their column when the one below boards a train.
+ */
+export interface PassengerLayout {
+  grid: number[][];
+}
+
 export interface Level {
   id: string;
   name: string;
   gridSize: GridSize;
   arrows: Arrow[];
+  passengers?: PassengerLayout; // Missing = generated automatically from the trains
+  railSlots?: number; // How many trains fit on the rail at once (default 5)
 }
 
 export interface CollisionPoint {

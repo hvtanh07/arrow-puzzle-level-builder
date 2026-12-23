@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { Arrow, EditorTool, GridSize, Point, SelectionArea, SolvabilityResult } from '../types';
 import { ArrowRenderer } from './ArrowRenderer';
+import { getTrainCapacity } from '../utils/passengers';
 import {
   analyzeArrowExit,
   buildBoardIndex,
@@ -1299,6 +1300,7 @@ export const CanvasEditor: React.FC<CanvasEditorProps> = ({
                     showHandles={tool === 'select' && !linkingSourceArrowId}
                     isDragging={isDraggingThis}
                     interactive={tool === 'select' || Boolean(linkingSourceArrowId)}
+                    counter={getTrainCapacity(arr)}
                     onClick={(e) => {
                       if (linkingSourceArrowId) {
                         e.stopPropagation();

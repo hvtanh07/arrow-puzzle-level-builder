@@ -308,6 +308,19 @@ Authentic casual mobile game UI featuring:
 
 ---
 
+## 10.4. Passenger Rail Mechanic (`src/utils/passengers.ts`, `src/utils/railSim.ts`)
+
+The play screen has three bands: the **passenger canvas** on top, the **rail** in the middle, and the **train board** below.
+
+- **Passenger canvas** (`level.passengers.grid`): rows of color ids (`-1` = empty seat), row 0 at the top. The bottom row is next to the rail; each column is a queue that falls down when its front passenger boards. A level without `passengers` gets a layout generated from its trains (shown as *Auto* in the inspector).
+- **Capacity**: every train shows a counter on its locomotive: the passengers it must carry. Default = its number of cars (grid cells); override per train with `capacity`. Passengers of each color must equal the capacities of the trains of that color.
+- **Sending a train**: clearing a train from the board sends a token train (locomotive + 2 cars) onto the rail. Trains loop left → right. Passing under a column, a train takes the front passengers of its color while its counter is above 0.
+- **Exit**: a train whose counter reaches 0 turns into the exit branch on the right and leaves the screen.
+- **Rail slots** (`level.railSlots`, default 5): shown as train silhouettes under the rail, filled with the color of the train using each slot. Tapping a train while every slot is taken shows 😡 and a "Railway is full!" popup; the train stays on the board and no life is lost.
+- **Stuck**: every slot is taken and no train on the rail can take any front passenger → "Railway stuck" game over.
+- **Win**: board empty, rail empty, every passenger boarded.
+- **Builder**: the *Passengers & Rail* card in the inspector edits rail slots, the selected train's capacity, paints the canvas (click = active color, right-click = empty) and generates layouts (Rows / Mixed / Columns). `solvePassengers` searches for a sending order that never gets stuck and reports it on the card.
+
 ## 10.5. Advanced Logic Elements
 
 The level builder supports 3 distinct advanced puzzle mechanics:
@@ -366,26 +379,19 @@ npm run build
 
 ## 12. Premade Level Progression & Intentional Design Decisions
 
-Every premade level in `src/data/premadeLevels.ts` is crafted with an explicit pedagogical goal and puzzle dynamic according to the game's progression roadmap. No arrows are placed randomly. All levels are 100% verified solvable with zero resting overlaps.
+Levels 1-10 were redesigned for the passenger mechanic (2026-12): boards are lower than they are wide (7-9 columns × 5-7 rows) to leave room for the passenger canvas and the rail, most trains face outward, and untangling is light. The puzzle moves to reading the passenger colors and picking which train to send. "Random win" is the share of random plays (any free train, any order) that finish without getting stuck.
 
-| Level | Name | Grid | Arrows | Difficulty | Branching Profile | Core Design Decision & Progression Concept |
-|---|---|---|---|---|---|---|
-| **1** | **The First Chain** | 6×6 | 3 | Tutorial | `[1, 1, 1]` | **Sequential Removal**: 3 arrows locked in a strict linear chain (`blue_hook -> red_pillar -> green_runner`). Blue L-hook exits right; Red vertical pillar unblocks up; Green horizontal runner unblocks right. Teaches that arrows are locked together and must be removed one by one. |
-| **2** | **The Winding Hook** | 7×7 | 4 | Easy | `[1, 1, 1, 1]` | **Long Hook Lock**: Features a long 2-turn hook arrow wrapping around a center dart and base dart. |
-| **3** | **The Serpentine Knot** | 7×7 | 5 | Easy+ | `[1, 1, 2, 2, 1]` | **Multi-Turn S-Serpent**: Long 3-turn serpentine arrow weaves across rows 1, 3 and cols 2, 4, caging peripheral pins. |
-| **4** | **The Double Winding** | 8×8 | 5 | Medium | `[1, 1, 2, 1, 1]` | **Interlocking Multi-Turn Bends**: An outer 2-turn hook and an inner 2-turn S-bend weave around each other. |
-| **5** | **The Coiled Labyrinth** | 8×8 | 6 | Medium | `[1, 1, 1, 1, 1, 1]` | **Double Serpentine Clasp**: Two large 3-turn serpents wrap around each other in a double labyrinth with 4 interlocked pins. |
-| **6** | **Tangled Noise** | 8×8 | 6 | Med-Hard | `[1, 1, 2, 2, 1, 1]` | **Winding Visual & Structural Noise**: 6 serpentine arrows (S-hooks, U-turns, zigzags, meanders) intertwined in a dense maze. |
-| **7** | **The Domino Spiral** | 8×8 | 7 | Satisfying | `[1, 1, 1, 1, 1, 1, 1]` | **Nested Hook Cascade**: An interlocking puzzle-box spiral of nested L-hooks and elbows where each arrow unblocks the next in a rhythmic chain reaction. |
-| **8** | **The Interwoven Comb** | 8×8 | 14 | Satisfying | `[1, 2, 3, 3, 3, 3, 3, 4, 4, 3, 2, 2, 1, 1]` | **Dual Vertical Spines & Teeth**: Evenly fills 78% of the 8×8 grid across all 8 rows and 8 columns with zero holes. Solves cleanly in 14 steps once the top key unlocks the spines. |
-| **9** | **The Gentle Breeze** | 6×6 | 8 | Easy (Breather) | `[4, 4, 3, 3, 2, 2, 1, 1]` | **Evenly Filled Breather**: 78% density across 6×6 with perimeter borders and filled center columns (2 & 3). Retains relaxing, straightforward escapes without large empty voids. |
-| **10** | **The Master Labyrinth** | 10×14 | 20 | Expert (Grand Finale) | `[8, 7, 7, 7, 7, 7, 7, 6, 6, 6, 6, 6, 5, 5, 4, 3, 2, 2, 1, 1]` | **The Masterpiece Finale**: Achieving 77% density (108/140 cells) across 10×14. Densely packed with 20 interlocking multi-turn arrows across all 8 colors with zero dead zones, zero resting overlaps, and a thrilling 20-step clearance cascade. |
+| Level | Name | Grid | Trains | Random win | Design focus |
+|---|---|---|---|---|---|
+| 1 | First Ride | 7×5 | 2 | 100% | Tap a train, watch it pick up its color. Red row in front, blue behind. |
+| 2 | Pick a Color | 7×5 | 3 | 100% | Blue is blocked by yellow; the front row asks for yellow and green. |
+| 3 | Wait Your Turn | 8×5 | 4 | 100% | Red is blocked by green; red passengers sit in the back rows. |
+| 4 | Clear the Way | 8×6 | 5 | 100% | One train (red) frees two others. |
+| 5 | Mind the Slots | 8×6 | 6 | ~80% | First level where a bad order can fill the rail. |
+| 6 | Two Doors | 9×6 | 7 | ~75% | The long pink train blocks three others. |
+| 7 | Crossing Yard | 9×6 | 8 | ~90% | One long chain (red → pink → green → red → orange) inside an easy board. |
+| 8 | Side Tracks | 9×7 | 9 | ~60% | Blue column on the right gates four trains. |
+| 9 | Rush Hour | 9×7 | 10 | ~50% | Six free trains: the choice is all about colors. |
+| 10 | Grand Station | 9×7 | 11 | ~50% | Three short chains; front rows mix colors. |
 
-### Level 10 ("The Master Labyrinth") Deep Dive:
-- **Grid Size**: `10 × 14` (140 grid cells, evenly filled at 77% density with zero empty quadrants).
-- **Arrow Count**: 20 multi-turn serpentine arrows spanning all 8 colors (`0: Red`, `1: Blue`, `2: Green`, `3: Yellow`, `4: Pink`, `5: Orange`, `6: Brown`, `7: Cyan`).
-- **Arrow Geometry**: Every arrow features 2 to 4 turns (S-bends, U-turns, stair-steps, meanders, core snakes, and bridge hooks) that physically cup and interlock with adjacent curves.
-- **Solvability & Overlaps**: 100% verified solvable across 20 clearance steps with **0 resting overlaps**.
-
-
-
+Levels 11-40 are unchanged and have no passenger data yet: Play Test generates their passengers automatically.
