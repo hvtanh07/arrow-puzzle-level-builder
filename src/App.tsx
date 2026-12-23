@@ -20,8 +20,8 @@ import {
   Compass,
 } from 'lucide-react';
 
-// v4: passenger mechanic + redesigned levels 1-10 (custom levels from v3 are kept)
-const STORAGE_KEY = 'arrow_levels_v4';
+// v5: levels 1-10 redone as full symmetric boards (custom levels from older versions are kept)
+const STORAGE_KEY = 'arrow_levels_v5';
 
 export const App: React.FC = () => {
   // Level manager state
@@ -37,6 +37,7 @@ export const App: React.FC = () => {
     }
     // Check previous versions to preserve any custom user levels, while updating premade levels
     const oldSaved =
+      localStorage.getItem('arrow_levels_v4') ||
       localStorage.getItem('arrow_levels_v3') ||
       localStorage.getItem('arrow_levels_v2') ||
       localStorage.getItem('arrow_levels');
