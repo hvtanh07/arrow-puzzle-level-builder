@@ -402,4 +402,12 @@ Levels 1-10 were redesigned for the passenger mechanic (2026-12), then redone af
 | 9 | Rush Hour | 10×7 | 12 | Free-form spiral frame, no symmetry | 22×10 | ~55% |
 | 10 | Grand Station | 10×7 | 12 | Two interlocked spirals, half-turn symmetry | 24×10 | ~50% |
 
-Levels 11-40 are unchanged and have no passenger data yet: Play Test generates their passengers automatically.
+Level 7 also teaches **Overlap Trains** (moved from level 11 to 7 on 2026-12-25): short top-layer trains cross the bodies of other trains and must leave first.
+
+Levels 11-40 were redesigned the same way (2026-12-25): low, full boards (10-12 columns × 6-9 rows), each with its own symmetry and train direction, 20-26 × 7-12 passenger canvases, and the elements from the GDD:
+
+- **Overlap Trains** (from level 7): short straight trains on top of others, placed in mirrored pairs.
+- **Dual-Head Train** (from level 17, `isDoubleHeaded`): whole mirror pairs get a head at both ends.
+- **Linked Trains** (from level 22, `linkedGroupId`): mirror pairs are linked so they leave together and need 2 free rail slots.
+
+Every level 1-40 passes four checks: the board can be solved, passenger colors match train capacity, the passenger solver finds an order, and the real rail simulation finishes with that order. Random-play win rate goes from ~95% at the tutorial levels (11, 17, 22) to ~30% at level 40.
