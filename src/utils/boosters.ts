@@ -11,7 +11,7 @@ import { RailSim } from './railSim';
  * - Shuffle: the trains that can leave the board now take the colors (and capacities) of up to
  *   3 colors waiting at the front of the passenger queues. Colors and capacities are swapped with
  *   blocked trains, so passengers per color still match the trains.
- * - Highlight (rail clear): up to 3 trains on the rail with the most seats left leave the rail
+ * - Erase (rail clear, was Highlight): up to 3 trains on the rail with the most seats left leave the rail
  *   together with that many passengers of their color.
  */
 
@@ -101,7 +101,7 @@ export function shuffleFreeTrains(
   return { arrows: next, changed };
 }
 
-/** Highlight (rail clear): trains on the rail with the most seats left, at most `max`. */
+/** Erase (rail clear): trains on the rail with the most seats left, at most `max`. */
 export function pickRailTrainsToClear(sim: RailSim, max = 3) {
   return [...sim.trains.filter((t) => t.mode === 'loop' && t.remaining > 0), ...sim.pending]
     .sort((a, b) => b.remaining - a.remaining)
