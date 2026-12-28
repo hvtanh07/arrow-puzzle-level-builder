@@ -407,7 +407,7 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
     showBoosterToast(`Shuffled ${changed} train${changed > 1 ? 's' : ''}`);
   };
 
-  // Booster 3: Highlight (rail clear): up to 3 rail trains with the most seats left leave with their passengers
+  // Booster 3: Erase (rail clear): up to 3 rail trains with the most seats left leave with their passengers
   const handleRailClearBooster = () => {
     if (isWon || isGameOver) return;
     const sim = simRef.current;
@@ -689,12 +689,12 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
             <button
               onClick={handleRailClearBooster}
               className="group flex flex-col items-center gap-1 active:scale-95 transition-transform"
-              title="Highlight: up to 3 rail trains with the most seats left leave with their passengers"
+              title="Erase: up to 3 rail trains with the most seats left leave with their passengers"
             >
               <div className="w-14 h-14 rounded-2xl bg-blue-50 border-blue-200 hover:bg-blue-100 border flex items-center justify-center shadow-xs relative">
                 <Zap className="w-7 h-7 stroke-blue-600" />
               </div>
-              <span className="text-[11px] font-bold text-slate-600">Highlight</span>
+              <span className="text-[11px] font-bold text-slate-600">Erase</span>
             </button>
           </div>
 
