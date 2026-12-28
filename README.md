@@ -411,3 +411,5 @@ Levels 11-40 were redesigned the same way (2026-12-25): low, full boards (10-12 
 - **Linked Trains** (from level 22, `linkedGroupId`): mirror pairs are linked so they leave together and need 2 free rail slots.
 
 Every level 1-40 passes four checks: the board can be solved, passenger colors match train capacity, the passenger solver finds an order, and the real rail simulation finishes with that order. Random-play win rate goes from ~95% at the tutorial levels (11, 17, 22) to ~30% at level 40.
+
+Passenger grids of levels 6, 7, 11, 13, 20, 22 and 25 were rearranged on 2026-12-28. In those easy levels a train on the rail often found no passenger of its color in the front row and had to loop and wait. The boards did not change. A careful player (one who first sends a train that can fill right away) now waits after 0-8% of sends, down from 28-35%.
