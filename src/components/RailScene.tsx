@@ -65,26 +65,30 @@ export const RailScene: React.FC<RailSceneProps> = ({ sim }) => {
         {sim.columns.map((q, c) =>
           q.map((p, k) => {
             const x = columnX(sim, c);
-            const y = passengerY(sim, k);
+            const y = passengerY(sim, p.row);
             const hex = getColorHex(p.color);
             return (
               <g
                 key={p.id}
                 style={{ transform: `translate(${x}px, ${y}px)`, transition: 'transform 160ms ease-out' }}
               >
-                {/* body */}
+                {/* one passenger = one pixel of the picture */}
                 <rect
-                  x={-size * 0.36}
-                  y={-size * 0.05}
-                  width={size * 0.72}
-                  height={size * 0.48}
-                  rx={size * 0.22}
+                  x={-size * 0.46}
+                  y={-size * 0.46}
+                  width={size * 0.92}
+                  height={size * 0.92}
+                  rx={size * 0.18}
                   fill={hex}
-                  stroke={darken(hex)}
-                  strokeWidth={1}
+                  stroke={size >= 8 ? darken(hex) : 'none'}
+                  strokeWidth={size >= 8 ? 0.8 : 0}
                 />
-                {/* head */}
-                <circle cy={-size * 0.2} r={size * 0.21} fill={hex} stroke={darken(hex)} strokeWidth={1} />
+                {size >= 14 && (
+                  <>
+                    <circle cx={-size * 0.16} cy={-size * 0.08} r={size * 0.07} fill={darken(hex, 0.55)} />
+                    <circle cx={size * 0.16} cy={-size * 0.08} r={size * 0.07} fill={darken(hex, 0.55)} />
+                  </>
+                )}
               </g>
             );
           })

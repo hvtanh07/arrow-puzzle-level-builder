@@ -11,7 +11,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 0,
+        "color": 4,
         "points": [
           {
             "x": 2,
@@ -30,11 +30,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 30
+        "capacity": 5
       },
       {
         "id": "t2",
-        "color": 1,
+        "color": 0,
         "points": [
           {
             "x": 3,
@@ -53,14 +53,99 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 30
+        "capacity": 41
       }
     ],
     "passengers": {
       "grid": [
-        [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-        [0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0],
-        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+        [
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          4,
+          4,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
       ]
     }
   },
@@ -74,7 +159,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 0,
+        "color": 3,
         "points": [
           {
             "x": 2,
@@ -89,11 +174,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 17
+        "capacity": 16
       },
       {
         "id": "t2",
-        "color": 0,
+        "color": 5,
         "points": [
           {
             "x": 3,
@@ -108,11 +193,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 17
+        "capacity": 11
       },
       {
         "id": "t3",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 1,
@@ -127,11 +212,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 10
+        "capacity": 16
       },
       {
         "id": "t4",
-        "color": 1,
+        "color": 5,
         "points": [
           {
             "x": 4,
@@ -146,11 +231,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 10
+        "capacity": 11
       },
       {
         "id": "t5",
-        "color": 2,
+        "color": 5,
         "points": [
           {
             "x": 2,
@@ -165,11 +250,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 13
+        "capacity": 11
       },
       {
         "id": "t6",
-        "color": 2,
+        "color": 5,
         "points": [
           {
             "x": 3,
@@ -184,15 +269,131 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 13
+        "capacity": 11
       }
     ],
     "passengers": {
       "grid": [
-        [2, 0, 0, 2, 2, 2, 1, 1, 0, 0, 0, 0, 1, 1, 2, 2, 2, 0, 0, 2],
-        [2, 0, 0, 2, 2, 2, 1, 1, 0, 0, 0, 0, 1, 1, 2, 2, 2, 0, 0, 2],
-        [1, 0, 0, 2, 2, 2, 1, 1, 0, 0, 0, 0, 1, 1, 2, 2, 2, 0, 0, 1],
-        [1, 0, 0, 0, 2, 2, 1, 1, 0, 0, 0, 0, 1, 1, 2, 2, 0, 0, 0, 1]
+        [
+          -1,
+          -1,
+          -1,
+          5,
+          5,
+          5,
+          5,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          5,
+          5,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5,
+          -1
+        ],
+        [
+          5,
+          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5
+        ],
+        [
+          5,
+          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5
+        ],
+        [
+          5,
+          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5
+        ],
+        [
+          5,
+          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5
+        ],
+        [
+          -1,
+          5,
+          5,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          5,
+          5,
+          5,
+          5,
+          -1,
+          -1,
+          -1
+        ]
       ]
     }
   },
@@ -206,7 +407,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 1,
+        "color": 0,
         "points": [
           {
             "x": 3,
@@ -221,11 +422,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 10
       },
       {
         "id": "t2",
-        "color": 1,
+        "color": 0,
         "points": [
           {
             "x": 4,
@@ -240,11 +441,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 16
+        "capacity": 10
       },
       {
         "id": "t3",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 2,
@@ -259,11 +460,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 10
+        "capacity": 9
       },
       {
         "id": "t4",
-        "color": 2,
+        "color": 0,
         "points": [
           {
             "x": 5,
@@ -282,7 +483,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t5",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 2,
@@ -297,11 +498,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 12
+        "capacity": 9
       },
       {
         "id": "t6",
-        "color": 1,
+        "color": 0,
         "points": [
           {
             "x": 5,
@@ -316,11 +517,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 12
+        "capacity": 10
       },
       {
         "id": "t7",
-        "color": 0,
+        "color": 3,
         "points": [
           {
             "x": 1,
@@ -339,11 +540,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 12
+        "capacity": 9
       },
       {
         "id": "t8",
-        "color": 0,
+        "color": 3,
         "points": [
           {
             "x": 6,
@@ -362,16 +563,131 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 12
+        "capacity": 9
       }
     ],
     "passengers": {
       "grid": [
-        [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-        [0, 1, 0, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 0, 1, 0],
-        [0, 1, 0, 2, 1, 1, 2, 0, 1, 1, 1, 1, 0, 2, 1, 1, 2, 0, 1, 0],
-        [0, 0, 0, 2, 2, 1, 2, 0, 1, 1, 1, 1, 0, 2, 1, 2, 2, 0, 0, 0],
-        [0, 0, 0, 2, 2, 1, 2, 2, 1, 1, 1, 1, 2, 2, 1, 2, 2, 0, 0, 0]
+        [
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          3,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          -1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          -1,
+          -1
+        ]
       ]
     }
   },
@@ -385,7 +701,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 0,
+        "color": 6,
         "points": [
           {
             "x": 6,
@@ -400,11 +716,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 18
+        "capacity": 8
       },
       {
         "id": "t2",
-        "color": 0,
+        "color": 6,
         "points": [
           {
             "x": 6,
@@ -419,11 +735,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 18
+        "capacity": 8
       },
       {
         "id": "t3",
-        "color": 2,
+        "color": 5,
         "points": [
           {
             "x": 8,
@@ -438,11 +754,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 18
+        "capacity": 7
       },
       {
         "id": "t4",
-        "color": 2,
+        "color": 4,
         "points": [
           {
             "x": 8,
@@ -457,11 +773,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 18
+        "capacity": 14
       },
       {
         "id": "t5",
-        "color": 1,
+        "color": 4,
         "points": [
           {
             "x": 2,
@@ -476,7 +792,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t6",
-        "color": 1,
+        "color": 4,
         "points": [
           {
             "x": 2,
@@ -491,7 +807,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t7",
-        "color": 3,
+        "color": 6,
         "points": [
           {
             "x": 7,
@@ -506,11 +822,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 15
       },
       {
         "id": "t8",
-        "color": 3,
+        "color": 4,
         "points": [
           {
             "x": 7,
@@ -525,17 +841,179 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 10
+        "capacity": 14
       }
     ],
     "passengers": {
       "grid": [
-        [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-        [0, 3, 3, 3, 3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 3, 3, 3, 3, 3, 0],
-        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-        [3, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3],
-        [2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2],
-        [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+        [
+          -1,
+          -1,
+          -1,
+          4,
+          4,
+          4,
+          4,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          -1
+        ],
+        [
+          -1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          -1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          -1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          -1
+        ],
+        [
+          -1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          -1
+        ],
+        [
+          -1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          -1
+        ],
+        [
+          -1,
+          6,
+          5,
+          6,
+          6,
+          5,
+          6,
+          6,
+          5,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          6,
+          5,
+          6,
+          6,
+          5,
+          6,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          6,
+          5,
+          6,
+          6,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          6,
+          6,
+          6,
+          6,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          6,
+          6,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
       ]
     }
   },
@@ -549,7 +1027,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 2,
+        "color": 5,
         "points": [
           {
             "x": 1,
@@ -564,11 +1042,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 18
+        "capacity": 9
       },
       {
         "id": "t2",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 8,
@@ -583,11 +1061,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 18
+        "capacity": 6
       },
       {
         "id": "t3",
-        "color": 0,
+        "color": 5,
         "points": [
           {
             "x": 1,
@@ -598,11 +1076,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 12
+        "capacity": 9
       },
       {
         "id": "t4",
-        "color": 0,
+        "color": 5,
         "points": [
           {
             "x": 8,
@@ -613,11 +1091,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 12
+        "capacity": 9
       },
       {
         "id": "t5",
-        "color": 3,
+        "color": 5,
         "points": [
           {
             "x": 4,
@@ -632,11 +1110,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 20
+        "capacity": 9
       },
       {
         "id": "t6",
-        "color": 3,
+        "color": 5,
         "points": [
           {
             "x": 5,
@@ -651,11 +1129,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 20
+        "capacity": 9
       },
       {
         "id": "t7",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 4,
@@ -670,11 +1148,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 5
       },
       {
         "id": "t8",
-        "color": 1,
+        "color": 5,
         "points": [
           {
             "x": 5,
@@ -689,11 +1167,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 9
       },
       {
         "id": "t9",
-        "color": 4,
+        "color": 5,
         "points": [
           {
             "x": 4,
@@ -708,11 +1186,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 10
+        "capacity": 9
       },
       {
         "id": "t10",
-        "color": 4,
+        "color": 5,
         "points": [
           {
             "x": 5,
@@ -727,18 +1205,146 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 10
+        "capacity": 9
       }
     ],
     "passengers": {
       "grid": [
-        [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4],
-        [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-        [3, 3, 3, 3, 3, 3, 3, 3, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3],
-        [2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2],
-        [3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3],
-        [2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          5,
+          5,
+          5,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          -1,
+          -1,
+          -1,
+          5
+        ],
+        [
+          -1,
+          5,
+          5,
+          5,
+          5,
+          3,
+          5,
+          5,
+          5,
+          5,
+          -1,
+          5,
+          5
+        ],
+        [
+          5,
+          5,
+          1,
+          1,
+          5,
+          3,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        [
+          5,
+          5,
+          1,
+          1,
+          5,
+          3,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        [
+          5,
+          5,
+          1,
+          1,
+          5,
+          3,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        [
+          -1,
+          5,
+          5,
+          5,
+          5,
+          3,
+          5,
+          5,
+          5,
+          5,
+          -1,
+          5,
+          5
+        ],
+        [
+          -1,
+          -1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          -1,
+          -1,
+          -1,
+          5
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          5,
+          5,
+          5,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
       ]
     }
   },
@@ -752,7 +1358,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 1,
+        "color": 2,
         "points": [
           {
             "x": 4,
@@ -767,7 +1373,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 12
+        "capacity": 9
       },
       {
         "id": "t2",
@@ -786,11 +1392,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 12
+        "capacity": 9
       },
       {
         "id": "t3",
-        "color": 3,
+        "color": 2,
         "points": [
           {
             "x": 3,
@@ -805,11 +1411,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 18
+        "capacity": 9
       },
       {
         "id": "t4",
-        "color": 5,
+        "color": 6,
         "points": [
           {
             "x": 4,
@@ -824,11 +1430,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 18
+        "capacity": 12
       },
       {
         "id": "t5",
-        "color": 0,
+        "color": 2,
         "points": [
           {
             "x": 3,
@@ -843,7 +1449,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 12
+        "capacity": 9
       },
       {
         "id": "t6",
@@ -862,11 +1468,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 12
+        "capacity": 9
       },
       {
         "id": "t7",
-        "color": 5,
+        "color": 3,
         "points": [
           {
             "x": 4,
@@ -881,11 +1487,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 11
       },
       {
         "id": "t8",
-        "color": 3,
+        "color": 2,
         "points": [
           {
             "x": 3,
@@ -900,11 +1506,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 10
+        "capacity": 9
       },
       {
         "id": "t9",
-        "color": 4,
+        "color": 2,
         "points": [
           {
             "x": 5,
@@ -923,11 +1529,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 18
+        "capacity": 9
       },
       {
         "id": "t10",
-        "color": 1,
+        "color": 2,
         "points": [
           {
             "x": 2,
@@ -946,18 +1552,180 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 18
+        "capacity": 9
       }
     ],
     "passengers": {
       "grid": [
-        [4, 4, 4, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 4, 4, 4, 4],
-        [2, 2, 2, 2, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2, 2, 2, 2, 2],
-        [5, 5, 5, 5, 3, 3, 3, 3, 3, 2, 2, 3, 3, 3, 3, 3, 5, 5, 5, 5],
-        [1, 1, 1, 1, 1, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 1, 1, 1, 1, 1],
-        [2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2],
-        [0, 0, 0, 0, 0, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 0, 0, 0, 0, 0],
-        [3, 3, 3, 3, 3, 3, 3, 3, 3, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+        [
+          -1,
+          -1,
+          -1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          -1
+        ],
+        [
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2
+        ],
+        [
+          -1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          6,
+          6,
+          6,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          6,
+          6,
+          6,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          6,
+          6,
+          6,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          6,
+          6,
+          6,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
       ]
     }
   },
@@ -971,7 +1739,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 3,
+        "color": 6,
         "points": [
           {
             "x": 3,
@@ -986,11 +1754,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 7
       },
       {
         "id": "t2",
-        "color": 3,
+        "color": 6,
         "points": [
           {
             "x": 6,
@@ -1005,11 +1773,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 6
       },
       {
         "id": "t3",
-        "color": 5,
+        "color": 4,
         "points": [
           {
             "x": 3,
@@ -1024,7 +1792,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 16
+        "capacity": 6
       },
       {
         "id": "t4",
@@ -1043,11 +1811,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 16
+        "capacity": 6
       },
       {
         "id": "t5",
-        "color": 2,
+        "color": 6,
         "points": [
           {
             "x": 4,
@@ -1058,11 +1826,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 6
       },
       {
         "id": "t6",
-        "color": 0,
+        "color": 4,
         "points": [
           {
             "x": 5,
@@ -1073,7 +1841,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 6
       },
       {
         "id": "t7",
@@ -1088,11 +1856,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 10
+        "capacity": 6
       },
       {
         "id": "t8",
-        "color": 2,
+        "color": 4,
         "points": [
           {
             "x": 5,
@@ -1103,11 +1871,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 10
+        "capacity": 12
       },
       {
         "id": "t9",
-        "color": 5,
+        "color": 6,
         "points": [
           {
             "x": 4,
@@ -1122,11 +1890,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 14
+        "capacity": 6
       },
       {
         "id": "t10",
-        "color": 1,
+        "color": 4,
         "points": [
           {
             "x": 5,
@@ -1141,11 +1909,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 14
+        "capacity": 6
       },
       {
         "id": "t11",
-        "color": 0,
+        "color": 4,
         "points": [
           {
             "x": 4,
@@ -1160,11 +1928,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 12
+        "capacity": 6
       },
       {
         "id": "t12",
-        "color": 5,
+        "color": 0,
         "points": [
           {
             "x": 5,
@@ -1179,11 +1947,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 12
+        "capacity": 6
       },
       {
         "id": "t13",
-        "color": 0,
+        "color": 6,
         "points": [
           {
             "x": 2,
@@ -1198,7 +1966,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t14",
-        "color": 2,
+        "color": 6,
         "points": [
           {
             "x": 7,
@@ -1213,7 +1981,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t15",
-        "color": 1,
+        "color": 6,
         "points": [
           {
             "x": 2,
@@ -1228,7 +1996,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t16",
-        "color": 1,
+        "color": 6,
         "points": [
           {
             "x": 7,
@@ -1239,20 +2007,179 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 6
+        "capacity": 7
       }
     ],
     "passengers": {
       "grid": [
-        [5, 5, 5, 5, 5, 5, 5, 2, 5, 5, 5, 5, 2, 5, 5, 5, 5, 5, 5, 5],
-        [2, 4, 4, 5, 4, 5, 5, 2, 2, 5, 5, 2, 2, 5, 5, 4, 5, 4, 4, 2],
-        [0, 4, 4, 4, 4, 4, 2, 3, 3, 2, 2, 3, 3, 2, 4, 4, 4, 4, 4, 0],
-        [0, 4, 4, 4, 4, 4, 2, 3, 3, 2, 2, 3, 3, 2, 4, 4, 4, 4, 4, 0],
-        [0, 0, 0, 0, 1, 1, 3, 3, 3, 2, 2, 3, 3, 3, 1, 1, 0, 0, 0, 0],
-        [1, 0, 0, 0, 1, 1, 3, 3, 3, 2, 2, 3, 3, 3, 1, 1, 0, 0, 0, 1],
-        [5, 5, 0, 0, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 0, 0, 5, 5],
-        [5, 5, 1, 1, 5, 5, 0, 3, 2, 3, 3, 2, 3, 0, 5, 5, 1, 1, 5, 5],
-        [5, 5, 1, 1, 1, 1, 0, 0, 2, 2, 2, 2, 0, 0, 1, 1, 1, 1, 5, 5]
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          4,
+          0,
+          0,
+          4,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          -1
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          -1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          -1
+        ],
+        [
+          -1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          -1
+        ],
+        [
+          -1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          -1
+        ],
+        [
+          -1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          -1
+        ],
+        [
+          -1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          -1
+        ]
       ]
     }
   },
@@ -1266,48 +2193,48 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 3,
-        "points": [
-          {
-            "x": 3,
-            "y": 2
-          },
-          {
-            "x": 3,
-            "y": 0
-          },
-          {
-            "x": 0,
-            "y": 0
-          }
-        ],
-        "capacity": 18
-      },
-      {
-        "id": "t2",
-        "color": 5,
-        "points": [
-          {
-            "x": 6,
-            "y": 4
-          },
-          {
-            "x": 6,
-            "y": 6
-          },
-          {
-            "x": 9,
-            "y": 6
-          }
-        ],
-        "capacity": 16
-      },
-      {
-        "id": "t3",
         "color": 0,
         "points": [
           {
             "x": 3,
+            "y": 2
+          },
+          {
+            "x": 3,
+            "y": 0
+          },
+          {
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "capacity": 13
+      },
+      {
+        "id": "t2",
+        "color": 2,
+        "points": [
+          {
+            "x": 6,
+            "y": 4
+          },
+          {
+            "x": 6,
+            "y": 6
+          },
+          {
+            "x": 9,
+            "y": 6
+          }
+        ],
+        "capacity": 13
+      },
+      {
+        "id": "t3",
+        "color": 2,
+        "points": [
+          {
+            "x": 3,
             "y": 3
           },
           {
@@ -1319,11 +2246,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 14
+        "capacity": 13
       },
       {
         "id": "t4",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 6,
@@ -1338,11 +2265,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 14
+        "capacity": 6
       },
       {
         "id": "t5",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 2,
@@ -1357,11 +2284,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 14
+        "capacity": 13
       },
       {
         "id": "t6",
-        "color": 1,
+        "color": 0,
         "points": [
           {
             "x": 7,
@@ -1376,11 +2303,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 14
+        "capacity": 7
       },
       {
         "id": "t7",
-        "color": 4,
+        "color": 0,
         "points": [
           {
             "x": 0,
@@ -1395,11 +2322,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 16
+        "capacity": 7
       },
       {
         "id": "t8",
-        "color": 4,
+        "color": 0,
         "points": [
           {
             "x": 9,
@@ -1414,11 +2341,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 16
+        "capacity": 13
       },
       {
         "id": "t9",
-        "color": 5,
+        "color": 3,
         "points": [
           {
             "x": 1,
@@ -1437,11 +2364,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 24
+        "capacity": 7
       },
       {
         "id": "t10",
-        "color": 3,
+        "color": 0,
         "points": [
           {
             "x": 8,
@@ -1460,7 +2387,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 24
+        "capacity": 7
       },
       {
         "id": "t11",
@@ -1479,7 +2406,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 14
+        "capacity": 8
       },
       {
         "id": "t12",
@@ -1498,20 +2425,173 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 14
+        "capacity": 7
       }
     ],
     "passengers": {
       "grid": [
-        [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4],
-        [0, 0, 0, 0, 0, 0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0, 0, 0, 0, 0, 0],
-        [1, 1, 5, 5, 5, 5, 5, 5, 5, 5, 0, 0, 5, 5, 5, 5, 5, 5, 5, 5, 1, 1],
-        [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-        [2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2],
-        [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2],
-        [5, 5, 5, 5, 5, 5, 5, 5, 5, 2, 2, 2, 2, 5, 5, 5, 5, 5, 5, 5, 5, 5],
-        [3, 0, 0, 0, 0, 0, 0, 0, 5, 5, 5, 5, 5, 5, 0, 0, 0, 0, 0, 0, 0, 3],
-        [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+        [
+          2,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          2
+        ],
+        [
+          -1,
+          2,
+          3,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          3,
+          2,
+          -1
+        ],
+        [
+          -1,
+          2,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          2,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          2,
+          3,
+          3,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          3,
+          3,
+          2,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          0,
+          0,
+          3,
+          3,
+          3,
+          2,
+          2,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
       ]
     }
   },
@@ -1525,28 +2605,28 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 0,
-        "points": [
-          {
-            "x": 8,
-            "y": 6
-          },
-          {
-            "x": 9,
-            "y": 6
-          },
-          {
-            "x": 9,
-            "y": 0
-          }
-        ],
-        "capacity": 26
-      },
-      {
-        "id": "t2",
         "color": 7,
         "points": [
           {
+            "x": 8,
+            "y": 6
+          },
+          {
+            "x": 9,
+            "y": 6
+          },
+          {
+            "x": 9,
+            "y": 0
+          }
+        ],
+        "capacity": 29
+      },
+      {
+        "id": "t2",
+        "color": 0,
+        "points": [
+          {
             "x": 0,
             "y": 0
           },
@@ -1555,120 +2635,120 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 14
+        "capacity": 22
       },
       {
         "id": "t3",
-        "color": 4,
-        "points": [
-          {
-            "x": 7,
-            "y": 5
-          },
-          {
-            "x": 7,
-            "y": 6
-          },
-          {
-            "x": 0,
-            "y": 6
-          }
-        ],
-        "capacity": 30
-      },
-      {
-        "id": "t4",
-        "color": 4,
-        "points": [
-          {
-            "x": 5,
-            "y": 1
-          },
-          {
-            "x": 5,
-            "y": 0
-          },
-          {
-            "x": 1,
-            "y": 0
-          }
-        ],
-        "capacity": 20
-      },
-      {
-        "id": "t5",
-        "color": 5,
-        "points": [
-          {
-            "x": 6,
-            "y": 3
-          },
-          {
-            "x": 6,
-            "y": 5
-          },
-          {
-            "x": 0,
-            "y": 5
-          }
-        ],
-        "capacity": 30
-      },
-      {
-        "id": "t6",
-        "color": 5,
-        "points": [
-          {
-            "x": 6,
-            "y": 1
-          },
-          {
-            "x": 6,
-            "y": 0
-          },
-          {
-            "x": 8,
-            "y": 0
-          }
-        ],
-        "capacity": 12
-      },
-      {
-        "id": "t7",
-        "color": 3,
-        "points": [
-          {
-            "x": 1,
-            "y": 1
-          },
-          {
-            "x": 1,
-            "y": 4
-          }
-        ],
-        "capacity": 12
-      },
-      {
-        "id": "t8",
-        "color": 1,
-        "points": [
-          {
-            "x": 8,
-            "y": 5
-          },
-          {
-            "x": 8,
-            "y": 1
-          }
-        ],
-        "capacity": 14
-      },
-      {
-        "id": "t9",
         "color": 2,
         "points": [
           {
             "x": 7,
+            "y": 5
+          },
+          {
+            "x": 7,
+            "y": 6
+          },
+          {
+            "x": 0,
+            "y": 6
+          }
+        ],
+        "capacity": 15
+      },
+      {
+        "id": "t4",
+        "color": 3,
+        "points": [
+          {
+            "x": 5,
+            "y": 1
+          },
+          {
+            "x": 5,
+            "y": 0
+          },
+          {
+            "x": 1,
+            "y": 0
+          }
+        ],
+        "capacity": 16
+      },
+      {
+        "id": "t5",
+        "color": 7,
+        "points": [
+          {
+            "x": 6,
+            "y": 3
+          },
+          {
+            "x": 6,
+            "y": 5
+          },
+          {
+            "x": 0,
+            "y": 5
+          }
+        ],
+        "capacity": 28
+      },
+      {
+        "id": "t6",
+        "color": 0,
+        "points": [
+          {
+            "x": 6,
+            "y": 1
+          },
+          {
+            "x": 6,
+            "y": 0
+          },
+          {
+            "x": 8,
+            "y": 0
+          }
+        ],
+        "capacity": 22
+      },
+      {
+        "id": "t7",
+        "color": 6,
+        "points": [
+          {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 4
+          }
+        ],
+        "capacity": 21
+      },
+      {
+        "id": "t8",
+        "color": 7,
+        "points": [
+          {
+            "x": 8,
+            "y": 5
+          },
+          {
+            "x": 8,
+            "y": 1
+          }
+        ],
+        "capacity": 10
+      },
+      {
+        "id": "t9",
+        "color": 3,
+        "points": [
+          {
+            "x": 7,
             "y": 1
           },
           {
@@ -1676,11 +2756,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 12
+        "capacity": 17
       },
       {
         "id": "t10",
-        "color": 7,
+        "color": 3,
         "points": [
           {
             "x": 5,
@@ -1699,11 +2779,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 26
+        "capacity": 32
       },
       {
         "id": "t11",
-        "color": 3,
+        "color": 7,
         "points": [
           {
             "x": 3,
@@ -1718,11 +2798,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 12
+        "capacity": 5
       },
       {
         "id": "t12",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 4,
@@ -1737,21 +2817,266 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 12
+        "capacity": 8
       }
     ],
     "passengers": {
       "grid": [
-        [7, 4, 4, 3, 3, 3, 7, 7, 3, 3, 3, 3, 3, 3, 7, 7, 3, 3, 3, 4, 4, 7],
-        [7, 1, 1, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 1, 1, 7],
-        [4, 1, 1, 7, 7, 7, 3, 3, 7, 7, 7, 7, 7, 7, 3, 3, 7, 7, 7, 1, 1, 4],
-        [4, 2, 2, 4, 0, 3, 3, 3, 7, 0, 7, 7, 0, 7, 3, 3, 3, 0, 4, 2, 2, 4],
-        [1, 2, 2, 4, 4, 3, 4, 4, 4, 0, 0, 0, 0, 4, 4, 4, 3, 4, 4, 2, 2, 1],
-        [1, 4, 4, 1, 4, 4, 4, 4, 4, 0, 0, 0, 0, 4, 4, 4, 4, 4, 1, 4, 4, 1],
-        [2, 5, 5, 4, 4, 4, 5, 5, 5, 5, 4, 4, 5, 5, 5, 5, 4, 4, 4, 5, 5, 2],
-        [2, 5, 5, 5, 4, 4, 5, 5, 5, 5, 4, 4, 5, 5, 5, 5, 4, 4, 5, 5, 5, 2],
-        [5, 5, 5, 5, 4, 0, 0, 0, 0, 0, 5, 5, 0, 0, 0, 0, 0, 4, 5, 5, 5, 5],
-        [0, 0, 0, 5, 5, 0, 0, 0, 0, 0, 5, 5, 0, 0, 0, 0, 0, 5, 5, 0, 0, 0]
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          3,
+          3,
+          3,
+          3,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          0,
+          0,
+          0,
+          3,
+          3,
+          3,
+          3,
+          3,
+          7
+        ],
+        [
+          7,
+          3,
+          3,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          6,
+          6,
+          3,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          3,
+          3,
+          1,
+          1,
+          3,
+          3,
+          3,
+          6,
+          6,
+          3,
+          3,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          3,
+          3,
+          1,
+          1,
+          1,
+          3,
+          6,
+          6,
+          6,
+          3,
+          3,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          3,
+          3,
+          1,
+          1,
+          1,
+          3,
+          6,
+          6,
+          6,
+          3,
+          3,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          6,
+          6,
+          6,
+          3,
+          3,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          6,
+          6,
+          6,
+          3,
+          3,
+          7,
+          7
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
       ]
     }
   },
@@ -1765,28 +3090,28 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 0,
-        "points": [
-          {
-            "x": 4,
-            "y": 1
-          },
-          {
-            "x": 4,
-            "y": 0
-          },
-          {
-            "x": 0,
-            "y": 0
-          }
-        ],
-        "capacity": 22
-      },
-      {
-        "id": "t2",
         "color": 3,
         "points": [
           {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 4,
+            "y": 0
+          },
+          {
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "capacity": 12
+      },
+      {
+        "id": "t2",
+        "color": 4,
+        "points": [
+          {
             "x": 5,
             "y": 5
           },
@@ -1799,147 +3124,147 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 22
+        "capacity": 14
       },
       {
         "id": "t3",
-        "color": 5,
-        "points": [
-          {
-            "x": 3,
-            "y": 2
-          },
-          {
-            "x": 3,
-            "y": 1
-          },
-          {
-            "x": 0,
-            "y": 1
-          }
-        ],
-        "capacity": 16
-      },
-      {
-        "id": "t4",
-        "color": 7,
-        "points": [
-          {
-            "x": 6,
-            "y": 4
-          },
-          {
-            "x": 6,
-            "y": 5
-          },
-          {
-            "x": 9,
-            "y": 5
-          }
-        ],
-        "capacity": 16
-      },
-      {
-        "id": "t5",
-        "color": 4,
-        "points": [
-          {
-            "x": 2,
-            "y": 4
-          },
-          {
-            "x": 2,
-            "y": 2
-          },
-          {
-            "x": 0,
-            "y": 2
-          }
-        ],
-        "capacity": 16
-      },
-      {
-        "id": "t6",
-        "color": 2,
-        "points": [
-          {
-            "x": 7,
-            "y": 2
-          },
-          {
-            "x": 7,
-            "y": 4
-          },
-          {
-            "x": 9,
-            "y": 4
-          }
-        ],
-        "capacity": 16
-      },
-      {
-        "id": "t7",
-        "color": 4,
-        "points": [
-          {
-            "x": 4,
-            "y": 2
-          },
-          {
-            "x": 4,
-            "y": 6
-          },
-          {
-            "x": 3,
-            "y": 6
-          }
-        ],
-        "capacity": 20
-      },
-      {
-        "id": "t8",
         "color": 1,
         "points": [
           {
-            "x": 5,
+            "x": 3,
+            "y": 2
+          },
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 0,
+            "y": 1
+          }
+        ],
+        "capacity": 10
+      },
+      {
+        "id": "t4",
+        "color": 3,
+        "points": [
+          {
+            "x": 6,
             "y": 4
           },
           {
-            "x": 5,
-            "y": 0
+            "x": 6,
+            "y": 5
           },
           {
-            "x": 6,
-            "y": 0
+            "x": 9,
+            "y": 5
           }
         ],
-        "capacity": 20
+        "capacity": 12
       },
       {
-        "id": "t9",
-        "color": 2,
+        "id": "t5",
+        "color": 3,
         "points": [
           {
             "x": 2,
-            "y": 6
+            "y": 4
+          },
+          {
+            "x": 2,
+            "y": 2
           },
           {
             "x": 0,
-            "y": 6
-          },
-          {
-            "x": 0,
-            "y": 3
+            "y": 2
           }
         ],
-        "capacity": 20
+        "capacity": 12
       },
       {
-        "id": "t10",
+        "id": "t6",
         "color": 0,
         "points": [
           {
             "x": 7,
+            "y": 2
+          },
+          {
+            "x": 7,
+            "y": 4
+          },
+          {
+            "x": 9,
+            "y": 4
+          }
+        ],
+        "capacity": 9
+      },
+      {
+        "id": "t7",
+        "color": 2,
+        "points": [
+          {
+            "x": 4,
+            "y": 2
+          },
+          {
+            "x": 4,
+            "y": 6
+          },
+          {
+            "x": 3,
+            "y": 6
+          }
+        ],
+        "capacity": 12
+      },
+      {
+        "id": "t8",
+        "color": 5,
+        "points": [
+          {
+            "x": 5,
+            "y": 4
+          },
+          {
+            "x": 5,
+            "y": 0
+          },
+          {
+            "x": 6,
+            "y": 0
+          }
+        ],
+        "capacity": 9
+      },
+      {
+        "id": "t9",
+        "color": 0,
+        "points": [
+          {
+            "x": 2,
+            "y": 6
+          },
+          {
+            "x": 0,
+            "y": 6
+          },
+          {
+            "x": 0,
+            "y": 3
+          }
+        ],
+        "capacity": 8
+      },
+      {
+        "id": "t10",
+        "color": 5,
+        "points": [
+          {
+            "x": 7,
             "y": 0
           },
           {
@@ -1951,11 +3276,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 20
+        "capacity": 9
       },
       {
         "id": "t11",
-        "color": 7,
+        "color": 0,
         "points": [
           {
             "x": 3,
@@ -1974,11 +3299,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 26
+        "capacity": 17
       },
       {
         "id": "t12",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 6,
@@ -1997,21 +3322,231 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 26
+        "capacity": 12
       }
     ],
     "passengers": {
       "grid": [
-        [1, 1, 4, 4, 1, 4, 1, 2, 2, 1, 1, 1, 1, 1, 1, 2, 2, 1, 4, 1, 4, 4, 1, 1],
-        [0, 4, 4, 4, 0, 4, 0, 2, 2, 1, 1, 1, 1, 1, 1, 2, 2, 0, 4, 0, 4, 4, 4, 0],
-        [4, 4, 4, 4, 4, 7, 2, 7, 7, 0, 0, 0, 0, 0, 0, 7, 7, 2, 7, 4, 4, 4, 4, 4],
-        [4, 4, 5, 4, 4, 7, 2, 7, 7, 2, 0, 0, 0, 0, 2, 7, 7, 2, 7, 4, 4, 5, 4, 4],
-        [4, 4, 5, 5, 4, 5, 7, 3, 3, 2, 2, 0, 0, 2, 2, 3, 3, 7, 5, 4, 5, 5, 4, 4],
-        [4, 7, 7, 5, 4, 5, 7, 3, 3, 7, 2, 0, 0, 2, 7, 3, 3, 7, 5, 4, 5, 7, 7, 4],
-        [7, 7, 7, 7, 5, 3, 3, 4, 4, 7, 7, 4, 4, 7, 7, 4, 4, 3, 3, 5, 7, 7, 7, 7],
-        [7, 7, 2, 7, 5, 3, 3, 4, 4, 3, 7, 4, 4, 7, 3, 4, 4, 3, 3, 5, 7, 2, 7, 7],
-        [2, 2, 2, 2, 3, 4, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 4, 3, 2, 2, 2, 2],
-        [2, 2, 0, 2, 3, 4, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 4, 3, 2, 0, 2, 2]
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          5,
+          5,
+          5,
+          5,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          5,
+          5,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5,
+          0,
+          0,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          0,
+          0,
+          5,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          5,
+          0,
+          0,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          0,
+          5,
+          3,
+          3,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          3,
+          5,
+          0,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0,
+          5,
+          3,
+          3,
+          2,
+          1,
+          4,
+          4,
+          4,
+          4,
+          1,
+          2,
+          3,
+          3,
+          5,
+          0,
+          -1
+        ],
+        [
+          -1,
+          0,
+          5,
+          3,
+          2,
+          1,
+          4,
+          4,
+          -1,
+          -1,
+          4,
+          4,
+          1,
+          2,
+          3,
+          5,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          5,
+          3,
+          2,
+          1,
+          4,
+          -1,
+          -1,
+          -1,
+          -1,
+          4,
+          1,
+          2,
+          3,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          3,
+          4,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          4,
+          3,
+          3,
+          3,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          3,
+          4,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          4,
+          3,
+          3,
+          3,
+          3,
+          0
+        ]
       ]
     }
   },
@@ -2025,7 +3560,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 2,
@@ -2040,11 +3575,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 11
       },
       {
         "id": "t2",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 7,
@@ -2059,11 +3594,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 11
       },
       {
         "id": "t3",
-        "color": 3,
+        "color": 1,
         "points": [
           {
             "x": 4,
@@ -2078,11 +3613,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 20
       },
       {
         "id": "t4",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 5,
@@ -2101,112 +3636,112 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t5",
-        "color": 1,
-        "points": [
-          {
-            "x": 1,
-            "y": 1
-          },
-          {
-            "x": 3,
-            "y": 1
-          },
-          {
-            "x": 3,
-            "y": 3
-          },
-          {
-            "x": 1,
-            "y": 3
-          }
-        ],
-        "capacity": 16
-      },
-      {
-        "id": "t6",
-        "color": 2,
-        "points": [
-          {
-            "x": 8,
-            "y": 1
-          },
-          {
-            "x": 6,
-            "y": 1
-          },
-          {
-            "x": 6,
-            "y": 3
-          },
-          {
-            "x": 8,
-            "y": 3
-          }
-        ],
-        "capacity": 16
-      },
-      {
-        "id": "t7",
-        "color": 3,
-        "points": [
-          {
-            "x": 3,
-            "y": 5
-          },
-          {
-            "x": 0,
-            "y": 5
-          },
-          {
-            "x": 0,
-            "y": 3
-          }
-        ],
-        "capacity": 12
-      },
-      {
-        "id": "t8",
-        "color": 1,
-        "points": [
-          {
-            "x": 6,
-            "y": 5
-          },
-          {
-            "x": 9,
-            "y": 5
-          },
-          {
-            "x": 9,
-            "y": 3
-          }
-        ],
-        "capacity": 12
-      },
-      {
-        "id": "t9",
-        "color": 2,
-        "points": [
-          {
-            "x": 1,
-            "y": 4
-          },
-          {
-            "x": 4,
-            "y": 4
-          },
-          {
-            "x": 4,
-            "y": 5
-          }
-        ],
-        "capacity": 10
-      },
-      {
-        "id": "t10",
         "color": 0,
         "points": [
           {
+            "x": 1,
+            "y": 1
+          },
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 3,
+            "y": 3
+          },
+          {
+            "x": 1,
+            "y": 3
+          }
+        ],
+        "capacity": 6
+      },
+      {
+        "id": "t6",
+        "color": 1,
+        "points": [
+          {
+            "x": 8,
+            "y": 1
+          },
+          {
+            "x": 6,
+            "y": 1
+          },
+          {
+            "x": 6,
+            "y": 3
+          },
+          {
+            "x": 8,
+            "y": 3
+          }
+        ],
+        "capacity": 11
+      },
+      {
+        "id": "t7",
+        "color": 7,
+        "points": [
+          {
+            "x": 3,
+            "y": 5
+          },
+          {
+            "x": 0,
+            "y": 5
+          },
+          {
+            "x": 0,
+            "y": 3
+          }
+        ],
+        "capacity": 7
+      },
+      {
+        "id": "t8",
+        "color": 3,
+        "points": [
+          {
+            "x": 6,
+            "y": 5
+          },
+          {
+            "x": 9,
+            "y": 5
+          },
+          {
+            "x": 9,
+            "y": 3
+          }
+        ],
+        "capacity": 17
+      },
+      {
+        "id": "t9",
+        "color": 1,
+        "points": [
+          {
+            "x": 1,
+            "y": 4
+          },
+          {
+            "x": 4,
+            "y": 4
+          },
+          {
+            "x": 4,
+            "y": 5
+          }
+        ],
+        "capacity": 22
+      },
+      {
+        "id": "t10",
+        "color": 1,
+        "points": [
+          {
             "x": 8,
             "y": 4
           },
@@ -2219,7 +3754,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 10
+        "capacity": 11
       },
       {
         "id": "t11",
@@ -2234,11 +3769,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 6
+        "capacity": 11
       },
       {
         "id": "t12",
-        "color": 3,
+        "color": 1,
         "points": [
           {
             "x": 7,
@@ -2249,18 +3784,193 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 6
+        "capacity": 11
       }
     ],
     "passengers": {
       "grid": [
-        [2, 2, 2, 1, 3, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 3, 1, 2, 2, 2],
-        [3, 2, 2, 1, 3, 2, 2, 2, 1, 1, 1, 1, 2, 2, 2, 3, 1, 2, 2, 3],
-        [3, 2, 2, 1, 3, 1, 2, 2, 1, 1, 1, 1, 2, 2, 1, 3, 1, 2, 2, 3],
-        [3, 2, 2, 3, 3, 1, 2, 2, 0, 1, 1, 0, 2, 2, 1, 3, 3, 2, 2, 3],
-        [3, 2, 1, 3, 0, 1, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 3, 1, 2, 3],
-        [3, 3, 1, 3, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 3, 1, 3, 3],
-        [3, 3, 3, 3, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 3, 3, 3, 3]
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          3,
+          7,
+          7,
+          7,
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          3,
+          7,
+          7,
+          7,
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          3,
+          3,
+          7,
+          3,
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          3,
+          3,
+          3,
+          3,
+          3,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          3,
+          3,
+          3,
+          3,
+          3,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
       ]
     }
   },
@@ -2274,25 +3984,25 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
+        "color": 3,
+        "points": [
+          {
+            "x": 6,
+            "y": 0
+          },
+          {
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "capacity": 7
+      },
+      {
+        "id": "t2",
         "color": 0,
         "points": [
           {
             "x": 6,
-            "y": 0
-          },
-          {
-            "x": 0,
-            "y": 0
-          }
-        ],
-        "capacity": 14
-      },
-      {
-        "id": "t2",
-        "color": 4,
-        "points": [
-          {
-            "x": 6,
             "y": 7
           },
           {
@@ -2300,7 +4010,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 14
+        "capacity": 8
       },
       {
         "id": "t3",
@@ -2319,7 +4029,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 12
+        "capacity": 7
       },
       {
         "id": "t4",
@@ -2338,11 +4048,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 12
+        "capacity": 7
       },
       {
         "id": "t5",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 7,
@@ -2357,11 +4067,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 16
+        "capacity": 7
       },
       {
         "id": "t6",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 7,
@@ -2376,11 +4086,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 16
+        "capacity": 7
       },
       {
         "id": "t7",
-        "color": 3,
+        "color": 1,
         "points": [
           {
             "x": 2,
@@ -2391,7 +4101,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 10
+        "capacity": 13
       },
       {
         "id": "t8",
@@ -2406,11 +4116,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 10
+        "capacity": 8
       },
       {
         "id": "t9",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 4,
@@ -2425,11 +4135,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 14
+        "capacity": 7
       },
       {
         "id": "t10",
-        "color": 4,
+        "color": 0,
         "points": [
           {
             "x": 4,
@@ -2448,7 +4158,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t11",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 9,
@@ -2463,11 +4173,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 14
       },
       {
         "id": "t12",
-        "color": 2,
+        "color": 4,
         "points": [
           {
             "x": 9,
@@ -2482,7 +4192,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 10
+        "capacity": 13
       },
       {
         "id": "t13",
@@ -2497,11 +4207,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 4
+        "capacity": 7
       },
       {
         "id": "t14",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 6,
@@ -2512,19 +4222,300 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 4
+        "capacity": 7
       }
     ],
     "passengers": {
       "grid": [
-        [3, 3, 3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 3, 3, 3],
-        [4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4],
-        [2, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 2],
-        [1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1],
-        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
-        [4, 4, 4, 4, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 4, 4, 4, 4],
-        [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4],
-        [0, 0, 0, 0, 0, 0, 0, 1, 1, 4, 4, 1, 1, 0, 0, 0, 0, 0, 0, 0]
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          0,
+          0,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          -1,
+          3,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          3,
+          -1,
+          3,
+          3,
+          3,
+          -1,
+          -1,
+          3,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          3,
+          -1,
+          -1,
+          3,
+          -1,
+          -1,
+          -1,
+          3,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          3,
+          -1,
+          3,
+          -1,
+          -1,
+          3,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          3,
+          3,
+          -1,
+          3,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          4,
+          0,
+          4,
+          0,
+          4,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
       ]
     }
   },
@@ -2538,7 +4529,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 1,
+        "color": 7,
         "points": [
           {
             "x": 2,
@@ -2553,11 +4544,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 14
+        "capacity": 12
       },
       {
         "id": "t2",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 7,
@@ -2572,11 +4563,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 14
+        "capacity": 9
       },
       {
         "id": "t3",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 1,
@@ -2591,7 +4582,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 10
+        "capacity": 9
       },
       {
         "id": "t4",
@@ -2610,11 +4601,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 10
+        "capacity": 8
       },
       {
         "id": "t5",
-        "color": 2,
+        "color": 6,
         "points": [
           {
             "x": 4,
@@ -2625,11 +4616,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 8
+        "capacity": 7
       },
       {
         "id": "t6",
-        "color": 3,
+        "color": 7,
         "points": [
           {
             "x": 5,
@@ -2640,11 +4631,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 8
+        "capacity": 11
       },
       {
         "id": "t7",
-        "color": 3,
+        "color": 6,
         "points": [
           {
             "x": 2,
@@ -2659,147 +4650,147 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 8
+        "capacity": 7
       },
       {
         "id": "t8",
+        "color": 6,
+        "points": [
+          {
+            "x": 7,
+            "y": 3
+          },
+          {
+            "x": 9,
+            "y": 3
+          },
+          {
+            "x": 9,
+            "y": 2
+          }
+        ],
+        "capacity": 13
+      },
+      {
+        "id": "t9",
+        "color": 7,
+        "points": [
+          {
+            "x": 4,
+            "y": 5
+          },
+          {
+            "x": 0,
+            "y": 5
+          },
+          {
+            "x": 0,
+            "y": 6
+          }
+        ],
+        "capacity": 12
+      },
+      {
+        "id": "t10",
+        "color": 7,
+        "points": [
+          {
+            "x": 5,
+            "y": 1
+          },
+          {
+            "x": 9,
+            "y": 1
+          },
+          {
+            "x": 9,
+            "y": 0
+          }
+        ],
+        "capacity": 11
+      },
+      {
+        "id": "t11",
+        "color": 7,
+        "points": [
+          {
+            "x": 4,
+            "y": 6
+          },
+          {
+            "x": 1,
+            "y": 6
+          }
+        ],
+        "capacity": 12
+      },
+      {
+        "id": "t12",
+        "color": 7,
+        "points": [
+          {
+            "x": 5,
+            "y": 0
+          },
+          {
+            "x": 8,
+            "y": 0
+          }
+        ],
+        "capacity": 12
+      },
+      {
+        "id": "t13",
+        "color": 3,
+        "points": [
+          {
+            "x": 2,
+            "y": 2
+          },
+          {
+            "x": 0,
+            "y": 2
+          },
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 1,
+            "y": 0
+          }
+        ],
+        "capacity": 8
+      },
+      {
+        "id": "t14",
+        "color": 7,
+        "points": [
+          {
+            "x": 7,
+            "y": 4
+          },
+          {
+            "x": 9,
+            "y": 4
+          },
+          {
+            "x": 9,
+            "y": 6
+          },
+          {
+            "x": 8,
+            "y": 6
+          }
+        ],
+        "capacity": 11
+      },
+      {
+        "id": "t15",
         "color": 1,
         "points": [
           {
             "x": 7,
-            "y": 3
-          },
-          {
-            "x": 9,
-            "y": 3
-          },
-          {
-            "x": 9,
-            "y": 2
-          }
-        ],
-        "capacity": 8
-      },
-      {
-        "id": "t9",
-        "color": 0,
-        "points": [
-          {
-            "x": 4,
-            "y": 5
-          },
-          {
-            "x": 0,
-            "y": 5
-          },
-          {
-            "x": 0,
-            "y": 6
-          }
-        ],
-        "capacity": 14
-      },
-      {
-        "id": "t10",
-        "color": 4,
-        "points": [
-          {
-            "x": 5,
-            "y": 1
-          },
-          {
-            "x": 9,
-            "y": 1
-          },
-          {
-            "x": 9,
-            "y": 0
-          }
-        ],
-        "capacity": 14
-      },
-      {
-        "id": "t11",
-        "color": 2,
-        "points": [
-          {
-            "x": 4,
-            "y": 6
-          },
-          {
-            "x": 1,
-            "y": 6
-          }
-        ],
-        "capacity": 8
-      },
-      {
-        "id": "t12",
-        "color": 2,
-        "points": [
-          {
-            "x": 5,
-            "y": 0
-          },
-          {
-            "x": 8,
-            "y": 0
-          }
-        ],
-        "capacity": 8
-      },
-      {
-        "id": "t13",
-        "color": 0,
-        "points": [
-          {
-            "x": 2,
-            "y": 2
-          },
-          {
-            "x": 0,
-            "y": 2
-          },
-          {
-            "x": 0,
-            "y": 0
-          },
-          {
-            "x": 1,
-            "y": 0
-          }
-        ],
-        "capacity": 14
-      },
-      {
-        "id": "t14",
-        "color": 0,
-        "points": [
-          {
-            "x": 7,
-            "y": 4
-          },
-          {
-            "x": 9,
-            "y": 4
-          },
-          {
-            "x": 9,
-            "y": 6
-          },
-          {
-            "x": 8,
-            "y": 6
-          }
-        ],
-        "capacity": 14
-      },
-      {
-        "id": "t15",
-        "color": 4,
-        "points": [
-          {
-            "x": 7,
             "y": 2
           },
           {
@@ -2807,7 +4798,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 6
+        "capacity": 7
       },
       {
         "id": "t16",
@@ -2822,11 +4813,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 6
+        "capacity": 7
       },
       {
         "id": "t17",
-        "color": 3,
+        "color": 1,
         "points": [
           {
             "x": 3,
@@ -2837,11 +4828,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 6
+        "capacity": 14
       },
       {
         "id": "t18",
-        "color": 0,
+        "color": 7,
         "points": [
           {
             "x": 6,
@@ -2852,19 +4843,219 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 6
+        "capacity": 12
       }
     ],
     "passengers": {
       "grid": [
-        [0, 0, 0, 0, 0, 1, 0, 4, 0, 0, 0, 0, 0, 0, 4, 0, 1, 0, 0, 0, 0, 0],
-        [3, 4, 0, 1, 4, 1, 0, 4, 3, 2, 3, 3, 2, 3, 4, 0, 1, 4, 1, 0, 4, 3],
-        [3, 4, 0, 1, 4, 1, 0, 4, 3, 2, 3, 3, 2, 3, 4, 0, 1, 4, 1, 0, 4, 3],
-        [3, 4, 0, 1, 4, 1, 4, 4, 3, 2, 3, 3, 2, 3, 4, 4, 1, 4, 1, 0, 4, 3],
-        [3, 4, 3, 2, 4, 0, 2, 1, 3, 2, 3, 3, 2, 3, 1, 2, 0, 4, 2, 3, 4, 3],
-        [3, 4, 4, 2, 2, 0, 2, 1, 0, 1, 0, 0, 1, 0, 1, 2, 0, 2, 2, 4, 4, 3],
-        [3, 4, 4, 4, 2, 0, 2, 1, 0, 1, 0, 0, 1, 0, 1, 2, 0, 2, 4, 4, 4, 3],
-        [3, 4, 4, 4, 4, 0, 2, 1, 0, 1, 0, 0, 1, 0, 1, 2, 0, 4, 4, 4, 4, 3]
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          7,
+          3,
+          3,
+          3,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          3,
+          6,
+          7,
+          3,
+          3,
+          3,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          6,
+          7,
+          3,
+          3,
+          3,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          6,
+          3,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          3,
+          6,
+          3,
+          3,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          3,
+          3,
+          3,
+          3,
+          6,
+          3,
+          3,
+          3,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          3,
+          3,
+          3,
+          3,
+          6,
+          3,
+          3,
+          3,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          7,
+          7,
+          7
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
       ]
     }
   },
@@ -2878,7 +5069,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 2,
+        "color": 4,
         "points": [
           {
             "x": 5,
@@ -2889,11 +5080,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 12
+        "capacity": 10
       },
       {
         "id": "t2",
-        "color": 1,
+        "color": 6,
         "points": [
           {
             "x": 5,
@@ -2904,11 +5095,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 12
+        "capacity": 8
       },
       {
         "id": "t3",
-        "color": 0,
+        "color": 4,
         "points": [
           {
             "x": 10,
@@ -2923,11 +5114,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 14
+        "capacity": 10
       },
       {
         "id": "t4",
-        "color": 3,
+        "color": 2,
         "points": [
           {
             "x": 10,
@@ -2942,7 +5133,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 14
+        "capacity": 6
       },
       {
         "id": "t5",
@@ -2965,7 +5156,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t6",
-        "color": 2,
+        "color": 5,
         "points": [
           {
             "x": 2,
@@ -2980,11 +5171,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 10
+        "capacity": 6
       },
       {
         "id": "t7",
-        "color": 1,
+        "color": 0,
         "points": [
           {
             "x": 5,
@@ -2999,11 +5190,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 12
+        "capacity": 5
       },
       {
         "id": "t8",
-        "color": 3,
+        "color": 0,
         "points": [
           {
             "x": 5,
@@ -3018,11 +5209,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 12
+        "capacity": 5
       },
       {
         "id": "t9",
-        "color": 4,
+        "color": 7,
         "points": [
           {
             "x": 2,
@@ -3033,11 +5224,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 12
+        "capacity": 8
       },
       {
         "id": "t10",
-        "color": 2,
+        "color": 4,
         "points": [
           {
             "x": 2,
@@ -3048,11 +5239,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 12
+        "capacity": 10
       },
       {
         "id": "t11",
-        "color": 3,
+        "color": 6,
         "points": [
           {
             "x": 8,
@@ -3071,11 +5262,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 10
+        "capacity": 8
       },
       {
         "id": "t12",
-        "color": 4,
+        "color": 5,
         "points": [
           {
             "x": 8,
@@ -3094,11 +5285,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 10
+        "capacity": 6
       },
       {
         "id": "t13",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 8,
@@ -3113,7 +5304,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 8
+        "capacity": 6
       },
       {
         "id": "t14",
@@ -3132,11 +5323,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 8
+        "capacity": 9
       },
       {
         "id": "t15",
-        "color": 0,
+        "color": 3,
         "points": [
           {
             "x": 7,
@@ -3147,11 +5338,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 10
+        "capacity": 6
       },
       {
         "id": "t16",
-        "color": 1,
+        "color": 5,
         "points": [
           {
             "x": 7,
@@ -3162,11 +5353,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 10
+        "capacity": 6
       },
       {
         "id": "t17",
-        "color": 0,
+        "color": 6,
         "points": [
           {
             "x": 4,
@@ -3177,11 +5368,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 6
+        "capacity": 9
       },
       {
         "id": "t18",
-        "color": 3,
+        "color": 5,
         "points": [
           {
             "x": 4,
@@ -3196,7 +5387,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t19",
-        "color": 1,
+        "color": 2,
         "points": [
           {
             "x": 3,
@@ -3211,7 +5402,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t20",
-        "color": 4,
+        "color": 6,
         "points": [
           {
             "x": 3,
@@ -3222,20 +5413,335 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 4
+        "capacity": 9
       }
     ],
     "passengers": {
       "grid": [
-        [0, 1, 1, 2, 2, 3, 3, 0, 2, 2, 0, 0, 2, 2, 0, 3, 3, 2, 2, 1, 1, 0],
-        [3, 1, 1, 2, 2, 3, 3, 3, 2, 2, 0, 0, 2, 2, 3, 3, 3, 2, 2, 1, 1, 3],
-        [3, 1, 1, 0, 0, 3, 3, 3, 2, 2, 3, 3, 2, 2, 3, 3, 3, 0, 0, 1, 1, 3],
-        [3, 1, 1, 0, 0, 4, 4, 4, 0, 2, 3, 3, 2, 0, 4, 4, 4, 0, 0, 1, 1, 3],
-        [2, 4, 1, 4, 1, 0, 4, 4, 0, 0, 2, 2, 0, 0, 4, 4, 0, 1, 4, 1, 4, 2],
-        [1, 4, 4, 4, 1, 1, 4, 2, 0, 0, 2, 2, 0, 0, 2, 4, 1, 1, 4, 4, 4, 1],
-        [1, 4, 4, 3, 1, 1, 4, 2, 2, 0, 2, 2, 0, 2, 2, 4, 1, 1, 3, 4, 4, 1],
-        [4, 4, 4, 3, 3, 1, 0, 2, 2, 3, 0, 0, 3, 2, 2, 0, 1, 3, 3, 4, 4, 4],
-        [4, 1, 1, 1, 3, 3, 0, 0, 2, 3, 3, 3, 3, 2, 0, 0, 3, 3, 1, 1, 1, 4]
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          4,
+          4,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          4,
+          4,
+          -1,
+          -1,
+          -1,
+          -1,
+          4,
+          4,
+          4,
+          4,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          4,
+          4,
+          4,
+          4,
+          -1,
+          -1,
+          4,
+          4,
+          3,
+          3,
+          4,
+          4,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          4,
+          4,
+          3,
+          3,
+          4,
+          4,
+          -1,
+          4,
+          4,
+          3,
+          3,
+          4,
+          4,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          4,
+          4,
+          3,
+          3,
+          4,
+          4,
+          -1,
+          -1,
+          4,
+          4,
+          4,
+          4,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          4,
+          4,
+          4,
+          4,
+          -1,
+          0,
+          0,
+          -1,
+          4,
+          4,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          4,
+          4,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          2,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          2,
+          0,
+          0,
+          3,
+          3,
+          0,
+          0,
+          2,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          2,
+          0,
+          0,
+          3,
+          3,
+          0,
+          0,
+          2,
+          7,
+          7,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          2,
+          7,
+          7,
+          0,
+          0,
+          0,
+          -1,
+          2,
+          7,
+          7,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          2,
+          7,
+          7,
+          0,
+          0,
+          -1,
+          -1,
+          2,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          2,
+          -1,
+          -1,
+          -1,
+          2,
+          -1,
+          -1,
+          2,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
       ]
     }
   },
@@ -3249,7 +5755,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 1,
+        "color": 2,
         "points": [
           {
             "x": 2,
@@ -3264,11 +5770,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 14
+        "capacity": 12
       },
       {
         "id": "t2",
-        "color": 3,
+        "color": 6,
         "points": [
           {
             "x": 9,
@@ -3283,11 +5789,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 14
+        "capacity": 7
       },
       {
         "id": "t3",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 2,
@@ -3302,11 +5808,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 12
+        "capacity": 3
       },
       {
         "id": "t4",
-        "color": 5,
+        "color": 4,
         "points": [
           {
             "x": 9,
@@ -3321,11 +5827,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 12
+        "capacity": 8
       },
       {
         "id": "t5",
-        "color": 0,
+        "color": 2,
         "points": [
           {
             "x": 4,
@@ -3340,11 +5846,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 12
+        "capacity": 10
       },
       {
         "id": "t6",
-        "color": 4,
+        "color": 7,
         "points": [
           {
             "x": 7,
@@ -3363,7 +5869,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t7",
-        "color": 0,
+        "color": 3,
         "points": [
           {
             "x": 4,
@@ -3378,11 +5884,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 12
+        "capacity": 3
       },
       {
         "id": "t8",
-        "color": 2,
+        "color": 5,
         "points": [
           {
             "x": 7,
@@ -3397,11 +5903,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 12
+        "capacity": 18
       },
       {
         "id": "t9",
-        "color": 5,
+        "color": 4,
         "points": [
           {
             "x": 5,
@@ -3412,11 +5918,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 8
+        "capacity": 4
       },
       {
         "id": "t10",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 6,
@@ -3427,11 +5933,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 8
+        "capacity": 11
       },
       {
         "id": "t11",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 5,
@@ -3446,7 +5952,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t12",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 6,
@@ -3457,11 +5963,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 8
+        "capacity": 17
       },
       {
         "id": "t13",
-        "color": 1,
+        "color": 0,
         "points": [
           {
             "x": 5,
@@ -3476,7 +5982,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t14",
-        "color": 5,
+        "color": 0,
         "points": [
           {
             "x": 6,
@@ -3487,11 +5993,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 8
+        "capacity": 5
       },
       {
         "id": "t15",
-        "color": 1,
+        "color": 7,
         "points": [
           {
             "x": 5,
@@ -3502,11 +6008,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 8
+        "capacity": 11
       },
       {
         "id": "t16",
-        "color": 3,
+        "color": 0,
         "points": [
           {
             "x": 6,
@@ -3517,11 +6023,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 8
+        "capacity": 17
       },
       {
         "id": "t17",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 3,
@@ -3536,11 +6042,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 8
+        "capacity": 5
       },
       {
         "id": "t18",
-        "color": 2,
+        "color": 4,
         "points": [
           {
             "x": 8,
@@ -3555,11 +6061,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 8
+        "capacity": 4
       },
       {
         "id": "t19",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 3,
@@ -3574,7 +6080,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 8
+        "capacity": 4
       },
       {
         "id": "t20",
@@ -3593,7 +6099,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 8
+        "capacity": 13
       },
       {
         "id": "t21",
@@ -3608,11 +6114,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 6
+        "capacity": 11
       },
       {
         "id": "t22",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 8,
@@ -3623,11 +6129,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 6
+        "capacity": 15
       },
       {
         "id": "t23",
-        "color": 3,
+        "color": 5,
         "points": [
           {
             "x": 3,
@@ -3638,11 +6144,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 6
+        "capacity": 9
       },
       {
         "id": "t24",
-        "color": 0,
+        "color": 5,
         "points": [
           {
             "x": 8,
@@ -3653,21 +6159,266 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 6
+        "capacity": 10
       }
     ],
     "passengers": {
       "grid": [
-        [2, 2, 0, 0, 0, 2, 2, 5, 2, 0, 2, 2, 0, 2, 5, 2, 2, 0, 0, 0, 2, 2],
-        [1, 2, 4, 4, 0, 3, 5, 5, 1, 0, 2, 2, 0, 1, 5, 5, 3, 0, 4, 4, 2, 1],
-        [5, 5, 4, 4, 0, 3, 5, 4, 1, 0, 1, 1, 0, 1, 4, 5, 3, 0, 4, 4, 5, 5],
-        [5, 5, 1, 1, 0, 0, 3, 4, 5, 4, 5, 5, 4, 5, 4, 3, 0, 0, 1, 1, 5, 5],
-        [2, 1, 1, 1, 2, 0, 3, 4, 0, 4, 4, 4, 4, 0, 4, 3, 0, 2, 1, 1, 1, 2],
-        [2, 1, 1, 0, 2, 3, 3, 3, 0, 0, 4, 4, 0, 0, 3, 3, 3, 2, 0, 1, 1, 2],
-        [2, 1, 1, 0, 2, 2, 4, 4, 0, 0, 0, 0, 0, 0, 4, 4, 2, 2, 0, 1, 1, 2],
-        [2, 1, 1, 3, 3, 2, 4, 4, 4, 5, 5, 5, 5, 4, 4, 4, 2, 3, 3, 1, 1, 2],
-        [5, 1, 1, 3, 3, 2, 4, 4, 4, 5, 5, 5, 5, 4, 4, 4, 2, 3, 3, 1, 1, 5],
-        [5, 3, 1, 3, 3, 3, 3, 3, 4, 5, 5, 5, 5, 4, 3, 3, 3, 3, 3, 1, 3, 5]
+        [
+          0,
+          0,
+          0,
+          0,
+          7,
+          7,
+          7,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7,
+          7,
+          7,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7,
+          7,
+          7,
+          4,
+          4,
+          4,
+          4,
+          5,
+          3,
+          5,
+          5
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          0,
+          4,
+          0,
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          3,
+          3,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          5,
+          5,
+          5,
+          5
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          4,
+          0,
+          0,
+          4,
+          1,
+          1,
+          1,
+          5,
+          5,
+          5,
+          5
+        ],
+        [
+          6,
+          2,
+          2,
+          2,
+          4,
+          1,
+          4,
+          1,
+          1,
+          1,
+          1,
+          0,
+          5,
+          5,
+          5
+        ],
+        [
+          6,
+          5,
+          6,
+          5,
+          1,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7,
+          0,
+          3,
+          0,
+          3
+        ],
+        [
+          5,
+          6,
+          5,
+          6,
+          1,
+          1,
+          1,
+          7,
+          7,
+          3,
+          7,
+          3,
+          0,
+          3,
+          0
+        ],
+        [
+          6,
+          5,
+          6,
+          5,
+          1,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7,
+          0,
+          3,
+          0,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          2,
+          2,
+          2,
+          5,
+          5,
+          5,
+          5
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          5,
+          5,
+          5,
+          5
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          4,
+          7,
+          7,
+          7,
+          5,
+          5,
+          5,
+          5
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          4,
+          3,
+          4,
+          4,
+          2,
+          2,
+          2,
+          5,
+          5,
+          5,
+          5
+        ]
       ]
     }
   },
@@ -3681,7 +6432,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 0,
@@ -3696,11 +6447,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 20
+        "capacity": 18
       },
       {
         "id": "t2",
-        "color": 5,
+        "color": 2,
         "points": [
           {
             "x": 11,
@@ -3715,7 +6466,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 20
+        "capacity": 8
       },
       {
         "id": "t3",
@@ -3738,11 +6489,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 20
+        "capacity": 11
       },
       {
         "id": "t4",
-        "color": 4,
+        "color": 6,
         "points": [
           {
             "x": 9,
@@ -3761,11 +6512,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 20
+        "capacity": 15
       },
       {
         "id": "t5",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 0,
@@ -3776,11 +6527,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 10
+        "capacity": 11
       },
       {
         "id": "t6",
-        "color": 5,
+        "color": 3,
         "points": [
           {
             "x": 11,
@@ -3791,52 +6542,52 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 10
+        "capacity": 12
       },
       {
         "id": "t7",
-        "color": 5,
-        "points": [
-          {
-            "x": 5,
-            "y": 6
-          },
-          {
-            "x": 3,
-            "y": 6
-          },
-          {
-            "x": 3,
-            "y": 0
-          }
-        ],
-        "capacity": 22
-      },
-      {
-        "id": "t8",
-        "color": 0,
-        "points": [
-          {
-            "x": 6,
-            "y": 6
-          },
-          {
-            "x": 8,
-            "y": 6
-          },
-          {
-            "x": 8,
-            "y": 0
-          }
-        ],
-        "capacity": 22
-      },
-      {
-        "id": "t9",
         "color": 1,
         "points": [
           {
             "x": 5,
+            "y": 6
+          },
+          {
+            "x": 3,
+            "y": 6
+          },
+          {
+            "x": 3,
+            "y": 0
+          }
+        ],
+        "capacity": 18
+      },
+      {
+        "id": "t8",
+        "color": 5,
+        "points": [
+          {
+            "x": 6,
+            "y": 6
+          },
+          {
+            "x": 8,
+            "y": 6
+          },
+          {
+            "x": 8,
+            "y": 0
+          }
+        ],
+        "capacity": 17
+      },
+      {
+        "id": "t9",
+        "color": 5,
+        "points": [
+          {
+            "x": 5,
             "y": 5
           },
           {
@@ -3848,11 +6599,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 14
+        "capacity": 9
       },
       {
         "id": "t10",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 6,
@@ -3867,11 +6618,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 14
+        "capacity": 18
       },
       {
         "id": "t11",
-        "color": 3,
+        "color": 6,
         "points": [
           {
             "x": 5,
@@ -3882,11 +6633,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 10
+        "capacity": 17
       },
       {
         "id": "t12",
-        "color": 0,
+        "color": 3,
         "points": [
           {
             "x": 6,
@@ -3897,7 +6648,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 10
+        "capacity": 16
       },
       {
         "id": "t13",
@@ -3912,11 +6663,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 6
+        "capacity": 18
       },
       {
         "id": "t14",
-        "color": 4,
+        "color": 5,
         "points": [
           {
             "x": 5,
@@ -3927,11 +6678,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 6
+        "capacity": 9
       },
       {
         "id": "t15",
-        "color": 4,
+        "color": 6,
         "points": [
           {
             "x": 2,
@@ -3942,7 +6693,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 6
+        "capacity": 15
       },
       {
         "id": "t16",
@@ -3957,20 +6708,267 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 6
+        "capacity": 12
       }
     ],
     "passengers": {
       "grid": [
-        [5, 5, 0, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 0, 0, 0, 0, 0, 5, 5],
-        [0, 0, 0, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 0, 0, 0],
-        [1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1],
-        [2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2],
-        [2, 2, 2, 1, 1, 1, 4, 4, 4, 2, 2, 2, 2, 2, 2, 4, 4, 4, 1, 1, 1, 2, 2, 2],
-        [5, 5, 5, 5, 5, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 5, 5, 5, 5, 5],
-        [4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 4, 4],
-        [3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3],
-        [3, 3, 3, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 3, 3, 3]
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          6,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          6,
+          1,
+          1,
+          1,
+          5,
+          5,
+          1,
+          1,
+          1,
+          6,
+          6,
+          1
+        ],
+        [
+          1,
+          1,
+          6,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          3,
+          3,
+          6,
+          6,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          1,
+          3,
+          3,
+          6,
+          3,
+          1,
+          1,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          1,
+          3,
+          3,
+          6,
+          3,
+          3,
+          3,
+          3,
+          5,
+          1
+        ],
+        [
+          1,
+          5,
+          5,
+          3,
+          3,
+          3,
+          6,
+          6,
+          3,
+          3,
+          3,
+          5,
+          5,
+          3
+        ],
+        [
+          1,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          5,
+          5,
+          1
+        ],
+        [
+          1,
+          5,
+          5,
+          5,
+          6,
+          3,
+          3,
+          3,
+          3,
+          6,
+          6,
+          5,
+          5,
+          1
+        ],
+        [
+          1,
+          5,
+          5,
+          5,
+          6,
+          3,
+          3,
+          3,
+          3,
+          3,
+          6,
+          5,
+          5,
+          1
+        ],
+        [
+          1,
+          5,
+          5,
+          6,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          6,
+          5,
+          5,
+          1
+        ],
+        [
+          1,
+          5,
+          5,
+          6,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          6,
+          5,
+          5,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          6,
+          3,
+          3,
+          3,
+          3,
+          6,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          6,
+          5,
+          5,
+          5,
+          3,
+          6,
+          6,
+          6,
+          6,
+          5,
+          2,
+          2
+        ],
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
       ]
     }
   },
@@ -3984,7 +6982,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 4,
+        "color": 2,
         "points": [
           {
             "x": 1,
@@ -4000,11 +6998,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 18
+        "capacity": 10
       },
       {
         "id": "t2",
-        "color": 2,
+        "color": 4,
         "points": [
           {
             "x": 8,
@@ -4020,176 +7018,176 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 18
+        "capacity": 10
       },
       {
         "id": "t3",
-        "color": 1,
-        "points": [
-          {
-            "x": 3,
-            "y": 3
-          },
-          {
-            "x": 3,
-            "y": 5
-          },
-          {
-            "x": 1,
-            "y": 5
-          }
-        ],
-        "capacity": 12
-      },
-      {
-        "id": "t4",
-        "color": 3,
-        "points": [
-          {
-            "x": 6,
-            "y": 3
-          },
-          {
-            "x": 6,
-            "y": 5
-          },
-          {
-            "x": 8,
-            "y": 5
-          }
-        ],
-        "capacity": 12
-      },
-      {
-        "id": "t5",
-        "color": 0,
-        "points": [
-          {
-            "x": 4,
-            "y": 2
-          },
-          {
-            "x": 1,
-            "y": 2
-          }
-        ],
-        "capacity": 10
-      },
-      {
-        "id": "t6",
-        "color": 1,
-        "points": [
-          {
-            "x": 5,
-            "y": 2
-          },
-          {
-            "x": 8,
-            "y": 2
-          }
-        ],
-        "capacity": 10
-      },
-      {
-        "id": "t7",
-        "color": 1,
-        "points": [
-          {
-            "x": 4,
-            "y": 1
-          },
-          {
-            "x": 0,
-            "y": 1
-          },
-          {
-            "x": 0,
-            "y": 0
-          }
-        ],
-        "capacity": 16
-      },
-      {
-        "id": "t8",
-        "color": 3,
-        "points": [
-          {
-            "x": 5,
-            "y": 1
-          },
-          {
-            "x": 9,
-            "y": 1
-          },
-          {
-            "x": 9,
-            "y": 0
-          }
-        ],
-        "capacity": 16
-      },
-      {
-        "id": "t9",
         "color": 4,
         "points": [
           {
-            "x": 2,
+            "x": 3,
             "y": 3
           },
           {
-            "x": 0,
-            "y": 3
+            "x": 3,
+            "y": 5
           },
           {
-            "x": 0,
-            "y": 2
+            "x": 1,
+            "y": 5
           }
         ],
         "capacity": 10
       },
       {
-        "id": "t10",
-        "color": 2,
-        "points": [
-          {
-            "x": 7,
-            "y": 3
-          },
-          {
-            "x": 9,
-            "y": 3
-          },
-          {
-            "x": 9,
-            "y": 2
-          }
-        ],
-        "capacity": 10
-      },
-      {
-        "id": "t11",
-        "color": 2,
-        "points": [
-          {
-            "x": 2,
-            "y": 4
-          },
-          {
-            "x": 0,
-            "y": 4
-          },
-          {
-            "x": 0,
-            "y": 6
-          }
-        ],
-        "capacity": 12
-      },
-      {
-        "id": "t12",
+        "id": "t4",
         "color": 0,
         "points": [
           {
+            "x": 6,
+            "y": 3
+          },
+          {
+            "x": 6,
+            "y": 5
+          },
+          {
+            "x": 8,
+            "y": 5
+          }
+        ],
+        "capacity": 15
+      },
+      {
+        "id": "t5",
+        "color": 2,
+        "points": [
+          {
+            "x": 4,
+            "y": 2
+          },
+          {
+            "x": 1,
+            "y": 2
+          }
+        ],
+        "capacity": 11
+      },
+      {
+        "id": "t6",
+        "color": 3,
+        "points": [
+          {
+            "x": 5,
+            "y": 2
+          },
+          {
+            "x": 8,
+            "y": 2
+          }
+        ],
+        "capacity": 14
+      },
+      {
+        "id": "t7",
+        "color": 6,
+        "points": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 0,
+            "y": 1
+          },
+          {
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "capacity": 11
+      },
+      {
+        "id": "t8",
+        "color": 4,
+        "points": [
+          {
+            "x": 5,
+            "y": 1
+          },
+          {
+            "x": 9,
+            "y": 1
+          },
+          {
+            "x": 9,
+            "y": 0
+          }
+        ],
+        "capacity": 10
+      },
+      {
+        "id": "t9",
+        "color": 0,
+        "points": [
+          {
+            "x": 2,
+            "y": 3
+          },
+          {
+            "x": 0,
+            "y": 3
+          },
+          {
+            "x": 0,
+            "y": 2
+          }
+        ],
+        "capacity": 14
+      },
+      {
+        "id": "t10",
+        "color": 4,
+        "points": [
+          {
+            "x": 7,
+            "y": 3
+          },
+          {
+            "x": 9,
+            "y": 3
+          },
+          {
+            "x": 9,
+            "y": 2
+          }
+        ],
+        "capacity": 20
+      },
+      {
+        "id": "t11",
+        "color": 0,
+        "points": [
+          {
+            "x": 2,
+            "y": 4
+          },
+          {
+            "x": 0,
+            "y": 4
+          },
+          {
+            "x": 0,
+            "y": 6
+          }
+        ],
+        "capacity": 14
+      },
+      {
+        "id": "t12",
+        "color": 4,
+        "points": [
+          {
             "x": 7,
             "y": 4
           },
@@ -4202,7 +7200,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 12
+        "capacity": 10
       },
       {
         "id": "t13",
@@ -4217,7 +7215,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 19
       },
       {
         "id": "t14",
@@ -4232,19 +7230,221 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 14
       }
     ],
     "passengers": {
       "grid": [
-        [2, 2, 2, 4, 4, 2, 4, 4, 4, 2, 2, 2, 2, 4, 4, 4, 2, 4, 4, 2, 2, 2],
-        [1, 2, 4, 4, 4, 2, 4, 4, 4, 4, 2, 2, 4, 4, 4, 4, 2, 4, 4, 4, 2, 1],
-        [4, 4, 1, 0, 0, 1, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 1, 0, 0, 1, 4, 4],
-        [4, 4, 1, 0, 0, 4, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 4, 0, 0, 1, 4, 4],
-        [1, 1, 2, 2, 2, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 4, 2, 2, 2, 1, 1],
-        [1, 1, 2, 2, 2, 0, 1, 1, 1, 1, 4, 4, 1, 1, 1, 1, 0, 2, 2, 2, 1, 1],
-        [3, 3, 3, 3, 3, 3, 3, 0, 0, 0, 2, 2, 0, 0, 0, 3, 3, 3, 3, 3, 3, 3],
-        [3, 3, 3, 3, 3, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 3]
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          6,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          2,
+          2,
+          6,
+          2,
+          2,
+          4,
+          4,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          4,
+          4
+        ],
+        [
+          4,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          6,
+          4
+        ],
+        [
+          4,
+          4,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          6,
+          4
+        ],
+        [
+          4,
+          4,
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          4,
+          4,
+          4
+        ],
+        [
+          3,
+          3,
+          4,
+          4,
+          0,
+          0,
+          0,
+          0,
+          6,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          3,
+          3,
+          4,
+          4,
+          4,
+          0,
+          0,
+          6,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          3,
+          4,
+          4,
+          4,
+          4,
+          6,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
       ]
     }
   },
@@ -4258,7 +7458,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 4,
+        "color": 1,
         "points": [
           {
             "x": 4,
@@ -4269,11 +7469,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 21
       },
       {
         "id": "t2",
-        "color": 0,
+        "color": 7,
         "points": [
           {
             "x": 6,
@@ -4284,11 +7484,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 10
+        "capacity": 24
       },
       {
         "id": "t3",
-        "color": 5,
+        "color": 3,
         "points": [
           {
             "x": 8,
@@ -4303,11 +7503,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 14
+        "capacity": 25
       },
       {
         "id": "t4",
-        "color": 3,
+        "color": 6,
         "points": [
           {
             "x": 2,
@@ -4322,11 +7522,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 12
+        "capacity": 5
       },
       {
         "id": "t5",
-        "color": 4,
+        "color": 5,
         "points": [
           {
             "x": 9,
@@ -4342,11 +7542,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 10
+        "capacity": 6
       },
       {
         "id": "t6",
-        "color": 0,
+        "color": 7,
         "points": [
           {
             "x": 1,
@@ -4362,11 +7562,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 10
+        "capacity": 24
       },
       {
         "id": "t7",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 5,
@@ -4385,66 +7585,66 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t8",
-        "color": 3,
-        "points": [
-          {
-            "x": 5,
-            "y": 4
-          },
-          {
-            "x": 10,
-            "y": 4
-          },
-          {
-            "x": 10,
-            "y": 6
-          }
-        ],
-        "capacity": 20
-      },
-      {
-        "id": "t9",
-        "color": 1,
-        "points": [
-          {
-            "x": 7,
-            "y": 2
-          },
-          {
-            "x": 7,
-            "y": 1
-          },
-          {
-            "x": 1,
-            "y": 1
-          }
-        ],
-        "capacity": 20
-      },
-      {
-        "id": "t10",
-        "color": 4,
-        "points": [
-          {
-            "x": 3,
-            "y": 5
-          },
-          {
-            "x": 3,
-            "y": 6
-          },
-          {
-            "x": 9,
-            "y": 6
-          }
-        ],
-        "capacity": 20
-      },
-      {
-        "id": "t11",
         "color": 0,
         "points": [
           {
+            "x": 5,
+            "y": 4
+          },
+          {
+            "x": 10,
+            "y": 4
+          },
+          {
+            "x": 10,
+            "y": 6
+          }
+        ],
+        "capacity": 17
+      },
+      {
+        "id": "t9",
+        "color": 7,
+        "points": [
+          {
+            "x": 7,
+            "y": 2
+          },
+          {
+            "x": 7,
+            "y": 1
+          },
+          {
+            "x": 1,
+            "y": 1
+          }
+        ],
+        "capacity": 23
+      },
+      {
+        "id": "t10",
+        "color": 2,
+        "points": [
+          {
+            "x": 3,
+            "y": 5
+          },
+          {
+            "x": 3,
+            "y": 6
+          },
+          {
+            "x": 9,
+            "y": 6
+          }
+        ],
+        "capacity": 3
+      },
+      {
+        "id": "t11",
+        "color": 7,
+        "points": [
+          {
             "x": 6,
             "y": 2
           },
@@ -4461,11 +7661,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 16
+        "capacity": 23
       },
       {
         "id": "t12",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 4,
@@ -4484,11 +7684,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 16
+        "capacity": 9
       },
       {
         "id": "t13",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 1,
@@ -4500,11 +7700,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 10
+        "capacity": 3
       },
       {
         "id": "t14",
-        "color": 2,
+        "color": 0,
         "points": [
           {
             "x": 9,
@@ -4516,20 +7716,251 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 10
+        "capacity": 5
       }
     ],
     "passengers": {
       "grid": [
-        [0, 0, 5, 1, 1, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 1, 1, 5, 0, 0],
-        [0, 1, 1, 1, 1, 1, 1, 1, 5, 0, 0, 0, 0, 5, 1, 1, 1, 1, 1, 1, 1, 0],
-        [0, 1, 1, 1, 1, 1, 1, 0, 5, 0, 0, 0, 0, 5, 0, 1, 1, 1, 1, 1, 1, 0],
-        [4, 2, 2, 2, 2, 2, 0, 0, 1, 4, 4, 4, 4, 1, 0, 0, 2, 2, 2, 2, 2, 4],
-        [2, 2, 2, 2, 2, 2, 0, 4, 0, 4, 4, 4, 4, 0, 4, 0, 2, 2, 2, 2, 2, 2],
-        [2, 3, 3, 4, 4, 4, 4, 4, 4, 2, 2, 2, 2, 4, 4, 4, 4, 4, 4, 3, 3, 2],
-        [1, 3, 3, 4, 4, 4, 4, 4, 4, 5, 2, 2, 5, 4, 4, 4, 4, 4, 4, 3, 3, 1],
-        [3, 3, 3, 3, 3, 3, 4, 0, 0, 5, 1, 1, 5, 0, 0, 4, 3, 3, 3, 3, 3, 3],
-        [3, 3, 3, 3, 3, 3, 4, 0, 0, 0, 5, 5, 0, 0, 0, 4, 3, 3, 3, 3, 3, 3]
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          0,
+          0,
+          0,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          5,
+          3,
+          5,
+          7,
+          7,
+          3,
+          3
+        ],
+        [
+          7,
+          3,
+          3,
+          3,
+          7,
+          7,
+          5,
+          3,
+          5,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          1,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          3,
+          3,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          3,
+          3,
+          7,
+          3,
+          3,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          3,
+          3,
+          3,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          3,
+          3,
+          3,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          2,
+          2,
+          2,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          5,
+          6,
+          6,
+          3,
+          3,
+          6,
+          0,
+          3,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          5,
+          6,
+          6,
+          1,
+          3,
+          3,
+          1,
+          1,
+          3,
+          7,
+          7,
+          7
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
       ]
     }
   },
@@ -4558,11 +7989,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 12
+        "capacity": 16
       },
       {
         "id": "t2",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 2,
@@ -4577,11 +8008,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 12
+        "capacity": 13
       },
       {
         "id": "t3",
-        "color": 2,
+        "color": 0,
         "points": [
           {
             "x": 7,
@@ -4596,11 +8027,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 6
       },
       {
         "id": "t4",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 7,
@@ -4615,11 +8046,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 16
+        "capacity": 15
       },
       {
         "id": "t5",
-        "color": 3,
+        "color": 4,
         "points": [
           {
             "x": 5,
@@ -4630,11 +8061,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 12
+        "capacity": 9
       },
       {
         "id": "t6",
-        "color": 3,
+        "color": 1,
         "points": [
           {
             "x": 5,
@@ -4645,11 +8076,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 12
+        "capacity": 15
       },
       {
         "id": "t7",
-        "color": 4,
+        "color": 0,
         "points": [
           {
             "x": 1,
@@ -4660,11 +8091,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 8
+        "capacity": 16
       },
       {
         "id": "t8",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 1,
@@ -4673,36 +8104,36 @@ export const PREMADE_LEVELS: Level[] = [
           {
             "x": 4,
             "y": 7
+          }
+        ],
+        "capacity": 16
+      },
+      {
+        "id": "t9",
+        "color": 4,
+        "points": [
+          {
+            "x": 3,
+            "y": 3
+          },
+          {
+            "x": 3,
+            "y": 2
+          },
+          {
+            "x": 1,
+            "y": 2
+          },
+          {
+            "x": 1,
+            "y": 1
           }
         ],
         "capacity": 8
       },
       {
-        "id": "t9",
-        "color": 3,
-        "points": [
-          {
-            "x": 3,
-            "y": 3
-          },
-          {
-            "x": 3,
-            "y": 2
-          },
-          {
-            "x": 1,
-            "y": 2
-          },
-          {
-            "x": 1,
-            "y": 1
-          }
-        ],
-        "capacity": 10
-      },
-      {
         "id": "t10",
-        "color": 1,
+        "color": 4,
         "points": [
           {
             "x": 3,
@@ -4721,11 +8152,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 10
+        "capacity": 9
       },
       {
         "id": "t11",
-        "color": 0,
+        "color": 5,
         "points": [
           {
             "x": 5,
@@ -4740,56 +8171,56 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 16
+        "capacity": 11
       },
       {
         "id": "t12",
-        "color": 1,
-        "points": [
-          {
-            "x": 5,
-            "y": 5
-          },
-          {
-            "x": 5,
-            "y": 6
-          },
-          {
-            "x": 10,
-            "y": 6
-          }
-        ],
-        "capacity": 16
-      },
-      {
-        "id": "t13",
-        "color": 2,
-        "points": [
-          {
-            "x": 5,
-            "y": 3
-          },
-          {
-            "x": 4,
-            "y": 3
-          },
-          {
-            "x": 4,
-            "y": 1
-          },
-          {
-            "x": 2,
-            "y": 1
-          }
-        ],
-        "capacity": 12
-      },
-      {
-        "id": "t14",
         "color": 4,
         "points": [
           {
             "x": 5,
+            "y": 5
+          },
+          {
+            "x": 5,
+            "y": 6
+          },
+          {
+            "x": 10,
+            "y": 6
+          }
+        ],
+        "capacity": 9
+      },
+      {
+        "id": "t13",
+        "color": 1,
+        "points": [
+          {
+            "x": 5,
+            "y": 3
+          },
+          {
+            "x": 4,
+            "y": 3
+          },
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 2,
+            "y": 1
+          }
+        ],
+        "capacity": 15
+      },
+      {
+        "id": "t14",
+        "color": 1,
+        "points": [
+          {
+            "x": 5,
             "y": 4
           },
           {
@@ -4805,11 +8236,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 12
+        "capacity": 15
       },
       {
         "id": "t15",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 11,
@@ -4825,11 +8256,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 16
+        "capacity": 15
       },
       {
         "id": "t16",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 11,
@@ -4845,11 +8276,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 16
+        "capacity": 8
       },
       {
         "id": "t17",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 9,
@@ -4860,11 +8291,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 6
+        "capacity": 13
       },
       {
         "id": "t18",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 9,
@@ -4875,20 +8306,263 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 6
+        "capacity": 15
       }
     ],
     "passengers": {
       "grid": [
-        [4, 1, 1, 2, 2, 2, 4, 5, 5, 4, 5, 4, 4, 5, 4, 5, 5, 4, 2, 2, 2, 1, 1, 4],
-        [4, 1, 1, 2, 2, 2, 3, 2, 5, 5, 5, 5, 5, 5, 5, 5, 2, 3, 2, 2, 2, 1, 1, 4],
-        [4, 1, 1, 2, 3, 3, 3, 5, 5, 5, 2, 5, 5, 2, 5, 5, 5, 3, 3, 3, 2, 1, 1, 4],
-        [1, 1, 1, 1, 3, 3, 0, 5, 5, 5, 2, 5, 5, 2, 5, 5, 5, 0, 3, 3, 1, 1, 1, 1],
-        [1, 4, 4, 5, 5, 0, 0, 5, 5, 3, 2, 2, 2, 2, 3, 5, 5, 0, 0, 5, 5, 4, 4, 1],
-        [1, 4, 4, 0, 0, 0, 0, 3, 5, 3, 3, 2, 2, 3, 3, 5, 3, 0, 0, 0, 0, 4, 4, 1],
-        [1, 2, 2, 4, 4, 0, 3, 3, 3, 3, 3, 2, 2, 3, 3, 3, 3, 3, 0, 4, 4, 2, 2, 1],
-        [4, 2, 2, 4, 4, 0, 3, 1, 3, 1, 1, 1, 1, 1, 1, 3, 1, 3, 0, 4, 4, 2, 2, 4],
-        [4, 2, 2, 2, 2, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 2, 2, 2, 2, 4]
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3,
+          3,
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          4,
+          4,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          4,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          1
+        ],
+        [
+          3,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          5,
+          3
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          3,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          4,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          5,
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          1,
+          1
+        ]
       ]
     }
   },
@@ -4902,7 +8576,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 1,
+        "color": 7,
         "points": [
           {
             "x": 0,
@@ -4918,11 +8592,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 20
+        "capacity": 12
       },
       {
         "id": "t2",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 11,
@@ -4938,11 +8612,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 20
+        "capacity": 21
       },
       {
         "id": "t3",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 5,
@@ -4953,136 +8627,136 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 14
+        "capacity": 21
       },
       {
         "id": "t4",
-        "color": 0,
-        "points": [
-          {
-            "x": 6,
-            "y": 7
-          },
-          {
-            "x": 11,
-            "y": 7
-          }
-        ],
-        "capacity": 14
-      },
-      {
-        "id": "t5",
-        "color": 1,
-        "points": [
-          {
-            "x": 5,
-            "y": 5
-          },
-          {
-            "x": 5,
-            "y": 6
-          },
-          {
-            "x": 0,
-            "y": 6
-          }
-        ],
-        "capacity": 18
-      },
-      {
-        "id": "t6",
-        "color": 3,
-        "points": [
-          {
-            "x": 6,
-            "y": 5
-          },
-          {
-            "x": 6,
-            "y": 6
-          },
-          {
-            "x": 11,
-            "y": 6
-          }
-        ],
-        "capacity": 18
-      },
-      {
-        "id": "t7",
-        "color": 3,
-        "points": [
-          {
-            "x": 3,
-            "y": 1
-          },
-          {
-            "x": 0,
-            "y": 1
-          }
-        ],
-        "capacity": 8
-      },
-      {
-        "id": "t8",
-        "color": 3,
-        "points": [
-          {
-            "x": 8,
-            "y": 1
-          },
-          {
-            "x": 11,
-            "y": 1
-          }
-        ],
-        "capacity": 8
-      },
-      {
-        "id": "t9",
-        "color": 0,
-        "points": [
-          {
-            "x": 4,
-            "y": 1
-          },
-          {
-            "x": 4,
-            "y": 2
-          },
-          {
-            "x": 0,
-            "y": 2
-          }
-        ],
-        "isDoubleHeaded": true,
-        "capacity": 14
-      },
-      {
-        "id": "t10",
-        "color": 0,
-        "points": [
-          {
-            "x": 7,
-            "y": 1
-          },
-          {
-            "x": 7,
-            "y": 2
-          },
-          {
-            "x": 11,
-            "y": 2
-          }
-        ],
-        "isDoubleHeaded": true,
-        "capacity": 14
-      },
-      {
-        "id": "t11",
         "color": 2,
         "points": [
           {
+            "x": 6,
+            "y": 7
+          },
+          {
+            "x": 11,
+            "y": 7
+          }
+        ],
+        "capacity": 17
+      },
+      {
+        "id": "t5",
+        "color": 3,
+        "points": [
+          {
+            "x": 5,
+            "y": 5
+          },
+          {
+            "x": 5,
+            "y": 6
+          },
+          {
+            "x": 0,
+            "y": 6
+          }
+        ],
+        "capacity": 21
+      },
+      {
+        "id": "t6",
+        "color": 5,
+        "points": [
+          {
+            "x": 6,
+            "y": 5
+          },
+          {
+            "x": 6,
+            "y": 6
+          },
+          {
+            "x": 11,
+            "y": 6
+          }
+        ],
+        "capacity": 21
+      },
+      {
+        "id": "t7",
+        "color": 7,
+        "points": [
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 0,
+            "y": 1
+          }
+        ],
+        "capacity": 12
+      },
+      {
+        "id": "t8",
+        "color": 7,
+        "points": [
+          {
+            "x": 8,
+            "y": 1
+          },
+          {
+            "x": 11,
+            "y": 1
+          }
+        ],
+        "capacity": 12
+      },
+      {
+        "id": "t9",
+        "color": 7,
+        "points": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 4,
+            "y": 2
+          },
+          {
+            "x": 0,
+            "y": 2
+          }
+        ],
+        "isDoubleHeaded": true,
+        "capacity": 12
+      },
+      {
+        "id": "t10",
+        "color": 6,
+        "points": [
+          {
+            "x": 7,
+            "y": 1
+          },
+          {
+            "x": 7,
+            "y": 2
+          },
+          {
+            "x": 11,
+            "y": 2
+          }
+        ],
+        "isDoubleHeaded": true,
+        "capacity": 15
+      },
+      {
+        "id": "t11",
+        "color": 3,
+        "points": [
+          {
             "x": 3,
             "y": 5
           },
@@ -5091,11 +8765,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 8
+        "capacity": 10
       },
       {
         "id": "t12",
-        "color": 5,
+        "color": 7,
         "points": [
           {
             "x": 8,
@@ -5106,11 +8780,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 8
+        "capacity": 12
       },
       {
         "id": "t13",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 0,
@@ -5125,7 +8799,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 18
+        "capacity": 11
       },
       {
         "id": "t14",
@@ -5144,11 +8818,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 18
+        "capacity": 11
       },
       {
         "id": "t15",
-        "color": 4,
+        "color": 7,
         "points": [
           {
             "x": 4,
@@ -5163,11 +8837,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 14
+        "capacity": 12
       },
       {
         "id": "t16",
-        "color": 2,
+        "color": 7,
         "points": [
           {
             "x": 7,
@@ -5182,11 +8856,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 14
+        "capacity": 12
       },
       {
         "id": "t17",
-        "color": 3,
+        "color": 7,
         "points": [
           {
             "x": 1,
@@ -5197,11 +8871,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 6
+        "capacity": 12
       },
       {
         "id": "t18",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 10,
@@ -5212,21 +8886,296 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 6
+        "capacity": 11
       }
     ],
     "passengers": {
       "grid": [
-        [2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2],
-        [1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1],
-        [0, 0, 0, 0, 0, 0, 5, 5, 5, 5, 1, 1, 1, 1, 5, 5, 5, 5, 0, 0, 0, 0, 0, 0],
-        [0, 4, 4, 4, 2, 2, 2, 2, 2, 2, 2, 0, 0, 2, 2, 2, 2, 2, 2, 2, 4, 4, 4, 0],
-        [1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1],
-        [5, 5, 5, 5, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 5, 5, 5, 5],
-        [4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4],
-        [3, 3, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 3, 3],
-        [3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 3, 3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3],
-        [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+        [
+          7,
+          7,
+          6,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          3,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          6,
+          3,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          3,
+          6,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          1,
+          3,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          1,
+          7,
+          7
+        ],
+        [
+          7,
+          1,
+          1,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          1,
+          1,
+          1,
+          1,
+          7
+        ],
+        [
+          7,
+          3,
+          3,
+          3,
+          3,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          3,
+          3,
+          7
+        ],
+        [
+          7,
+          3,
+          3,
+          3,
+          3,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          3,
+          3,
+          7
+        ],
+        [
+          7,
+          3,
+          3,
+          3,
+          3,
+          7,
+          3,
+          7,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          3,
+          7
+        ],
+        [
+          7,
+          3,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          3,
+          7
+        ],
+        [
+          7,
+          5,
+          5,
+          3,
+          3,
+          5,
+          1,
+          6,
+          1,
+          6,
+          1,
+          3,
+          5,
+          5,
+          3,
+          3,
+          7
+        ],
+        [
+          7,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          6,
+          1,
+          6,
+          3,
+          5,
+          3,
+          3,
+          5,
+          3,
+          7
+        ],
+        [
+          7,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          6,
+          1,
+          6,
+          3,
+          5,
+          3,
+          3,
+          3,
+          3,
+          7
+        ],
+        [
+          7,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          1,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          7
+        ],
+        [
+          7,
+          3,
+          3,
+          3,
+          3,
+          5,
+          3,
+          6,
+          1,
+          6,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          7
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
       ]
     }
   },
@@ -5240,7 +9189,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 4,
+        "color": 5,
         "points": [
           {
             "x": 5,
@@ -5251,11 +9200,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 12
+        "capacity": 15
       },
       {
         "id": "t2",
-        "color": 1,
+        "color": 0,
         "points": [
           {
             "x": 6,
@@ -5266,89 +9215,89 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 8
           }
         ],
-        "capacity": 12
+        "capacity": 10
       },
       {
         "id": "t3",
-        "color": 3,
-        "points": [
-          {
-            "x": 5,
-            "y": 2
-          },
-          {
-            "x": 5,
-            "y": 1
-          },
-          {
-            "x": 0,
-            "y": 1
-          }
-        ],
-        "capacity": 14
-      },
-      {
-        "id": "t4",
-        "color": 0,
-        "points": [
-          {
-            "x": 6,
-            "y": 6
-          },
-          {
-            "x": 6,
-            "y": 7
-          },
-          {
-            "x": 11,
-            "y": 7
-          }
-        ],
-        "capacity": 14
-      },
-      {
-        "id": "t5",
-        "color": 0,
-        "points": [
-          {
-            "x": 0,
-            "y": 2
-          },
-          {
-            "x": 0,
-            "y": 8
-          },
-          {
-            "x": 1,
-            "y": 8
-          }
-        ],
-        "capacity": 16
-      },
-      {
-        "id": "t6",
-        "color": 2,
-        "points": [
-          {
-            "x": 11,
-            "y": 6
-          },
-          {
-            "x": 11,
-            "y": 0
-          },
-          {
-            "x": 10,
-            "y": 0
-          }
-        ],
-        "capacity": 16
-      },
-      {
-        "id": "t7",
         "color": 1,
         "points": [
           {
+            "x": 5,
+            "y": 2
+          },
+          {
+            "x": 5,
+            "y": 1
+          },
+          {
+            "x": 0,
+            "y": 1
+          }
+        ],
+        "capacity": 10
+      },
+      {
+        "id": "t4",
+        "color": 3,
+        "points": [
+          {
+            "x": 6,
+            "y": 6
+          },
+          {
+            "x": 6,
+            "y": 7
+          },
+          {
+            "x": 11,
+            "y": 7
+          }
+        ],
+        "capacity": 13
+      },
+      {
+        "id": "t5",
+        "color": 1,
+        "points": [
+          {
+            "x": 0,
+            "y": 2
+          },
+          {
+            "x": 0,
+            "y": 8
+          },
+          {
+            "x": 1,
+            "y": 8
+          }
+        ],
+        "capacity": 10
+      },
+      {
+        "id": "t6",
+        "color": 4,
+        "points": [
+          {
+            "x": 11,
+            "y": 6
+          },
+          {
+            "x": 11,
+            "y": 0
+          },
+          {
+            "x": 10,
+            "y": 0
+          }
+        ],
+        "capacity": 13
+      },
+      {
+        "id": "t7",
+        "color": 2,
+        "points": [
+          {
             "x": 1,
             "y": 2
           },
@@ -5357,11 +9306,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 12
+        "capacity": 17
       },
       {
         "id": "t8",
-        "color": 3,
+        "color": 5,
         "points": [
           {
             "x": 10,
@@ -5372,11 +9321,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 12
+        "capacity": 14
       },
       {
         "id": "t9",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 2,
@@ -5392,11 +9341,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 16
+        "capacity": 11
       },
       {
         "id": "t10",
-        "color": 5,
+        "color": 6,
         "points": [
           {
             "x": 9,
@@ -5412,11 +9361,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 16
+        "capacity": 13
       },
       {
         "id": "t11",
-        "color": 1,
+        "color": 5,
         "points": [
           {
             "x": 4,
@@ -5431,11 +9380,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 14
+        "capacity": 15
       },
       {
         "id": "t12",
-        "color": 4,
+        "color": 5,
         "points": [
           {
             "x": 7,
@@ -5465,11 +9414,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 8
+        "capacity": 14
       },
       {
         "id": "t14",
-        "color": 0,
+        "color": 5,
         "points": [
           {
             "x": 8,
@@ -5480,11 +9429,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 8
+        "capacity": 15
       },
       {
         "id": "t15",
-        "color": 5,
+        "color": 3,
         "points": [
           {
             "x": 4,
@@ -5499,11 +9448,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 14
+        "capacity": 12
       },
       {
         "id": "t16",
-        "color": 2,
+        "color": 5,
         "points": [
           {
             "x": 7,
@@ -5518,11 +9467,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 14
+        "capacity": 15
       },
       {
         "id": "t17",
-        "color": 3,
+        "color": 5,
         "points": [
           {
             "x": 4,
@@ -5533,11 +9482,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 8
+        "capacity": 15
       },
       {
         "id": "t18",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 7,
@@ -5548,11 +9497,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 8
+        "capacity": 12
       },
       {
         "id": "t19",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 3,
@@ -5563,7 +9512,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 6
+        "capacity": 12
       },
       {
         "id": "t20",
@@ -5578,21 +9527,410 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 6
+        "capacity": 11
       }
     ],
     "passengers": {
       "grid": [
-        [0, 0, 0, 5, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 5, 0, 0, 0],
-        [4, 4, 5, 5, 5, 4, 0, 0, 4, 4, 4, 0, 0, 4, 4, 4, 0, 0, 4, 5, 5, 5, 4, 4],
-        [1, 5, 5, 2, 5, 0, 0, 5, 0, 1, 1, 4, 4, 1, 1, 0, 5, 0, 0, 5, 2, 5, 5, 1],
-        [3, 5, 2, 2, 5, 0, 5, 2, 0, 1, 1, 1, 1, 1, 1, 0, 2, 5, 0, 5, 2, 2, 5, 3],
-        [2, 2, 2, 0, 2, 5, 2, 5, 5, 3, 3, 3, 3, 3, 3, 5, 5, 2, 5, 2, 0, 2, 2, 2],
-        [2, 2, 3, 0, 2, 2, 2, 5, 5, 5, 3, 3, 3, 3, 5, 5, 5, 2, 2, 2, 0, 3, 2, 2],
-        [3, 3, 3, 3, 0, 2, 5, 1, 1, 1, 2, 2, 2, 2, 1, 1, 1, 5, 2, 0, 3, 3, 3, 3],
-        [3, 3, 4, 4, 0, 0, 5, 1, 1, 1, 2, 2, 2, 2, 1, 1, 1, 5, 0, 0, 4, 4, 3, 3],
-        [4, 4, 4, 3, 3, 0, 0, 4, 4, 4, 2, 2, 2, 2, 4, 4, 4, 0, 0, 3, 3, 4, 4, 4],
-        [4, 4, 1, 1, 1, 3, 3, 4, 4, 4, 2, 2, 2, 2, 4, 4, 4, 3, 3, 1, 1, 1, 4, 4]
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          5,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          5,
+          5,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          5,
+          5,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          5,
+          5,
+          5,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          5,
+          5,
+          4,
+          5,
+          5,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          5,
+          5,
+          4,
+          5,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          5,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          4,
+          5,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          5,
+          4,
+          5,
+          5,
+          5,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          1,
+          -1
+        ],
+        [
+          -1,
+          5,
+          5,
+          5,
+          2,
+          2,
+          2,
+          5,
+          5,
+          5,
+          5,
+          5,
+          2,
+          2,
+          5,
+          5,
+          5,
+          1,
+          -1
+        ],
+        [
+          -1,
+          5,
+          5,
+          5,
+          2,
+          1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          2,
+          1,
+          2,
+          2,
+          5,
+          5,
+          5,
+          -1
+        ],
+        [
+          -1,
+          5,
+          5,
+          5,
+          2,
+          1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          2,
+          1,
+          2,
+          2,
+          5,
+          5,
+          5,
+          -1
+        ],
+        [
+          -1,
+          1,
+          6,
+          6,
+          2,
+          2,
+          2,
+          5,
+          5,
+          5,
+          5,
+          5,
+          1,
+          2,
+          5,
+          5,
+          6,
+          1,
+          -1
+        ],
+        [
+          -1,
+          5,
+          5,
+          5,
+          4,
+          5,
+          5,
+          5,
+          3,
+          4,
+          3,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          -1
+        ],
+        [
+          -1,
+          1,
+          3,
+          3,
+          4,
+          3,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          4,
+          4,
+          3,
+          6,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          5,
+          5,
+          5,
+          3,
+          3,
+          3,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5,
+          5,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          6,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
       ]
     }
   },
@@ -5606,28 +9944,28 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 1,
-        "points": [
-          {
-            "x": 4,
-            "y": 2
-          },
-          {
-            "x": 4,
-            "y": 0
-          },
-          {
-            "x": 0,
-            "y": 0
-          }
-        ],
-        "capacity": 18
-      },
-      {
-        "id": "t2",
         "color": 0,
         "points": [
           {
+            "x": 4,
+            "y": 2
+          },
+          {
+            "x": 4,
+            "y": 0
+          },
+          {
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "capacity": 53
+      },
+      {
+        "id": "t2",
+        "color": 2,
+        "points": [
+          {
             "x": 5,
             "y": 2
           },
@@ -5640,11 +9978,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 18
+        "capacity": 16
       },
       {
         "id": "t3",
-        "color": 3,
+        "color": 0,
         "points": [
           {
             "x": 3,
@@ -5659,11 +9997,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 18
+        "capacity": 53
       },
       {
         "id": "t4",
-        "color": 4,
+        "color": 1,
         "points": [
           {
             "x": 6,
@@ -5678,11 +10016,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 18
+        "capacity": 20
       },
       {
         "id": "t5",
-        "color": 4,
+        "color": 6,
         "points": [
           {
             "x": 2,
@@ -5701,7 +10039,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t6",
-        "color": 3,
+        "color": 5,
         "points": [
           {
             "x": 7,
@@ -5716,7 +10054,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 12
+        "capacity": 6
       },
       {
         "id": "t7",
@@ -5731,7 +10069,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 10
+        "capacity": 6
       },
       {
         "id": "t8",
@@ -5746,11 +10084,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 10
+        "capacity": 7
       },
       {
         "id": "t9",
-        "color": 0,
+        "color": 3,
         "points": [
           {
             "x": 4,
@@ -5765,11 +10103,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 18
+        "capacity": 7
       },
       {
         "id": "t10",
-        "color": 2,
+        "color": 5,
         "points": [
           {
             "x": 5,
@@ -5784,11 +10122,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 18
+        "capacity": 3
       },
       {
         "id": "t11",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 4,
@@ -5804,11 +10142,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 12
+        "capacity": 3
       },
       {
         "id": "t12",
-        "color": 1,
+        "color": 2,
         "points": [
           {
             "x": 5,
@@ -5824,19 +10162,300 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 12
+        "capacity": 3
       }
     ],
     "passengers": {
       "grid": [
-        [1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1],
-        [1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1],
-        [2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2],
-        [3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3],
-        [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3],
-        [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0],
-        [4, 4, 4, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 4, 4, 4],
-        [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          6,
+          2,
+          2,
+          2,
+          2,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          2,
+          2,
+          2,
+          2,
+          6,
+          2,
+          2,
+          2,
+          2,
+          2,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          2,
+          2,
+          1,
+          6,
+          2,
+          2,
+          2,
+          2,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          5,
+          5,
+          0,
+          1,
+          6,
+          1,
+          5,
+          0,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          5,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          5,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1
+        ],
+        [
+          -1,
+          5,
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          5,
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          1
+        ],
+        [
+          -1,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
       ]
     }
   },
@@ -5850,7 +10469,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 2,
+        "color": 0,
         "points": [
           {
             "x": 4,
@@ -5861,44 +10480,44 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 12
+        "capacity": 15
       },
       {
         "id": "t2",
+        "color": 5,
+        "points": [
+          {
+            "x": 7,
+            "y": 0
+          },
+          {
+            "x": 11,
+            "y": 0
+          }
+        ],
+        "capacity": 2
+      },
+      {
+        "id": "t3",
+        "color": 3,
+        "points": [
+          {
+            "x": 4,
+            "y": 7
+          },
+          {
+            "x": 0,
+            "y": 7
+          }
+        ],
+        "capacity": 9
+      },
+      {
+        "id": "t4",
         "color": 1,
         "points": [
           {
             "x": 7,
-            "y": 0
-          },
-          {
-            "x": 11,
-            "y": 0
-          }
-        ],
-        "capacity": 12
-      },
-      {
-        "id": "t3",
-        "color": 0,
-        "points": [
-          {
-            "x": 4,
-            "y": 7
-          },
-          {
-            "x": 0,
-            "y": 7
-          }
-        ],
-        "capacity": 12
-      },
-      {
-        "id": "t4",
-        "color": 0,
-        "points": [
-          {
-            "x": 7,
             "y": 7
           },
           {
@@ -5906,11 +10525,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 12
+        "capacity": 10
       },
       {
         "id": "t5",
-        "color": 0,
+        "color": 7,
         "points": [
           {
             "x": 4,
@@ -5925,11 +10544,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 12
+        "capacity": 13
       },
       {
         "id": "t6",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 7,
@@ -5944,7 +10563,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 12
+        "capacity": 10
       },
       {
         "id": "t7",
@@ -5963,11 +10582,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 12
+        "capacity": 9
       },
       {
         "id": "t8",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 7,
@@ -5982,11 +10601,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 12
+        "capacity": 19
       },
       {
         "id": "t9",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 2,
@@ -6001,11 +10620,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 12
+        "capacity": 10
       },
       {
         "id": "t10",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 9,
@@ -6020,7 +10639,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 12
+        "capacity": 9
       },
       {
         "id": "t11",
@@ -6039,11 +10658,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 12
+        "capacity": 19
       },
       {
         "id": "t12",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 9,
@@ -6058,11 +10677,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 12
+        "capacity": 10
       },
       {
         "id": "t13",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 4,
@@ -6078,11 +10697,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 12
+        "capacity": 10
       },
       {
         "id": "t14",
-        "color": 5,
+        "color": 7,
         "points": [
           {
             "x": 7,
@@ -6098,11 +10717,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 12
+        "capacity": 13
       },
       {
         "id": "t15",
-        "color": 5,
+        "color": 7,
         "points": [
           {
             "x": 4,
@@ -6118,11 +10737,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1b",
-        "capacity": 10
+        "capacity": 13
       },
       {
         "id": "t16",
-        "color": 5,
+        "color": 4,
         "points": [
           {
             "x": 7,
@@ -6138,11 +10757,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1b",
-        "capacity": 10
+        "capacity": 2
       },
       {
         "id": "t17",
-        "color": 4,
+        "color": 7,
         "points": [
           {
             "x": 3,
@@ -6157,11 +10776,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 8
+        "capacity": 13
       },
       {
         "id": "t18",
-        "color": 3,
+        "color": 1,
         "points": [
           {
             "x": 8,
@@ -6176,7 +10795,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 8
+        "capacity": 10
       },
       {
         "id": "t19",
@@ -6195,11 +10814,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 8
+        "capacity": 19
       },
       {
         "id": "t20",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 8,
@@ -6214,21 +10833,281 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 8
+        "capacity": 19
       }
     ],
     "passengers": {
       "grid": [
-        [5, 4, 5, 5, 5, 5, 5, 5, 1, 1, 5, 5, 1, 1, 5, 5, 5, 5, 5, 5, 4, 5],
-        [5, 4, 3, 3, 5, 0, 0, 5, 1, 1, 5, 5, 1, 1, 5, 0, 0, 5, 3, 3, 4, 5],
-        [4, 4, 3, 3, 2, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 2, 3, 3, 4, 4],
-        [4, 5, 0, 0, 2, 5, 5, 0, 1, 1, 1, 1, 1, 1, 0, 5, 5, 2, 0, 0, 5, 4],
-        [4, 5, 0, 0, 2, 5, 5, 5, 0, 0, 0, 0, 0, 0, 5, 5, 5, 2, 0, 0, 5, 4],
-        [5, 3, 3, 4, 4, 2, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 2, 4, 4, 3, 3, 5],
-        [5, 3, 3, 4, 4, 2, 1, 1, 2, 2, 2, 2, 2, 2, 1, 1, 2, 4, 4, 3, 3, 5],
-        [5, 3, 3, 2, 2, 2, 3, 3, 2, 2, 2, 2, 2, 2, 3, 3, 2, 2, 2, 3, 3, 5],
-        [0, 0, 0, 2, 2, 1, 3, 3, 4, 4, 4, 4, 4, 4, 3, 3, 1, 2, 2, 0, 0, 0],
-        [0, 0, 0, 2, 2, 1, 3, 3, 4, 4, 4, 4, 4, 4, 3, 3, 1, 2, 2, 0, 0, 0]
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          1,
+          1,
+          3,
+          3,
+          1,
+          1,
+          3,
+          1,
+          1,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          1,
+          1,
+          4,
+          1,
+          1,
+          1,
+          1,
+          4,
+          1,
+          7,
+          7
+        ],
+        [
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7
+        ],
+        [
+          7,
+          1,
+          1,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          7
+        ],
+        [
+          1,
+          1,
+          1,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          0,
+          0,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          0,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1
+        ],
+        [
+          7,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          7
+        ],
+        [
+          7,
+          7,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          7,
+          7
+        ],
+        [
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          7
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          5,
+          3,
+          3,
+          7,
+          3,
+          3,
+          7,
+          3,
+          3
+        ]
       ]
     }
   },
@@ -6242,7 +11121,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 5,
+        "color": 7,
         "points": [
           {
             "x": 4,
@@ -6257,11 +11136,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 20
+        "capacity": 16
       },
       {
         "id": "t2",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 4,
@@ -6276,11 +11155,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 20
+        "capacity": 7
       },
       {
         "id": "t3",
-        "color": 3,
+        "color": 1,
         "points": [
           {
             "x": 5,
@@ -6299,83 +11178,83 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 20
+        "capacity": 24
       },
       {
         "id": "t4",
-        "color": 4,
-        "points": [
-          {
-            "x": 5,
-            "y": 4
-          },
-          {
-            "x": 5,
-            "y": 5
-          },
-          {
-            "x": 1,
-            "y": 5
-          },
-          {
-            "x": 1,
-            "y": 7
-          }
-        ],
-        "capacity": 20
-      },
-      {
-        "id": "t5",
-        "color": 0,
-        "points": [
-          {
-            "x": 6,
-            "y": 0
-          },
-          {
-            "x": 2,
-            "y": 0
-          }
-        ],
-        "linkedGroupId": "L1",
-        "capacity": 10
-      },
-      {
-        "id": "t6",
-        "color": 5,
-        "points": [
-          {
-            "x": 6,
-            "y": 7
-          },
-          {
-            "x": 2,
-            "y": 7
-          }
-        ],
-        "linkedGroupId": "L1",
-        "capacity": 10
-      },
-      {
-        "id": "t7",
-        "color": 1,
-        "points": [
-          {
-            "x": 2,
-            "y": 1
-          },
-          {
-            "x": 9,
-            "y": 1
-          }
-        ],
-        "capacity": 20
-      },
-      {
-        "id": "t8",
         "color": 2,
         "points": [
           {
+            "x": 5,
+            "y": 4
+          },
+          {
+            "x": 5,
+            "y": 5
+          },
+          {
+            "x": 1,
+            "y": 5
+          },
+          {
+            "x": 1,
+            "y": 7
+          }
+        ],
+        "capacity": 26
+      },
+      {
+        "id": "t5",
+        "color": 3,
+        "points": [
+          {
+            "x": 6,
+            "y": 0
+          },
+          {
+            "x": 2,
+            "y": 0
+          }
+        ],
+        "linkedGroupId": "L1",
+        "capacity": 20
+      },
+      {
+        "id": "t6",
+        "color": 0,
+        "points": [
+          {
+            "x": 6,
+            "y": 7
+          },
+          {
+            "x": 2,
+            "y": 7
+          }
+        ],
+        "linkedGroupId": "L1",
+        "capacity": 19
+      },
+      {
+        "id": "t7",
+        "color": 6,
+        "points": [
+          {
+            "x": 2,
+            "y": 1
+          },
+          {
+            "x": 9,
+            "y": 1
+          }
+        ],
+        "capacity": 1
+      },
+      {
+        "id": "t8",
+        "color": 5,
+        "points": [
+          {
             "x": 2,
             "y": 6
           },
@@ -6384,37 +11263,37 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 20
+        "capacity": 4
       },
       {
         "id": "t9",
-        "color": 4,
-        "points": [
-          {
-            "x": 6,
-            "y": 2
-          },
-          {
-            "x": 6,
-            "y": 3
-          },
-          {
-            "x": 11,
-            "y": 3
-          },
-          {
-            "x": 11,
-            "y": 2
-          }
-        ],
-        "capacity": 20
-      },
-      {
-        "id": "t10",
         "color": 0,
         "points": [
           {
             "x": 6,
+            "y": 2
+          },
+          {
+            "x": 6,
+            "y": 3
+          },
+          {
+            "x": 11,
+            "y": 3
+          },
+          {
+            "x": 11,
+            "y": 2
+          }
+        ],
+        "capacity": 11
+      },
+      {
+        "id": "t10",
+        "color": 7,
+        "points": [
+          {
+            "x": 6,
             "y": 5
           },
           {
@@ -6430,11 +11309,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 20
+        "capacity": 9
       },
       {
         "id": "t11",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 11,
@@ -6450,11 +11329,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L2",
-        "capacity": 12
+        "capacity": 20
       },
       {
         "id": "t12",
-        "color": 1,
+        "color": 7,
         "points": [
           {
             "x": 11,
@@ -6470,11 +11349,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L2",
-        "capacity": 12
+        "capacity": 6
       },
       {
         "id": "t13",
-        "color": 0,
+        "color": 5,
         "points": [
           {
             "x": 10,
@@ -6493,7 +11372,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t14",
-        "color": 3,
+        "color": 7,
         "points": [
           {
             "x": 10,
@@ -6508,11 +11387,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 10
+        "capacity": 32
       },
       {
         "id": "t15",
-        "color": 3,
+        "color": 0,
         "points": [
           {
             "x": 3,
@@ -6523,11 +11402,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 8
+        "capacity": 42
       },
       {
         "id": "t16",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 3,
@@ -6538,21 +11417,287 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 8
+        "capacity": 5
       }
     ],
     "passengers": {
       "grid": [
-        [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0],
-        [4, 4, 4, 4, 4, 4, 4, 4, 4, 0, 0, 0, 0, 0, 0, 4, 4, 4, 4, 4, 4, 4, 4, 4],
-        [2, 2, 2, 2, 2, 5, 5, 5, 5, 5, 5, 4, 4, 5, 5, 5, 5, 5, 5, 2, 2, 2, 2, 2],
-        [0, 0, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 0, 0],
-        [1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1],
-        [5, 5, 5, 5, 5, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 5, 5, 5, 5, 5],
-        [5, 5, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 5, 5],
-        [4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4],
-        [3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3],
-        [3, 3, 3, 3, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 3, 3, 3, 3]
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          7
+        ],
+        [
+          7,
+          7,
+          3,
+          3,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          3,
+          7,
+          7,
+          7,
+          3,
+          3,
+          7
+        ],
+        [
+          7,
+          7,
+          3,
+          3,
+          0,
+          0,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          0,
+          0,
+          7,
+          7,
+          7,
+          3,
+          3,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          5,
+          0,
+          1,
+          1,
+          3,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          5,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          3,
+          1,
+          1,
+          1,
+          1,
+          0,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          0,
+          5,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          7,
+          1,
+          1,
+          3,
+          3,
+          3,
+          1,
+          7,
+          7,
+          7,
+          7,
+          7,
+          1,
+          3,
+          3,
+          3,
+          1,
+          1,
+          7,
+          7
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
       ]
     }
   },
@@ -6566,7 +11711,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 0,
+        "color": 4,
         "points": [
           {
             "x": 5,
@@ -6585,7 +11730,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t2",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 5,
@@ -6600,11 +11745,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 14
+        "capacity": 12
       },
       {
         "id": "t3",
-        "color": 3,
+        "color": 4,
         "points": [
           {
             "x": 4,
@@ -6619,11 +11764,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 18
+        "capacity": 14
       },
       {
         "id": "t4",
-        "color": 1,
+        "color": 4,
         "points": [
           {
             "x": 6,
@@ -6638,11 +11783,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 18
+        "capacity": 14
       },
       {
         "id": "t5",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 9,
@@ -6653,7 +11798,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 10
+        "capacity": 8
       },
       {
         "id": "t6",
@@ -6668,11 +11813,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 10
+        "capacity": 12
       },
       {
         "id": "t7",
-        "color": 2,
+        "color": 4,
         "points": [
           {
             "x": 3,
@@ -6687,11 +11832,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 10
+        "capacity": 14
       },
       {
         "id": "t8",
-        "color": 4,
+        "color": 7,
         "points": [
           {
             "x": 7,
@@ -6706,11 +11851,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 10
+        "capacity": 14
       },
       {
         "id": "t9",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 9,
@@ -6725,7 +11870,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 16
+        "capacity": 12
       },
       {
         "id": "t10",
@@ -6744,11 +11889,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 16
+        "capacity": 14
       },
       {
         "id": "t11",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 2,
@@ -6764,11 +11909,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 10
+        "capacity": 13
       },
       {
         "id": "t12",
-        "color": 0,
+        "color": 3,
         "points": [
           {
             "x": 8,
@@ -6784,11 +11929,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 10
+        "capacity": 8
       },
       {
         "id": "t13",
-        "color": 0,
+        "color": 4,
         "points": [
           {
             "x": 7,
@@ -6807,11 +11952,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 14
       },
       {
         "id": "t14",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 3,
@@ -6830,11 +11975,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 16
+        "capacity": 13
       },
       {
         "id": "t15",
-        "color": 3,
+        "color": 4,
         "points": [
           {
             "x": 10,
@@ -6850,7 +11995,7 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 10
+        "capacity": 14
       },
       {
         "id": "t16",
@@ -6870,11 +12015,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 10
+        "capacity": 13
       },
       {
         "id": "t17",
-        "color": 1,
+        "color": 7,
         "points": [
           {
             "x": 3,
@@ -6885,11 +12030,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 14
       },
       {
         "id": "t18",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 7,
@@ -6900,11 +12045,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 10
+        "capacity": 13
       },
       {
         "id": "t19",
-        "color": 3,
+        "color": 1,
         "points": [
           {
             "x": 8,
@@ -6915,11 +12060,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 6
+        "capacity": 12
       },
       {
         "id": "t20",
-        "color": 4,
+        "color": 1,
         "points": [
           {
             "x": 2,
@@ -6930,21 +12075,385 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 6
+        "capacity": 12
       }
     ],
     "passengers": {
       "grid": [
-        [3, 3, 4, 4, 4, 4, 4, 4, 5, 1, 4, 5, 5, 4, 1, 5, 4, 4, 4, 4, 4, 4, 3, 3],
-        [3, 3, 3, 4, 4, 4, 2, 4, 5, 1, 1, 5, 5, 1, 1, 5, 4, 2, 4, 4, 4, 3, 3, 3],
-        [0, 5, 5, 4, 4, 4, 2, 4, 5, 1, 1, 5, 5, 1, 1, 5, 4, 2, 4, 4, 4, 5, 5, 0],
-        [0, 5, 5, 0, 4, 5, 2, 2, 5, 2, 2, 5, 5, 2, 2, 5, 2, 2, 5, 4, 0, 5, 5, 0],
-        [0, 5, 5, 0, 4, 5, 2, 2, 0, 2, 2, 4, 4, 2, 2, 0, 2, 2, 5, 4, 0, 5, 5, 0],
-        [0, 5, 5, 0, 2, 5, 2, 2, 0, 2, 0, 5, 5, 0, 2, 0, 2, 2, 5, 2, 0, 5, 5, 0],
-        [1, 3, 3, 0, 2, 1, 2, 2, 0, 1, 0, 0, 0, 0, 1, 0, 2, 2, 1, 2, 0, 3, 3, 1],
-        [1, 3, 3, 2, 2, 1, 2, 2, 3, 1, 0, 0, 0, 0, 1, 3, 2, 2, 1, 2, 2, 3, 3, 1],
-        [1, 3, 3, 1, 2, 1, 4, 2, 3, 1, 0, 0, 0, 0, 1, 3, 2, 4, 1, 2, 1, 3, 3, 1],
-        [1, 3, 3, 3, 1, 1, 4, 4, 3, 1, 0, 0, 0, 0, 1, 3, 4, 4, 1, 1, 3, 3, 3, 1]
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          -1,
+          1,
+          1,
+          -1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          -1
+        ],
+        [
+          -1,
+          4,
+          4,
+          4,
+          3,
+          4,
+          4,
+          4,
+          4,
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          3,
+          4,
+          4,
+          4,
+          -1
+        ],
+        [
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          1,
+          1,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          4,
+          4,
+          4,
+          1,
+          1,
+          4,
+          4,
+          4,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          -1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          4,
+          1,
+          4,
+          4,
+          1,
+          1,
+          4,
+          1,
+          1,
+          4,
+          1,
+          1,
+          4,
+          4,
+          1,
+          4,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7,
+          1,
+          1,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1,
+          7,
+          3,
+          7,
+          7,
+          1,
+          1,
+          1,
+          1,
+          7,
+          7,
+          3,
+          7,
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          7,
+          7,
+          3,
+          7,
+          7,
+          1,
+          1,
+          1,
+          1,
+          7,
+          7,
+          3,
+          7,
+          7,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          7,
+          7,
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7,
+          7,
+          7,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
       ]
     }
   },
@@ -6958,7 +12467,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 4,
+        "color": 0,
         "points": [
           {
             "x": 2,
@@ -6973,11 +12482,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 20
+        "capacity": 26
       },
       {
         "id": "t2",
-        "color": 5,
+        "color": 0,
         "points": [
           {
             "x": 9,
@@ -6992,11 +12501,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 20
+        "capacity": 26
       },
       {
         "id": "t3",
-        "color": 3,
+        "color": 0,
         "points": [
           {
             "x": 5,
@@ -7011,11 +12520,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 25
       },
       {
         "id": "t4",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 6,
@@ -7030,11 +12539,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 27
       },
       {
         "id": "t5",
-        "color": 3,
+        "color": 6,
         "points": [
           {
             "x": 0,
@@ -7050,7 +12559,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t6",
-        "color": 3,
+        "color": 0,
         "points": [
           {
             "x": 11,
@@ -7062,11 +12571,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 20
+        "capacity": 26
       },
       {
         "id": "t7",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 1,
@@ -7077,11 +12586,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 16
+        "capacity": 15
       },
       {
         "id": "t8",
-        "color": 4,
+        "color": 2,
         "points": [
           {
             "x": 10,
@@ -7092,7 +12601,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 16
+        "capacity": 4
       },
       {
         "id": "t9",
@@ -7111,11 +12620,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 20
+        "capacity": 26
       },
       {
         "id": "t10",
-        "color": 0,
+        "color": 3,
         "points": [
           {
             "x": 7,
@@ -7130,11 +12639,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 20
+        "capacity": 4
       },
       {
         "id": "t11",
-        "color": 3,
+        "color": 6,
         "points": [
           {
             "x": 4,
@@ -7149,11 +12658,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 18
+        "capacity": 4
       },
       {
         "id": "t12",
-        "color": 4,
+        "color": 2,
         "points": [
           {
             "x": 7,
@@ -7168,7 +12677,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 18
+        "capacity": 3
       },
       {
         "id": "t13",
@@ -7183,11 +12692,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 8
+        "capacity": 4
       },
       {
         "id": "t14",
-        "color": 5,
+        "color": 2,
         "points": [
           {
             "x": 6,
@@ -7198,7 +12707,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 8
+        "capacity": 4
       },
       {
         "id": "t15",
@@ -7218,11 +12727,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 8
+        "capacity": 27
       },
       {
         "id": "t16",
-        "color": 1,
+        "color": 2,
         "points": [
           {
             "x": 9,
@@ -7238,11 +12747,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 8
+        "capacity": 4
       },
       {
         "id": "t17",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 9,
@@ -7253,11 +12762,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 6
+        "capacity": 18
       },
       {
         "id": "t18",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 2,
@@ -7268,22 +12777,494 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 6
+        "capacity": 17
       }
     ],
     "passengers": {
       "grid": [
-        [4, 3, 3, 4, 4, 4, 1, 1, 4, 4, 4, 4, 4, 4, 4, 4, 1, 1, 4, 4, 4, 3, 3, 4],
-        [0, 3, 3, 3, 0, 0, 1, 1, 1, 0, 0, 4, 4, 0, 0, 1, 1, 1, 0, 0, 3, 3, 3, 0],
-        [4, 5, 5, 3, 0, 0, 3, 3, 1, 0, 0, 0, 0, 0, 0, 1, 3, 3, 0, 0, 3, 5, 5, 4],
-        [3, 1, 1, 5, 3, 4, 3, 3, 3, 3, 4, 4, 4, 4, 3, 3, 3, 3, 4, 3, 5, 1, 1, 3],
-        [3, 1, 1, 1, 1, 1, 2, 2, 3, 3, 4, 4, 4, 4, 3, 3, 2, 2, 1, 1, 1, 1, 1, 3],
-        [2, 2, 2, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 2, 2, 2, 2, 1, 1, 1, 2, 2, 2],
-        [3, 3, 3, 2, 5, 3, 5, 5, 2, 2, 1, 1, 1, 1, 2, 2, 5, 5, 3, 5, 2, 3, 3, 3],
-        [3, 3, 3, 3, 1, 3, 5, 5, 5, 5, 1, 1, 1, 1, 5, 5, 5, 5, 3, 1, 3, 3, 3, 3],
-        [3, 3, 3, 3, 1, 5, 4, 4, 5, 5, 0, 0, 0, 0, 5, 5, 4, 4, 5, 1, 3, 3, 3, 3],
-        [3, 3, 3, 3, 3, 5, 4, 4, 4, 4, 4, 0, 0, 4, 4, 4, 4, 4, 5, 3, 3, 3, 3, 3],
-        [0, 0, 0, 3, 3, 5, 5, 5, 4, 4, 4, 0, 0, 4, 4, 4, 5, 5, 5, 3, 3, 0, 0, 0]
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          6,
+          6,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          2,
+          1,
+          -1,
+          -1,
+          1,
+          2,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          2,
+          2,
+          1,
+          -1,
+          -1,
+          1,
+          2,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          2,
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          2,
+          2,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          2,
+          2,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          2,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          2,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          0,
+          6,
+          6,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          1,
+          0,
+          6,
+          6,
+          0,
+          0,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          6,
+          -1,
+          1,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          1
+        ],
+        [
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          1
+        ],
+        [
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          6,
+          6,
+          6,
+          6,
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          6,
+          6,
+          6,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
       ]
     }
   },
@@ -7297,7 +13278,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 11,
@@ -7308,11 +13289,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 18
+        "capacity": 23
       },
       {
         "id": "t2",
-        "color": 0,
+        "color": 7,
         "points": [
           {
             "x": 0,
@@ -7327,11 +13308,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 16
+        "capacity": 21
       },
       {
         "id": "t3",
-        "color": 7,
+        "color": 2,
         "points": [
           {
             "x": 3,
@@ -7346,11 +13327,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 22
+        "capacity": 23
       },
       {
         "id": "t4",
-        "color": 1,
+        "color": 2,
         "points": [
           {
             "x": 8,
@@ -7361,11 +13342,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 17
       },
       {
         "id": "t5",
-        "color": 5,
+        "color": 7,
         "points": [
           {
             "x": 8,
@@ -7380,11 +13361,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 26
+        "capacity": 24
       },
       {
         "id": "t6",
-        "color": 1,
+        "color": 2,
         "points": [
           {
             "x": 5,
@@ -7403,11 +13384,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 26
+        "capacity": 18
       },
       {
         "id": "t7",
-        "color": 7,
+        "color": 0,
         "points": [
           {
             "x": 1,
@@ -7422,11 +13403,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 16
+        "capacity": 7
       },
       {
         "id": "t8",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 2,
@@ -7442,11 +13423,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 18
+        "capacity": 4
       },
       {
         "id": "t9",
-        "color": 5,
+        "color": 2,
         "points": [
           {
             "x": 2,
@@ -7457,11 +13438,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 12
+        "capacity": 23
       },
       {
         "id": "t10",
-        "color": 7,
+        "color": 2,
         "points": [
           {
             "x": 10,
@@ -7480,7 +13461,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 22
+        "capacity": 34
       },
       {
         "id": "t11",
@@ -7503,7 +13484,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 22
+        "capacity": 7
       },
       {
         "id": "t12",
@@ -7518,7 +13499,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 10
+        "capacity": 22
       },
       {
         "id": "t13",
@@ -7533,7 +13514,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 10
+        "capacity": 7
       },
       {
         "id": "t14",
@@ -7548,11 +13529,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 16
+        "capacity": 18
       },
       {
         "id": "t15",
-        "color": 3,
+        "color": 7,
         "points": [
           {
             "x": 4,
@@ -7571,11 +13552,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 12
+        "capacity": 24
       },
       {
         "id": "t16",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 2,
@@ -7586,22 +13567,326 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 8
+        "capacity": 13
       }
     ],
     "passengers": {
       "grid": [
-        [2, 2, 2, 2, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 2, 2, 2, 2],
-        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-        [7, 7, 7, 7, 7, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 7, 7, 7, 7, 7],
-        [4, 4, 4, 4, 4, 4, 4, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 4, 4, 4, 4, 4, 4, 4],
-        [3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3],
-        [5, 5, 5, 5, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 5, 5, 5, 5, 5],
-        [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 5, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-        [7, 7, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 7, 7],
-        [5, 5, 5, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 5, 5, 5],
-        [2, 2, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 2, 2],
-        [1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1]
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          7,
+          7,
+          7,
+          7,
+          7,
+          2,
+          2,
+          2,
+          2,
+          4,
+          4,
+          7
+        ],
+        [
+          7,
+          1,
+          2,
+          3,
+          3,
+          3,
+          2,
+          2,
+          7,
+          7,
+          7,
+          2,
+          3,
+          3,
+          3,
+          3,
+          2,
+          4,
+          7
+        ],
+        [
+          7,
+          7,
+          2,
+          3,
+          1,
+          1,
+          3,
+          2,
+          7,
+          3,
+          7,
+          2,
+          3,
+          1,
+          1,
+          3,
+          2,
+          7,
+          7
+        ],
+        [
+          7,
+          2,
+          2,
+          3,
+          1,
+          1,
+          3,
+          2,
+          7,
+          7,
+          7,
+          2,
+          3,
+          1,
+          1,
+          3,
+          2,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          2,
+          2,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          7,
+          7
+        ],
+        [
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          7,
+          7,
+          3
+        ],
+        [
+          7,
+          7,
+          2,
+          4,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          4,
+          2,
+          7,
+          7
+        ],
+        [
+          7,
+          2,
+          2,
+          4,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          4,
+          2,
+          2,
+          7
+        ],
+        [
+          7,
+          2,
+          2,
+          1,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          2,
+          2,
+          7
+        ],
+        [
+          7,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          7
+        ],
+        [
+          7,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          1,
+          7,
+          7
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          1,
+          7
+        ],
+        [
+          7,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          7
+        ]
       ]
     }
   },
@@ -7615,7 +13900,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 5,
+        "color": 7,
         "points": [
           {
             "x": 2,
@@ -7630,11 +13915,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 12
       },
       {
         "id": "t2",
-        "color": 4,
+        "color": 7,
         "points": [
           {
             "x": 9,
@@ -7649,7 +13934,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 12
       },
       {
         "id": "t3",
@@ -7668,11 +13953,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 16
+        "capacity": 11
       },
       {
         "id": "t4",
-        "color": 0,
+        "color": 7,
         "points": [
           {
             "x": 9,
@@ -7687,74 +13972,74 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 16
+        "capacity": 12
       },
       {
         "id": "t5",
+        "color": 6,
+        "points": [
+          {
+            "x": 4,
+            "y": 0
+          },
+          {
+            "x": 1,
+            "y": 0
+          }
+        ],
+        "capacity": 13
+      },
+      {
+        "id": "t6",
+        "color": 7,
+        "points": [
+          {
+            "x": 7,
+            "y": 0
+          },
+          {
+            "x": 10,
+            "y": 0
+          }
+        ],
+        "capacity": 11
+      },
+      {
+        "id": "t7",
+        "color": 5,
+        "points": [
+          {
+            "x": 4,
+            "y": 7
+          },
+          {
+            "x": 1,
+            "y": 7
+          }
+        ],
+        "capacity": 12
+      },
+      {
+        "id": "t8",
+        "color": 0,
+        "points": [
+          {
+            "x": 7,
+            "y": 7
+          },
+          {
+            "x": 10,
+            "y": 7
+          }
+        ],
+        "capacity": 11
+      },
+      {
+        "id": "t9",
         "color": 7,
         "points": [
           {
             "x": 4,
-            "y": 0
-          },
-          {
-            "x": 1,
-            "y": 0
-          }
-        ],
-        "capacity": 8
-      },
-      {
-        "id": "t6",
-        "color": 5,
-        "points": [
-          {
-            "x": 7,
-            "y": 0
-          },
-          {
-            "x": 10,
-            "y": 0
-          }
-        ],
-        "capacity": 8
-      },
-      {
-        "id": "t7",
-        "color": 2,
-        "points": [
-          {
-            "x": 4,
-            "y": 7
-          },
-          {
-            "x": 1,
-            "y": 7
-          }
-        ],
-        "capacity": 8
-      },
-      {
-        "id": "t8",
-        "color": 3,
-        "points": [
-          {
-            "x": 7,
-            "y": 7
-          },
-          {
-            "x": 10,
-            "y": 7
-          }
-        ],
-        "capacity": 8
-      },
-      {
-        "id": "t9",
-        "color": 0,
-        "points": [
-          {
-            "x": 4,
             "y": 2
           },
           {
@@ -7766,11 +14051,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 14
+        "capacity": 12
       },
       {
         "id": "t10",
-        "color": 1,
+        "color": 7,
         "points": [
           {
             "x": 7,
@@ -7785,7 +14070,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 14
+        "capacity": 11
       },
       {
         "id": "t11",
@@ -7804,11 +14089,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 14
+        "capacity": 8
       },
       {
         "id": "t12",
-        "color": 2,
+        "color": 7,
         "points": [
           {
             "x": 7,
@@ -7823,11 +14108,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 14
+        "capacity": 12
       },
       {
         "id": "t13",
-        "color": 1,
+        "color": 7,
         "points": [
           {
             "x": 2,
@@ -7843,11 +14128,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 14
+        "capacity": 11
       },
       {
         "id": "t14",
-        "color": 3,
+        "color": 7,
         "points": [
           {
             "x": 9,
@@ -7863,11 +14148,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 14
+        "capacity": 11
       },
       {
         "id": "t15",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 2,
@@ -7883,11 +14168,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1b",
-        "capacity": 14
+        "capacity": 13
       },
       {
         "id": "t16",
-        "color": 1,
+        "color": 7,
         "points": [
           {
             "x": 9,
@@ -7903,54 +14188,54 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1b",
-        "capacity": 14
+        "capacity": 11
       },
       {
         "id": "t17",
+        "color": 7,
+        "points": [
+          {
+            "x": 5,
+            "y": 2
+          },
+          {
+            "x": 5,
+            "y": 3
+          },
+          {
+            "x": 3,
+            "y": 3
+          }
+        ],
+        "isDoubleHeaded": true,
+        "capacity": 11
+      },
+      {
+        "id": "t18",
+        "color": 3,
+        "points": [
+          {
+            "x": 6,
+            "y": 2
+          },
+          {
+            "x": 6,
+            "y": 3
+          },
+          {
+            "x": 8,
+            "y": 3
+          }
+        ],
+        "isDoubleHeaded": true,
+        "capacity": 11
+      },
+      {
+        "id": "t19",
         "color": 3,
         "points": [
           {
             "x": 5,
-            "y": 2
-          },
-          {
-            "x": 5,
-            "y": 3
-          },
-          {
-            "x": 3,
-            "y": 3
-          }
-        ],
-        "isDoubleHeaded": true,
-        "capacity": 8
-      },
-      {
-        "id": "t18",
-        "color": 5,
-        "points": [
-          {
-            "x": 6,
-            "y": 2
-          },
-          {
-            "x": 6,
-            "y": 3
-          },
-          {
-            "x": 8,
-            "y": 3
-          }
-        ],
-        "isDoubleHeaded": true,
-        "capacity": 8
-      },
-      {
-        "id": "t19",
-        "color": 5,
-        "points": [
-          {
-            "x": 5,
             "y": 5
           },
           {
@@ -7963,11 +14248,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 8
+        "capacity": 12
       },
       {
         "id": "t20",
-        "color": 4,
+        "color": 7,
         "points": [
           {
             "x": 6,
@@ -7983,7 +14268,7 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 8
+        "capacity": 22
       },
       {
         "id": "t21",
@@ -7998,11 +14283,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 6
+        "capacity": 11
       },
       {
         "id": "t22",
-        "color": 2,
+        "color": 7,
         "points": [
           {
             "x": 3,
@@ -8013,11 +14298,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 6
+        "capacity": 11
       },
       {
         "id": "t23",
-        "color": 7,
+        "color": 2,
         "points": [
           {
             "x": 8,
@@ -8028,7 +14313,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 6
+        "capacity": 14
       },
       {
         "id": "t24",
@@ -8043,22 +14328,334 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 6
+        "capacity": 14
       }
     ],
     "passengers": {
       "grid": [
-        [2, 2, 4, 7, 7, 2, 2, 4, 4, 5, 2, 4, 4, 2, 5, 4, 4, 2, 2, 7, 7, 4, 2, 2],
-        [5, 5, 0, 7, 7, 0, 7, 7, 4, 5, 2, 4, 4, 2, 5, 4, 7, 7, 0, 7, 7, 0, 5, 5],
-        [5, 5, 0, 7, 7, 0, 0, 4, 4, 5, 2, 4, 4, 2, 5, 4, 4, 0, 0, 7, 7, 0, 5, 5],
-        [1, 0, 0, 1, 1, 0, 0, 4, 4, 5, 1, 2, 2, 1, 5, 4, 4, 0, 0, 1, 1, 0, 0, 1],
-        [1, 0, 1, 1, 1, 0, 0, 1, 3, 3, 1, 2, 2, 1, 3, 3, 1, 0, 0, 1, 1, 1, 0, 1],
-        [1, 0, 1, 1, 1, 7, 7, 1, 3, 3, 1, 2, 2, 1, 3, 3, 1, 7, 7, 1, 1, 1, 0, 1],
-        [1, 0, 1, 1, 1, 7, 7, 1, 3, 3, 1, 2, 2, 1, 3, 3, 1, 7, 7, 1, 1, 1, 0, 1],
-        [5, 5, 7, 7, 1, 3, 4, 4, 3, 3, 0, 0, 0, 0, 3, 3, 4, 4, 3, 1, 7, 7, 5, 5],
-        [5, 5, 7, 5, 1, 3, 4, 4, 7, 3, 0, 0, 0, 0, 3, 7, 4, 4, 3, 1, 5, 7, 5, 5],
-        [5, 5, 2, 5, 5, 3, 4, 4, 7, 3, 0, 0, 0, 0, 3, 7, 4, 4, 3, 5, 5, 2, 5, 5],
-        [5, 5, 2, 2, 5, 3, 4, 4, 7, 3, 0, 0, 0, 0, 3, 7, 4, 4, 3, 5, 2, 2, 5, 5]
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          3,
+          3,
+          7,
+          7,
+          7,
+          7,
+          3,
+          6,
+          2,
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          3,
+          5,
+          5,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          1,
+          1,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          3,
+          5,
+          5,
+          5,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          7,
+          7
+        ],
+        [
+          7,
+          0,
+          0,
+          5,
+          5,
+          5,
+          5,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          4,
+          7
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          5,
+          5,
+          3,
+          3,
+          2,
+          1,
+          1,
+          1,
+          4,
+          4,
+          4,
+          7
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          5,
+          3,
+          2,
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          1,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          1,
+          7,
+          7,
+          7,
+          6,
+          7,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          1,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          6,
+          7,
+          7,
+          1,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          1,
+          7,
+          7
+        ],
+        [
+          7,
+          1,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7,
+          7
+        ]
       ]
     }
   },
@@ -8072,7 +14669,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 3,
@@ -8087,11 +14684,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 12
+        "capacity": 18
       },
       {
         "id": "t2",
-        "color": 7,
+        "color": 3,
         "points": [
           {
             "x": 8,
@@ -8110,7 +14707,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t3",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 5,
@@ -8125,7 +14722,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 12
+        "capacity": 11
       },
       {
         "id": "t4",
@@ -8144,11 +14741,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 8
           }
         ],
-        "capacity": 12
+        "capacity": 11
       },
       {
         "id": "t5",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 2,
@@ -8163,11 +14760,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 10
+        "capacity": 18
       },
       {
         "id": "t6",
-        "color": 0,
+        "color": 3,
         "points": [
           {
             "x": 9,
@@ -8182,11 +14779,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 10
+        "capacity": 11
       },
       {
         "id": "t7",
-        "color": 3,
+        "color": 0,
         "points": [
           {
             "x": 5,
@@ -8222,11 +14819,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 10
+        "capacity": 18
       },
       {
         "id": "t9",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 0,
@@ -8245,7 +14842,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t10",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 11,
@@ -8264,7 +14861,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t11",
-        "color": 4,
+        "color": 6,
         "points": [
           {
             "x": 1,
@@ -8279,110 +14876,110 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 20
+        "capacity": 4
       },
       {
         "id": "t12",
-        "color": 3,
-        "points": [
-          {
-            "x": 10,
-            "y": 6
-          },
-          {
-            "x": 10,
-            "y": 1
-          },
-          {
-            "x": 7,
-            "y": 1
-          }
-        ],
-        "capacity": 20
-      },
-      {
-        "id": "t13",
-        "color": 4,
-        "points": [
-          {
-            "x": 4,
-            "y": 5
-          },
-          {
-            "x": 3,
-            "y": 5
-          },
-          {
-            "x": 3,
-            "y": 2
-          }
-        ],
-        "capacity": 10
-      },
-      {
-        "id": "t14",
-        "color": 4,
-        "points": [
-          {
-            "x": 7,
-            "y": 3
-          },
-          {
-            "x": 8,
-            "y": 3
-          },
-          {
-            "x": 8,
-            "y": 6
-          }
-        ],
-        "capacity": 10
-      },
-      {
-        "id": "t15",
-        "color": 7,
-        "points": [
-          {
-            "x": 4,
-            "y": 6
-          },
-          {
-            "x": 2,
-            "y": 6
-          },
-          {
-            "x": 2,
-            "y": 4
-          }
-        ],
-        "isDoubleHeaded": true,
-        "capacity": 10
-      },
-      {
-        "id": "t16",
-        "color": 7,
-        "points": [
-          {
-            "x": 7,
-            "y": 2
-          },
-          {
-            "x": 9,
-            "y": 2
-          },
-          {
-            "x": 9,
-            "y": 4
-          }
-        ],
-        "isDoubleHeaded": true,
-        "capacity": 10
-      },
-      {
-        "id": "t17",
         "color": 0,
         "points": [
           {
+            "x": 10,
+            "y": 6
+          },
+          {
+            "x": 10,
+            "y": 1
+          },
+          {
+            "x": 7,
+            "y": 1
+          }
+        ],
+        "capacity": 4
+      },
+      {
+        "id": "t13",
+        "color": 3,
+        "points": [
+          {
+            "x": 4,
+            "y": 5
+          },
+          {
+            "x": 3,
+            "y": 5
+          },
+          {
+            "x": 3,
+            "y": 2
+          }
+        ],
+        "capacity": 21
+      },
+      {
+        "id": "t14",
+        "color": 3,
+        "points": [
+          {
+            "x": 7,
+            "y": 3
+          },
+          {
+            "x": 8,
+            "y": 3
+          },
+          {
+            "x": 8,
+            "y": 6
+          }
+        ],
+        "capacity": 12
+      },
+      {
+        "id": "t15",
+        "color": 1,
+        "points": [
+          {
+            "x": 4,
+            "y": 6
+          },
+          {
+            "x": 2,
+            "y": 6
+          },
+          {
+            "x": 2,
+            "y": 4
+          }
+        ],
+        "isDoubleHeaded": true,
+        "capacity": 17
+      },
+      {
+        "id": "t16",
+        "color": 1,
+        "points": [
+          {
+            "x": 7,
+            "y": 2
+          },
+          {
+            "x": 9,
+            "y": 2
+          },
+          {
+            "x": 9,
+            "y": 4
+          }
+        ],
+        "isDoubleHeaded": true,
+        "capacity": 18
+      },
+      {
+        "id": "t17",
+        "color": 3,
+        "points": [
+          {
             "x": 2,
             "y": 8
           },
@@ -8395,11 +14992,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 16
+        "capacity": 9
       },
       {
         "id": "t18",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 9,
@@ -8414,11 +15011,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 16
+        "capacity": 17
       },
       {
         "id": "t19",
-        "color": 5,
+        "color": 3,
         "points": [
           {
             "x": 2,
@@ -8429,11 +15026,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 6
+        "capacity": 11
       },
       {
         "id": "t20",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 9,
@@ -8444,11 +15041,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 6
+        "capacity": 11
       },
       {
         "id": "t21",
-        "color": 2,
+        "color": 7,
         "points": [
           {
             "x": 3,
@@ -8459,11 +15056,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 8
           }
         ],
-        "capacity": 6
+        "capacity": 5
       },
       {
         "id": "t22",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 8,
@@ -8474,21 +15071,334 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 6
+        "capacity": 11
       }
     ],
     "passengers": {
       "grid": [
-        [4, 4, 4, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 4, 4, 4],
-        [2, 2, 2, 2, 2, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2, 2, 2, 2, 2, 2],
-        [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3],
-        [0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0],
-        [1, 5, 5, 5, 5, 5, 5, 5, 5, 0, 0, 0, 0, 0, 0, 0, 0, 5, 5, 5, 5, 5, 5, 5, 5, 1],
-        [4, 4, 4, 4, 3, 3, 3, 3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 3, 3, 3, 3, 3, 4, 4, 4, 4],
-        [0, 4, 4, 4, 4, 4, 1, 1, 1, 1, 1, 1, 4, 4, 1, 1, 1, 1, 1, 1, 4, 4, 4, 4, 4, 0],
-        [5, 5, 5, 5, 5, 5, 5, 5, 5, 0, 0, 0, 0, 0, 0, 0, 0, 5, 5, 5, 5, 5, 5, 5, 5, 5],
-        [7, 7, 7, 7, 1, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 1, 7, 7, 7, 7],
-        [0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 7, 7, 7, 7, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0]
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          3,
+          3,
+          1,
+          3,
+          3,
+          1,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          7,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          7,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          6,
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          7,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          6,
+          1,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          1,
+          6,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          0,
+          0,
+          3,
+          6,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          1,
+          0,
+          0,
+          3,
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          7,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          3,
+          7,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
       ]
     }
   },
@@ -8502,7 +15412,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 4,
+        "color": 0,
         "points": [
           {
             "x": 6,
@@ -8536,7 +15446,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 18
+        "capacity": 27
       },
       {
         "id": "t3",
@@ -8552,11 +15462,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 16
+        "capacity": 21
       },
       {
         "id": "t4",
-        "color": 4,
+        "color": 6,
         "points": [
           {
             "x": 0,
@@ -8568,7 +15478,7 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 16
+        "capacity": 4
       },
       {
         "id": "t5",
@@ -8587,11 +15497,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 18
+        "capacity": 6
       },
       {
         "id": "t6",
-        "color": 2,
+        "color": 7,
         "points": [
           {
             "x": 6,
@@ -8606,11 +15516,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 18
+        "capacity": 39
       },
       {
         "id": "t7",
-        "color": 0,
+        "color": 7,
         "points": [
           {
             "x": 5,
@@ -8625,11 +15535,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 17
       },
       {
         "id": "t8",
-        "color": 3,
+        "color": 0,
         "points": [
           {
             "x": 5,
@@ -8644,7 +15554,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 16
+        "capacity": 19
       },
       {
         "id": "t9",
@@ -8660,7 +15570,7 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 10
+        "capacity": 5
       },
       {
         "id": "t10",
@@ -8676,11 +15586,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 10
+        "capacity": 6
       },
       {
         "id": "t11",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 4,
@@ -8695,7 +15605,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 18
+        "capacity": 6
       },
       {
         "id": "t12",
@@ -8714,7 +15624,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 18
+        "capacity": 26
       },
       {
         "id": "t13",
@@ -8733,7 +15643,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 12
+        "capacity": 8
       },
       {
         "id": "t14",
@@ -8752,7 +15662,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 12
+        "capacity": 6
       },
       {
         "id": "t15",
@@ -8771,11 +15681,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 12
       },
       {
         "id": "t16",
-        "color": 5,
+        "color": 7,
         "points": [
           {
             "x": 7,
@@ -8790,11 +15700,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 16
+        "capacity": 28
       },
       {
         "id": "t17",
-        "color": 3,
+        "color": 1,
         "points": [
           {
             "x": 3,
@@ -8805,11 +15715,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 6
+        "capacity": 12
       },
       {
         "id": "t18",
-        "color": 0,
+        "color": 6,
         "points": [
           {
             "x": 3,
@@ -8820,21 +15730,317 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 6
+        "capacity": 12
       }
     ],
     "passengers": {
       "grid": [
-        [3, 7, 1, 1, 3, 2, 7, 2, 2, 4, 3, 4, 3, 3, 4, 3, 4, 2, 2, 7, 2, 3, 1, 1, 7, 3],
-        [0, 7, 1, 1, 2, 1, 7, 7, 2, 4, 4, 4, 3, 3, 4, 4, 4, 2, 7, 7, 1, 2, 1, 1, 7, 0],
-        [0, 4, 1, 1, 1, 1, 4, 1, 1, 4, 4, 3, 0, 0, 3, 4, 4, 1, 1, 4, 1, 1, 1, 1, 4, 0],
-        [0, 4, 4, 4, 1, 1, 1, 1, 1, 5, 4, 3, 0, 0, 3, 4, 5, 1, 1, 1, 1, 1, 4, 4, 4, 0],
-        [0, 4, 4, 4, 7, 7, 7, 1, 1, 5, 3, 3, 0, 0, 3, 3, 5, 1, 1, 7, 7, 7, 4, 4, 4, 0],
-        [0, 7, 4, 7, 7, 7, 7, 5, 5, 2, 3, 2, 3, 3, 2, 3, 2, 5, 5, 7, 7, 7, 7, 4, 7, 0],
-        [7, 7, 7, 7, 7, 7, 7, 5, 5, 2, 3, 2, 3, 3, 2, 3, 2, 5, 5, 7, 7, 7, 7, 7, 7, 7],
-        [7, 3, 7, 5, 5, 2, 2, 5, 5, 2, 2, 5, 2, 2, 5, 2, 2, 5, 5, 2, 2, 5, 5, 7, 3, 7],
-        [7, 2, 3, 5, 5, 2, 2, 5, 5, 5, 2, 0, 5, 5, 0, 2, 5, 5, 5, 2, 2, 5, 5, 3, 2, 7],
-        [3, 2, 2, 5, 5, 2, 2, 5, 5, 5, 2, 0, 0, 0, 0, 2, 5, 5, 5, 2, 2, 5, 5, 2, 2, 3]
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          2,
+          2,
+          2,
+          7,
+          7,
+          7,
+          0,
+          0,
+          0,
+          0,
+          7,
+          7,
+          7,
+          7,
+          5,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          7,
+          7,
+          0,
+          0,
+          0,
+          3,
+          0,
+          3,
+          7,
+          7,
+          5,
+          2,
+          2
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          0,
+          0,
+          0,
+          3,
+          0,
+          3,
+          3,
+          5,
+          2,
+          2,
+          2
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          3,
+          0,
+          0,
+          0,
+          1,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          2,
+          2,
+          7,
+          7,
+          5,
+          5,
+          3,
+          0,
+          0,
+          0,
+          5,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          2,
+          7,
+          7,
+          5,
+          2,
+          2,
+          2,
+          3,
+          0,
+          5,
+          5,
+          6,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          2,
+          2,
+          1,
+          2,
+          2,
+          0,
+          5,
+          3,
+          5,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          2,
+          1,
+          1,
+          1,
+          2,
+          0,
+          5,
+          5,
+          5,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          5,
+          5,
+          6,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          2,
+          7,
+          7,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          6,
+          7,
+          7,
+          2,
+          2,
+          7
+        ],
+        [
+          6,
+          2,
+          2,
+          6,
+          6,
+          6,
+          0,
+          0,
+          6,
+          1,
+          6,
+          6,
+          6,
+          2,
+          6,
+          6
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          5,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          1,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          0,
+          3,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
       ]
     }
   },
@@ -8860,11 +16066,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 8
+        "capacity": 12
       },
       {
         "id": "t2",
-        "color": 3,
+        "color": 5,
         "points": [
           {
             "x": 11,
@@ -8876,34 +16082,18 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 8
+        "capacity": 14
       },
       {
         "id": "t3",
-        "color": 5,
-        "points": [
-          {
-            "x": 0,
-            "y": 8
-          },
-          {
-            "x": 0,
-            "y": 4
-          }
-        ],
-        "isDoubleHeaded": true,
-        "capacity": 12
-      },
-      {
-        "id": "t4",
         "color": 2,
         "points": [
           {
-            "x": 11,
+            "x": 0,
             "y": 8
           },
           {
-            "x": 11,
+            "x": 0,
             "y": 4
           }
         ],
@@ -8911,8 +16101,24 @@ export const PREMADE_LEVELS: Level[] = [
         "capacity": 10
       },
       {
+        "id": "t4",
+        "color": 1,
+        "points": [
+          {
+            "x": 11,
+            "y": 8
+          },
+          {
+            "x": 11,
+            "y": 4
+          }
+        ],
+        "isDoubleHeaded": true,
+        "capacity": 12
+      },
+      {
         "id": "t5",
-        "color": 4,
+        "color": 1,
         "points": [
           {
             "x": 1,
@@ -8923,11 +16129,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 18
+        "capacity": 10
       },
       {
         "id": "t6",
-        "color": 0,
+        "color": 3,
         "points": [
           {
             "x": 10,
@@ -8938,11 +16144,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 18
+        "capacity": 12
       },
       {
         "id": "t7",
-        "color": 4,
+        "color": 2,
         "points": [
           {
             "x": 5,
@@ -8957,11 +16163,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 8
           }
         ],
-        "capacity": 16
+        "capacity": 11
       },
       {
         "id": "t8",
-        "color": 7,
+        "color": 1,
         "points": [
           {
             "x": 6,
@@ -8976,11 +16182,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 8
           }
         ],
-        "capacity": 16
+        "capacity": 12
       },
       {
         "id": "t9",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 5,
@@ -8995,11 +16201,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 18
+        "capacity": 20
       },
       {
         "id": "t10",
-        "color": 2,
+        "color": 0,
         "points": [
           {
             "x": 6,
@@ -9014,7 +16220,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 18
+        "capacity": 13
       },
       {
         "id": "t11",
@@ -9033,11 +16239,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 16
+        "capacity": 20
       },
       {
         "id": "t12",
-        "color": 1,
+        "color": 2,
         "points": [
           {
             "x": 7,
@@ -9052,11 +16258,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 16
+        "capacity": 11
       },
       {
         "id": "t13",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 2,
@@ -9071,11 +16277,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 8
+        "capacity": 10
       },
       {
         "id": "t14",
-        "color": 5,
+        "color": 2,
         "points": [
           {
             "x": 9,
@@ -9090,11 +16296,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 8
+        "capacity": 10
       },
       {
         "id": "t15",
-        "color": 3,
+        "color": 6,
         "points": [
           {
             "x": 3,
@@ -9109,11 +16315,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 16
+        "capacity": 3
       },
       {
         "id": "t16",
-        "color": 7,
+        "color": 1,
         "points": [
           {
             "x": 8,
@@ -9128,52 +16334,52 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 16
+        "capacity": 11
       },
       {
         "id": "t17",
+        "color": 2,
+        "points": [
+          {
+            "x": 4,
+            "y": 3
+          },
+          {
+            "x": 3,
+            "y": 3
+          },
+          {
+            "x": 3,
+            "y": 6
+          }
+        ],
+        "capacity": 11
+      },
+      {
+        "id": "t18",
+        "color": 2,
+        "points": [
+          {
+            "x": 7,
+            "y": 3
+          },
+          {
+            "x": 8,
+            "y": 3
+          },
+          {
+            "x": 8,
+            "y": 6
+          }
+        ],
+        "capacity": 11
+      },
+      {
+        "id": "t19",
         "color": 4,
         "points": [
           {
             "x": 4,
-            "y": 3
-          },
-          {
-            "x": 3,
-            "y": 3
-          },
-          {
-            "x": 3,
-            "y": 6
-          }
-        ],
-        "capacity": 10
-      },
-      {
-        "id": "t18",
-        "color": 3,
-        "points": [
-          {
-            "x": 7,
-            "y": 3
-          },
-          {
-            "x": 8,
-            "y": 3
-          },
-          {
-            "x": 8,
-            "y": 6
-          }
-        ],
-        "capacity": 10
-      },
-      {
-        "id": "t19",
-        "color": 7,
-        "points": [
-          {
-            "x": 4,
             "y": 4
           },
           {
@@ -9185,11 +16391,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 8
+        "capacity": 12
       },
       {
         "id": "t20",
-        "color": 0,
+        "color": 2,
         "points": [
           {
             "x": 7,
@@ -9204,11 +16410,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 8
+        "capacity": 10
       },
       {
         "id": "t21",
-        "color": 7,
+        "color": 1,
         "points": [
           {
             "x": 3,
@@ -9219,11 +16425,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 8
+        "capacity": 12
       },
       {
         "id": "t22",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 8,
@@ -9234,11 +16440,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 8
+        "capacity": 12
       },
       {
         "id": "t23",
-        "color": 1,
+        "color": 0,
         "points": [
           {
             "x": 8,
@@ -9249,7 +16455,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 6
+        "capacity": 13
       },
       {
         "id": "t24",
@@ -9264,22 +16470,517 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 6
+        "capacity": 10
       }
     ],
     "passengers": {
       "grid": [
-        [5, 3, 5, 0, 0, 7, 2, 7, 1, 1, 7, 5, 5, 5, 5, 7, 1, 1, 7, 2, 7, 0, 0, 5, 3, 5],
-        [1, 3, 3, 0, 0, 7, 2, 7, 1, 1, 7, 2, 2, 2, 2, 7, 1, 1, 7, 2, 7, 0, 0, 3, 3, 1],
-        [1, 3, 3, 0, 0, 7, 2, 7, 1, 1, 1, 2, 2, 2, 2, 1, 1, 1, 7, 2, 7, 0, 0, 3, 3, 1],
-        [0, 0, 4, 0, 0, 0, 0, 0, 1, 7, 1, 2, 7, 7, 2, 1, 7, 1, 0, 0, 0, 0, 0, 4, 0, 0],
-        [0, 0, 4, 4, 4, 0, 0, 1, 1, 7, 1, 2, 7, 7, 2, 1, 7, 1, 1, 0, 0, 4, 4, 4, 0, 0],
-        [0, 0, 4, 4, 4, 2, 2, 1, 2, 7, 3, 4, 7, 7, 4, 3, 7, 2, 1, 2, 2, 4, 4, 4, 0, 0],
-        [0, 0, 4, 4, 4, 2, 2, 0, 2, 7, 3, 4, 7, 7, 4, 3, 7, 2, 0, 2, 2, 4, 4, 4, 0, 0],
-        [4, 3, 7, 4, 4, 2, 2, 4, 2, 4, 3, 2, 2, 2, 2, 3, 4, 2, 4, 2, 2, 4, 4, 7, 3, 4],
-        [4, 3, 7, 5, 5, 2, 2, 4, 2, 4, 3, 2, 2, 2, 2, 3, 4, 2, 4, 2, 2, 5, 5, 7, 3, 4],
-        [4, 3, 7, 5, 5, 3, 3, 4, 4, 1, 1, 7, 7, 7, 7, 1, 1, 4, 4, 3, 3, 5, 5, 7, 3, 4],
-        [4, 3, 7, 5, 5, 3, 3, 4, 4, 1, 1, 7, 7, 7, 7, 1, 1, 4, 4, 3, 3, 5, 5, 7, 3, 4]
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          4,
+          4,
+          4,
+          4,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          2,
+          4,
+          4,
+          4,
+          4,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          -1,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          4,
+          4,
+          -1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          -1,
+          1,
+          2,
+          2,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          4,
+          4,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          1,
+          -1,
+          1,
+          3,
+          2,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          3,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          1,
+          -1,
+          1,
+          3,
+          2,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          2,
+          3,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          1,
+          -1,
+          1,
+          3,
+          2,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          -1,
+          1,
+          3,
+          2,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          3,
+          2,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          2,
+          3,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          2,
+          3,
+          2,
+          2,
+          2,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          6,
+          6,
+          2,
+          2,
+          2,
+          6,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          5,
+          5,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
       ]
     }
   },
@@ -9304,11 +17005,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 10
+        "capacity": 2
       },
       {
         "id": "t2",
-        "color": 3,
+        "color": 0,
         "points": [
           {
             "x": 11,
@@ -9319,11 +17020,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 10
+        "capacity": 14
       },
       {
         "id": "t3",
-        "color": 2,
+        "color": 0,
         "points": [
           {
             "x": 9,
@@ -9339,7 +17040,7 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 18
+        "capacity": 14
       },
       {
         "id": "t4",
@@ -9359,11 +17060,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 18
+        "capacity": 10
       },
       {
         "id": "t5",
-        "color": 1,
+        "color": 5,
         "points": [
           {
             "x": 9,
@@ -9382,7 +17083,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t6",
-        "color": 3,
+        "color": 0,
         "points": [
           {
             "x": 2,
@@ -9397,11 +17098,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 10
+        "capacity": 14
       },
       {
         "id": "t7",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 3,
@@ -9416,11 +17117,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 18
+        "capacity": 17
       },
       {
         "id": "t8",
-        "color": 5,
+        "color": 4,
         "points": [
           {
             "x": 8,
@@ -9435,11 +17136,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 18
+        "capacity": 16
       },
       {
         "id": "t9",
-        "color": 5,
+        "color": 4,
         "points": [
           {
             "x": 2,
@@ -9455,11 +17156,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 10
+        "capacity": 16
       },
       {
         "id": "t10",
-        "color": 1,
+        "color": 4,
         "points": [
           {
             "x": 9,
@@ -9475,7 +17176,7 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 10
+        "capacity": 16
       },
       {
         "id": "t11",
@@ -9494,7 +17195,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 24
+        "capacity": 18
       },
       {
         "id": "t12",
@@ -9513,11 +17214,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 24
+        "capacity": 14
       },
       {
         "id": "t13",
-        "color": 0,
+        "color": 4,
         "points": [
           {
             "x": 3,
@@ -9529,11 +17230,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 18
+        "capacity": 15
       },
       {
         "id": "t14",
-        "color": 7,
+        "color": 1,
         "points": [
           {
             "x": 8,
@@ -9545,11 +17246,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 18
+        "capacity": 4
       },
       {
         "id": "t15",
-        "color": 7,
+        "color": 4,
         "points": [
           {
             "x": 4,
@@ -9564,11 +17265,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 18
+        "capacity": 16
       },
       {
         "id": "t16",
-        "color": 7,
+        "color": 3,
         "points": [
           {
             "x": 7,
@@ -9583,11 +17284,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 16
+        "capacity": 18
       },
       {
         "id": "t17",
-        "color": 0,
+        "color": 4,
         "points": [
           {
             "x": 8,
@@ -9598,11 +17299,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 10
+        "capacity": 16
       },
       {
         "id": "t18",
-        "color": 2,
+        "color": 4,
         "points": [
           {
             "x": 3,
@@ -9613,11 +17314,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 10
+        "capacity": 16
       },
       {
         "id": "t19",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 11,
@@ -9628,7 +17329,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 8
+        "capacity": 18
       },
       {
         "id": "t20",
@@ -9643,22 +17344,319 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 8
+        "capacity": 16
       }
     ],
     "passengers": {
       "grid": [
-        [1, 7, 2, 7, 7, 3, 7, 5, 5, 1, 7, 7, 7, 7, 7, 7, 1, 5, 5, 7, 3, 7, 7, 2, 7, 1],
-        [1, 0, 2, 0, 7, 3, 3, 5, 5, 1, 5, 5, 7, 7, 5, 5, 1, 5, 5, 3, 3, 7, 0, 2, 0, 1],
-        [1, 0, 2, 0, 2, 3, 3, 5, 5, 1, 4, 4, 1, 1, 4, 4, 1, 5, 5, 3, 3, 2, 0, 2, 0, 1],
-        [1, 0, 2, 0, 7, 5, 0, 0, 5, 7, 4, 4, 1, 1, 4, 4, 7, 5, 0, 0, 5, 7, 0, 2, 0, 1],
-        [1, 0, 2, 0, 7, 5, 0, 0, 0, 7, 7, 7, 1, 1, 7, 7, 7, 0, 0, 0, 5, 7, 0, 2, 0, 1],
-        [1, 1, 2, 2, 7, 5, 0, 4, 4, 7, 7, 7, 1, 1, 7, 7, 7, 4, 4, 0, 5, 7, 2, 2, 1, 1],
-        [5, 2, 2, 2, 7, 5, 7, 4, 4, 7, 7, 7, 1, 1, 7, 7, 7, 4, 4, 7, 5, 7, 2, 2, 2, 5],
-        [0, 2, 2, 0, 3, 3, 0, 5, 5, 3, 7, 7, 1, 1, 7, 7, 3, 5, 5, 0, 3, 3, 0, 2, 2, 0],
-        [0, 2, 2, 0, 3, 3, 0, 5, 5, 3, 1, 2, 1, 1, 2, 1, 3, 5, 5, 0, 3, 3, 0, 2, 2, 0],
-        [0, 2, 2, 0, 3, 3, 0, 5, 5, 3, 3, 3, 1, 1, 3, 3, 3, 5, 5, 0, 3, 3, 0, 2, 2, 0],
-        [0, 5, 2, 0, 3, 3, 0, 5, 5, 3, 3, 3, 3, 3, 3, 3, 3, 5, 5, 0, 3, 3, 0, 2, 5, 0]
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          4
+        ],
+        [
+          4,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          3,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          0,
+          0,
+          3,
+          3,
+          4,
+          4,
+          4,
+          4,
+          3,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          3,
+          3,
+          4,
+          4,
+          4,
+          3,
+          3,
+          0,
+          0,
+          3,
+          3,
+          4,
+          4,
+          4,
+          3,
+          3,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          0,
+          0,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          5,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          5,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          5,
+          3,
+          5,
+          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5,
+          3,
+          5,
+          4,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          2,
+          5,
+          4,
+          4,
+          5,
+          2,
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          3
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          4,
+          4,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          4,
+          4
+        ]
       ]
     }
   },
@@ -9672,7 +17670,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 0,
+        "color": 6,
         "points": [
           {
             "x": 4,
@@ -9687,11 +17685,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 24
+        "capacity": 26
       },
       {
         "id": "t2",
-        "color": 5,
+        "color": 6,
         "points": [
           {
             "x": 4,
@@ -9706,11 +17704,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 24
+        "capacity": 26
       },
       {
         "id": "t3",
-        "color": 4,
+        "color": 2,
         "points": [
           {
             "x": 6,
@@ -9726,11 +17724,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 24
+        "capacity": 9
       },
       {
         "id": "t4",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 6,
@@ -9750,7 +17748,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t5",
-        "color": 7,
+        "color": 5,
         "points": [
           {
             "x": 2,
@@ -9761,11 +17759,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 20
+        "capacity": 10
       },
       {
         "id": "t6",
-        "color": 0,
+        "color": 5,
         "points": [
           {
             "x": 2,
@@ -9776,11 +17774,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 20
+        "capacity": 14
       },
       {
         "id": "t7",
-        "color": 5,
+        "color": 7,
         "points": [
           {
             "x": 2,
@@ -9792,7 +17790,7 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 20
+        "capacity": 3
       },
       {
         "id": "t8",
@@ -9808,11 +17806,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 20
+        "capacity": 8
       },
       {
         "id": "t9",
-        "color": 2,
+        "color": 5,
         "points": [
           {
             "x": 5,
@@ -9827,7 +17825,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 24
+        "capacity": 14
       },
       {
         "id": "t10",
@@ -9846,11 +17844,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 22
+        "capacity": 19
       },
       {
         "id": "t11",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 7,
@@ -9869,7 +17867,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 24
       },
       {
         "id": "t12",
@@ -9892,11 +17890,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 16
+        "capacity": 25
       },
       {
         "id": "t13",
-        "color": 7,
+        "color": 1,
         "points": [
           {
             "x": 4,
@@ -9907,11 +17905,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 8
+        "capacity": 25
       },
       {
         "id": "t14",
-        "color": 1,
+        "color": 5,
         "points": [
           {
             "x": 4,
@@ -9922,11 +17920,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 8
+        "capacity": 27
       },
       {
         "id": "t15",
-        "color": 4,
+        "color": 2,
         "points": [
           {
             "x": 3,
@@ -9937,11 +17935,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 8
+        "capacity": 18
       },
       {
         "id": "t16",
-        "color": 3,
+        "color": 7,
         "points": [
           {
             "x": 3,
@@ -9957,17 +17955,314 @@ export const PREMADE_LEVELS: Level[] = [
     ],
     "passengers": {
       "grid": [
-        [3, 5, 5, 0, 5, 5, 5, 5, 0, 5, 5, 5, 5, 5, 5, 5, 5, 0, 5, 5, 5, 5, 0, 5, 5, 3],
-        [3, 3, 3, 2, 0, 3, 3, 3, 0, 0, 0, 3, 3, 3, 3, 0, 0, 0, 3, 3, 3, 0, 2, 3, 3, 3],
-        [5, 5, 5, 2, 2, 2, 5, 0, 2, 0, 0, 5, 3, 3, 5, 0, 0, 2, 0, 5, 2, 2, 2, 5, 5, 5],
-        [5, 5, 2, 2, 2, 2, 5, 0, 2, 2, 2, 0, 5, 5, 0, 2, 2, 2, 0, 5, 2, 2, 2, 2, 5, 5],
-        [5, 5, 2, 3, 2, 3, 2, 2, 7, 2, 2, 0, 5, 5, 0, 2, 2, 7, 2, 2, 3, 2, 3, 2, 5, 5],
-        [4, 4, 3, 3, 3, 3, 2, 2, 7, 7, 7, 2, 4, 4, 2, 7, 7, 7, 2, 2, 3, 3, 3, 3, 4, 4],
-        [4, 4, 3, 3, 3, 3, 7, 7, 0, 7, 7, 2, 4, 4, 2, 7, 7, 0, 7, 7, 3, 3, 3, 3, 4, 4],
-        [4, 4, 3, 4, 3, 4, 7, 7, 0, 0, 0, 0, 4, 4, 0, 0, 0, 0, 7, 7, 4, 3, 4, 3, 4, 4],
-        [4, 3, 1, 1, 4, 1, 3, 0, 0, 0, 0, 0, 4, 4, 0, 0, 0, 0, 0, 3, 1, 4, 1, 1, 3, 4],
-        [4, 3, 1, 1, 1, 1, 4, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 4, 1, 1, 1, 1, 3, 4],
-        [1, 1, 1, 1, 1, 7, 7, 7, 7, 0, 0, 0, 2, 2, 0, 0, 0, 7, 7, 7, 7, 1, 1, 1, 1, 1]
+        [
+          1,
+          1,
+          1,
+          7,
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7,
+          7,
+          1,
+          1,
+          1,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          6,
+          6,
+          6,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          7,
+          6,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          6,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          6,
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          6,
+          5,
+          5,
+          5,
+          5,
+          6,
+          3,
+          3,
+          3,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          3,
+          3,
+          3,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          7,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          7,
+          7,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          7,
+          2,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          6,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          2,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
       ]
     }
   },
@@ -9981,57 +18276,57 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 4,
-        "points": [
-          {
-            "x": 0,
-            "y": 3
-          },
-          {
-            "x": 0,
-            "y": 0
-          }
-        ],
-        "linkedGroupId": "L1",
-        "capacity": 12
-      },
-      {
-        "id": "t2",
-        "color": 3,
-        "points": [
-          {
-            "x": 11,
-            "y": 3
-          },
-          {
-            "x": 11,
-            "y": 0
-          }
-        ],
-        "linkedGroupId": "L1",
-        "capacity": 12
-      },
-      {
-        "id": "t3",
-        "color": 3,
-        "points": [
-          {
-            "x": 0,
-            "y": 4
-          },
-          {
-            "x": 0,
-            "y": 7
-          }
-        ],
-        "linkedGroupId": "L1b",
-        "capacity": 12
-      },
-      {
-        "id": "t4",
         "color": 7,
         "points": [
           {
+            "x": 0,
+            "y": 3
+          },
+          {
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "linkedGroupId": "L1",
+        "capacity": 14
+      },
+      {
+        "id": "t2",
+        "color": 5,
+        "points": [
+          {
+            "x": 11,
+            "y": 3
+          },
+          {
+            "x": 11,
+            "y": 0
+          }
+        ],
+        "linkedGroupId": "L1",
+        "capacity": 18
+      },
+      {
+        "id": "t3",
+        "color": 7,
+        "points": [
+          {
+            "x": 0,
+            "y": 4
+          },
+          {
+            "x": 0,
+            "y": 7
+          }
+        ],
+        "linkedGroupId": "L1b",
+        "capacity": 14
+      },
+      {
+        "id": "t4",
+        "color": 4,
+        "points": [
+          {
             "x": 11,
             "y": 4
           },
@@ -10041,11 +18336,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1b",
-        "capacity": 10
+        "capacity": 12
       },
       {
         "id": "t5",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 2,
@@ -10064,7 +18359,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t6",
-        "color": 5,
+        "color": 6,
         "points": [
           {
             "x": 9,
@@ -10079,11 +18374,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 14
+        "capacity": 12
       },
       {
         "id": "t7",
-        "color": 0,
+        "color": 7,
         "points": [
           {
             "x": 2,
@@ -10102,7 +18397,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t8",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 9,
@@ -10117,7 +18412,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 14
+        "capacity": 9
       },
       {
         "id": "t9",
@@ -10136,11 +18431,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 14
       },
       {
         "id": "t10",
-        "color": 1,
+        "color": 0,
         "points": [
           {
             "x": 8,
@@ -10155,11 +18450,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 11
       },
       {
         "id": "t11",
-        "color": 3,
+        "color": 7,
         "points": [
           {
             "x": 3,
@@ -10174,11 +18469,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 10
+        "capacity": 14
       },
       {
         "id": "t12",
-        "color": 5,
+        "color": 0,
         "points": [
           {
             "x": 8,
@@ -10193,11 +18488,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 10
+        "capacity": 11
       },
       {
         "id": "t13",
-        "color": 2,
+        "color": 7,
         "points": [
           {
             "x": 5,
@@ -10212,11 +18507,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 14
       },
       {
         "id": "t14",
-        "color": 6,
+        "color": 7,
         "points": [
           {
             "x": 6,
@@ -10231,11 +18526,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 7
       },
       {
         "id": "t15",
-        "color": 1,
+        "color": 5,
         "points": [
           {
             "x": 5,
@@ -10250,11 +18545,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 16
+        "capacity": 17
       },
       {
         "id": "t16",
-        "color": 3,
+        "color": 2,
         "points": [
           {
             "x": 6,
@@ -10269,11 +18564,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 16
+        "capacity": 5
       },
       {
         "id": "t17",
-        "color": 6,
+        "color": 1,
         "points": [
           {
             "x": 3,
@@ -10293,11 +18588,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 14
+        "capacity": 15
       },
       {
         "id": "t18",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 8,
@@ -10321,33 +18616,33 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t19",
-        "color": 5,
-        "points": [
-          {
-            "x": 3,
-            "y": 4
-          },
-          {
-            "x": 4,
-            "y": 4
-          },
-          {
-            "x": 4,
-            "y": 6
-          },
-          {
-            "x": 3,
-            "y": 6
-          }
-        ],
-        "isDoubleHeaded": true,
-        "capacity": 14
-      },
-      {
-        "id": "t20",
         "color": 7,
         "points": [
           {
+            "x": 3,
+            "y": 4
+          },
+          {
+            "x": 4,
+            "y": 4
+          },
+          {
+            "x": 4,
+            "y": 6
+          },
+          {
+            "x": 3,
+            "y": 6
+          }
+        ],
+        "isDoubleHeaded": true,
+        "capacity": 3
+      },
+      {
+        "id": "t20",
+        "color": 4,
+        "points": [
+          {
             "x": 8,
             "y": 4
           },
@@ -10365,11 +18660,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 14
+        "capacity": 12
       },
       {
         "id": "t21",
-        "color": 4,
+        "color": 7,
         "points": [
           {
             "x": 9,
@@ -10380,11 +18675,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 6
+        "capacity": 14
       },
       {
         "id": "t22",
-        "color": 6,
+        "color": 3,
         "points": [
           {
             "x": 2,
@@ -10395,11 +18690,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 6
+        "capacity": 15
       },
       {
         "id": "t23",
-        "color": 4,
+        "color": 2,
         "points": [
           {
             "x": 9,
@@ -10410,11 +18705,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 6
+        "capacity": 19
       },
       {
         "id": "t24",
-        "color": 0,
+        "color": 7,
         "points": [
           {
             "x": 2,
@@ -10425,22 +18720,353 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 6
+        "capacity": 14
       }
     ],
     "passengers": {
       "grid": [
-        [0, 1, 1, 6, 6, 6, 6, 6, 6, 2, 2, 6, 0, 0, 6, 2, 2, 6, 6, 6, 6, 6, 6, 1, 1, 0],
-        [0, 1, 1, 3, 0, 5, 6, 6, 6, 2, 2, 2, 0, 0, 2, 2, 2, 6, 6, 6, 5, 0, 3, 1, 1, 0],
-        [0, 1, 1, 3, 3, 5, 5, 6, 6, 2, 2, 1, 0, 0, 1, 2, 2, 6, 6, 5, 5, 3, 3, 1, 1, 0],
-        [7, 1, 1, 3, 3, 5, 5, 6, 6, 7, 2, 1, 1, 1, 1, 2, 7, 6, 6, 5, 5, 3, 3, 1, 1, 7],
-        [7, 7, 5, 3, 3, 5, 5, 2, 6, 7, 3, 1, 1, 1, 1, 3, 7, 6, 2, 5, 5, 3, 3, 5, 7, 7],
-        [7, 7, 5, 5, 3, 3, 7, 2, 2, 7, 3, 5, 7, 7, 5, 3, 7, 2, 2, 7, 3, 3, 5, 5, 7, 7],
-        [7, 7, 5, 5, 4, 3, 7, 2, 2, 7, 3, 5, 5, 5, 5, 3, 7, 2, 2, 7, 3, 4, 5, 5, 7, 7],
-        [4, 0, 5, 5, 4, 2, 7, 2, 2, 2, 3, 5, 5, 5, 5, 3, 2, 2, 2, 7, 2, 4, 5, 5, 0, 4],
-        [4, 0, 0, 3, 4, 2, 7, 4, 7, 2, 0, 3, 3, 3, 3, 0, 2, 7, 4, 7, 2, 4, 3, 0, 0, 4],
-        [4, 0, 0, 3, 3, 2, 4, 4, 6, 2, 0, 3, 3, 3, 3, 0, 2, 6, 4, 4, 2, 3, 3, 0, 0, 4],
-        [4, 0, 0, 3, 3, 2, 4, 4, 6, 6, 0, 3, 3, 3, 3, 0, 6, 6, 4, 4, 2, 3, 3, 0, 0, 4]
+        [
+          7,
+          3,
+          7,
+          7,
+          7,
+          7,
+          1,
+          1,
+          5,
+          5,
+          4,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          3,
+          3,
+          7,
+          3,
+          3,
+          1,
+          1,
+          5,
+          5,
+          4,
+          4,
+          5,
+          1,
+          1,
+          7,
+          7
+        ],
+        [
+          7,
+          3,
+          7,
+          0,
+          3,
+          3,
+          3,
+          1,
+          5,
+          5,
+          4,
+          4,
+          5,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          0,
+          0,
+          3,
+          3,
+          3,
+          1,
+          5,
+          5,
+          4,
+          4,
+          5,
+          1,
+          3,
+          3,
+          7
+        ],
+        [
+          7,
+          7,
+          0,
+          0,
+          3,
+          3,
+          1,
+          1,
+          5,
+          5,
+          4,
+          4,
+          5,
+          1,
+          1,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          0,
+          6,
+          3,
+          3,
+          1,
+          1,
+          5,
+          5,
+          4,
+          4,
+          5,
+          1,
+          1,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          6,
+          3,
+          2,
+          2,
+          3,
+          2,
+          3,
+          2,
+          2,
+          3,
+          2,
+          2,
+          3,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          0,
+          0,
+          3,
+          3,
+          1,
+          1,
+          5,
+          5,
+          4,
+          4,
+          5,
+          1,
+          1,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          0,
+          0,
+          3,
+          3,
+          1,
+          1,
+          5,
+          5,
+          4,
+          4,
+          5,
+          1,
+          4,
+          4,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          0,
+          3,
+          3,
+          1,
+          1,
+          5,
+          5,
+          4,
+          4,
+          5,
+          1,
+          4,
+          4,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          1,
+          1,
+          5,
+          5,
+          4,
+          4,
+          5,
+          7,
+          6,
+          4,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          3,
+          3,
+          3,
+          7,
+          6,
+          7,
+          7,
+          6,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          3,
+          3,
+          3,
+          3,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          5,
+          5,
+          5,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          2,
+          2,
+          7,
+          7,
+          7,
+          7,
+          7,
+          5,
+          5,
+          5,
+          7,
+          7,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          7,
+          7,
+          6,
+          6,
+          6,
+          6,
+          6,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
       ]
     }
   },
@@ -10454,7 +19080,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 2,
+        "color": 4,
         "points": [
           {
             "x": 4,
@@ -10469,11 +19095,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 20
+        "capacity": 15
       },
       {
         "id": "t2",
-        "color": 7,
+        "color": 1,
         "points": [
           {
             "x": 11,
@@ -10488,11 +19114,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 26
+        "capacity": 20
       },
       {
         "id": "t3",
-        "color": 4,
+        "color": 0,
         "points": [
           {
             "x": 0,
@@ -10507,11 +19133,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 12
+        "capacity": 3
       },
       {
         "id": "t4",
-        "color": 1,
+        "color": 4,
         "points": [
           {
             "x": 5,
@@ -10522,11 +19148,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 18
+        "capacity": 31
       },
       {
         "id": "t5",
-        "color": 7,
+        "color": 6,
         "points": [
           {
             "x": 0,
@@ -10545,11 +19171,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 26
+        "capacity": 6
       },
       {
         "id": "t6",
-        "color": 3,
+        "color": 1,
         "points": [
           {
             "x": 10,
@@ -10564,11 +19190,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 20
+        "capacity": 3
       },
       {
         "id": "t7",
-        "color": 0,
+        "color": 4,
         "points": [
           {
             "x": 1,
@@ -10583,11 +19209,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 10
+        "capacity": 16
       },
       {
         "id": "t8",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 9,
@@ -10602,11 +19228,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 22
+        "capacity": 20
       },
       {
         "id": "t9",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 10,
@@ -10641,11 +19267,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 10
+        "capacity": 19
       },
       {
         "id": "t11",
-        "color": 2,
+        "color": 3,
         "points": [
           {
             "x": 3,
@@ -10660,7 +19286,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 22
+        "capacity": 20
       },
       {
         "id": "t12",
@@ -10675,11 +19301,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 12
+        "capacity": 23
       },
       {
         "id": "t13",
-        "color": 1,
+        "color": 7,
         "points": [
           {
             "x": 10,
@@ -10694,11 +19320,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 26
+        "capacity": 24
       },
       {
         "id": "t14",
-        "color": 6,
+        "color": 1,
         "points": [
           {
             "x": 5,
@@ -10709,11 +19335,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 12
+        "capacity": 20
       },
       {
         "id": "t15",
-        "color": 5,
+        "color": 4,
         "points": [
           {
             "x": 0,
@@ -10729,11 +19355,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 18
+        "capacity": 31
       },
       {
         "id": "t16",
-        "color": 6,
+        "color": 4,
         "points": [
           {
             "x": 3,
@@ -10744,11 +19370,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 8
           }
         ],
-        "capacity": 10
+        "capacity": 16
       },
       {
         "id": "t17",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 5,
@@ -10759,11 +19385,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 8
           }
         ],
-        "capacity": 12
+        "capacity": 20
       },
       {
         "id": "t18",
-        "color": 7,
+        "color": 3,
         "points": [
           {
             "x": 5,
@@ -10774,11 +19400,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 8
+        "capacity": 20
       },
       {
         "id": "t19",
-        "color": 5,
+        "color": 4,
         "points": [
           {
             "x": 6,
@@ -10789,23 +19415,391 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 8
+        "capacity": 15
       }
     ],
     "passengers": {
       "grid": [
-        [4, 4, 4, 2, 2, 4, 3, 2, 7, 3, 3, 3, 3, 3, 3, 3, 3, 7, 2, 3, 4, 2, 2, 4, 4, 4],
-        [3, 3, 7, 2, 2, 3, 3, 2, 7, 3, 3, 4, 4, 4, 4, 3, 3, 7, 2, 3, 3, 2, 2, 7, 3, 3],
-        [4, 7, 7, 7, 7, 2, 3, 7, 6, 6, 3, 3, 3, 3, 3, 3, 6, 6, 7, 3, 2, 7, 7, 7, 7, 4],
-        [4, 7, 1, 1, 7, 2, 4, 7, 6, 6, 4, 4, 4, 4, 4, 4, 6, 6, 7, 4, 2, 7, 1, 1, 7, 4],
-        [0, 1, 1, 1, 1, 7, 0, 6, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 6, 0, 7, 1, 1, 1, 1, 0],
-        [7, 1, 5, 5, 1, 7, 2, 6, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 6, 2, 7, 1, 5, 5, 1, 7],
-        [7, 5, 5, 5, 5, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 1, 5, 5, 5, 5, 7],
-        [1, 5, 5, 5, 5, 5, 7, 1, 4, 4, 1, 1, 2, 2, 1, 1, 4, 4, 1, 7, 5, 5, 5, 5, 5, 1],
-        [5, 7, 7, 7, 7, 4, 7, 0, 4, 4, 1, 1, 1, 1, 1, 1, 4, 4, 0, 7, 4, 7, 7, 7, 7, 5],
-        [5, 7, 7, 7, 7, 4, 0, 4, 7, 7, 0, 0, 1, 1, 0, 0, 7, 7, 4, 0, 4, 7, 7, 7, 7, 5],
-        [2, 2, 2, 2, 2, 7, 4, 4, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 4, 4, 7, 2, 2, 2, 2, 2],
-        [2, 2, 2, 2, 2, 7, 4, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 4, 7, 2, 2, 2, 2, 2]
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          0,
+          0,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          7,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          1,
+          1,
+          3,
+          3,
+          1,
+          1,
+          3,
+          3,
+          1,
+          1,
+          3,
+          7,
+          1,
+          1,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          1,
+          1,
+          3,
+          3,
+          7,
+          7,
+          3,
+          3,
+          7,
+          7,
+          3,
+          7,
+          1,
+          1,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          1,
+          1,
+          3,
+          3,
+          7,
+          7,
+          3,
+          3,
+          1,
+          1,
+          3,
+          7,
+          1,
+          1,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          7,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          1,
+          3,
+          1,
+          3,
+          1,
+          3,
+          3,
+          7,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          7,
+          4,
+          4,
+          1,
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          3,
+          3,
+          3,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          1,
+          3,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          3,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          4,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          0,
+          3,
+          1,
+          1,
+          1,
+          3,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          4,
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          4,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          4,
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          4,
+          3,
+          4
+        ],
+        [
+          1,
+          1,
+          4,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          1,
+          1,
+          1,
+          4,
+          1,
+          1,
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          1,
+          1,
+          1,
+          4,
+          4,
+          1,
+          1,
+          1,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4,
+          4,
+          6,
+          6,
+          6,
+          4,
+          4,
+          6,
+          6,
+          6,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
       ]
     }
   },
@@ -10819,7 +19813,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 5,
@@ -10834,11 +19828,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 21
       },
       {
         "id": "t2",
-        "color": 4,
+        "color": 7,
         "points": [
           {
             "x": 6,
@@ -10853,11 +19847,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 16
+        "capacity": 19
       },
       {
         "id": "t3",
-        "color": 6,
+        "color": 3,
         "points": [
           {
             "x": 5,
@@ -10869,11 +19863,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 18
+        "capacity": 20
       },
       {
         "id": "t4",
-        "color": 5,
+        "color": 7,
         "points": [
           {
             "x": 6,
@@ -10885,11 +19879,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 18
+        "capacity": 20
       },
       {
         "id": "t5",
-        "color": 0,
+        "color": 7,
         "points": [
           {
             "x": 1,
@@ -10905,11 +19899,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 22
+        "capacity": 20
       },
       {
         "id": "t6",
-        "color": 7,
+        "color": 1,
         "points": [
           {
             "x": 10,
@@ -10925,7 +19919,7 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 22
+        "capacity": 15
       },
       {
         "id": "t7",
@@ -10944,11 +19938,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 22
+        "capacity": 4
       },
       {
         "id": "t8",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 11,
@@ -10963,11 +19957,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 22
+        "capacity": 15
       },
       {
         "id": "t9",
-        "color": 3,
+        "color": 6,
         "points": [
           {
             "x": 1,
@@ -10982,7 +19976,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 10
+        "capacity": 5
       },
       {
         "id": "t10",
@@ -11001,11 +19995,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 10
+        "capacity": 19
       },
       {
         "id": "t11",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 4,
@@ -11020,11 +20014,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 22
+        "capacity": 11
       },
       {
         "id": "t12",
-        "color": 6,
+        "color": 3,
         "points": [
           {
             "x": 7,
@@ -11039,11 +20033,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 22
+        "capacity": 5
       },
       {
         "id": "t13",
-        "color": 7,
+        "color": 5,
         "points": [
           {
             "x": 2,
@@ -11058,11 +20052,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 10
+        "capacity": 1
       },
       {
         "id": "t14",
-        "color": 4,
+        "color": 7,
         "points": [
           {
             "x": 9,
@@ -11077,11 +20071,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 10
+        "capacity": 15
       },
       {
         "id": "t15",
-        "color": 4,
+        "color": 7,
         "points": [
           {
             "x": 4,
@@ -11092,11 +20086,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 10
+        "capacity": 19
       },
       {
         "id": "t16",
-        "color": 1,
+        "color": 7,
         "points": [
           {
             "x": 7,
@@ -11107,11 +20101,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 10
+        "capacity": 19
       },
       {
         "id": "t17",
-        "color": 6,
+        "color": 1,
         "points": [
           {
             "x": 3,
@@ -11122,11 +20116,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 11
       },
       {
         "id": "t18",
-        "color": 5,
+        "color": 7,
         "points": [
           {
             "x": 8,
@@ -11137,11 +20131,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 19
       },
       {
         "id": "t19",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 8,
@@ -11152,7 +20146,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 8
+        "capacity": 11
       },
       {
         "id": "t20",
@@ -11167,11 +20161,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 8
+        "capacity": 22
       },
       {
         "id": "t21",
-        "color": 3,
+        "color": 7,
         "points": [
           {
             "x": 9,
@@ -11182,11 +20176,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 8
+        "capacity": 20
       },
       {
         "id": "t22",
-        "color": 3,
+        "color": 1,
         "points": [
           {
             "x": 2,
@@ -11197,23 +20191,361 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 8
+        "capacity": 11
       }
     ],
     "passengers": {
       "grid": [
-        [7, 7, 7, 0, 7, 7, 3, 7, 7, 3, 3, 3, 3, 3, 3, 3, 3, 7, 7, 3, 7, 7, 0, 7, 7, 7],
-        [2, 2, 2, 0, 7, 2, 2, 7, 1, 2, 2, 2, 7, 7, 2, 2, 2, 1, 7, 2, 2, 7, 0, 2, 2, 2],
-        [4, 4, 0, 0, 0, 4, 2, 1, 6, 1, 1, 2, 2, 2, 2, 1, 1, 6, 1, 2, 4, 0, 0, 0, 4, 4],
-        [2, 2, 0, 0, 0, 7, 2, 6, 6, 6, 6, 4, 4, 4, 4, 6, 6, 6, 6, 2, 7, 0, 0, 0, 2, 2],
-        [2, 2, 0, 6, 0, 7, 2, 6, 5, 6, 6, 2, 2, 2, 2, 6, 6, 5, 6, 2, 7, 0, 6, 0, 2, 2],
-        [7, 2, 0, 0, 0, 0, 7, 4, 5, 5, 5, 2, 2, 2, 2, 5, 5, 5, 4, 7, 0, 0, 0, 0, 2, 7],
-        [0, 0, 6, 3, 6, 0, 7, 4, 4, 5, 5, 7, 7, 7, 7, 5, 5, 4, 4, 7, 0, 6, 3, 6, 0, 0],
-        [0, 0, 0, 5, 0, 0, 1, 4, 4, 4, 4, 6, 7, 7, 6, 4, 4, 4, 4, 1, 0, 0, 5, 0, 0, 0],
-        [6, 3, 3, 5, 5, 6, 6, 5, 4, 4, 4, 6, 7, 7, 6, 4, 4, 4, 5, 6, 6, 5, 5, 3, 3, 6],
-        [3, 5, 5, 5, 5, 0, 4, 5, 5, 4, 4, 5, 7, 7, 5, 4, 4, 5, 5, 4, 0, 5, 5, 5, 5, 3],
-        [5, 3, 3, 3, 5, 5, 5, 6, 6, 6, 6, 5, 7, 7, 5, 6, 6, 6, 6, 5, 5, 5, 3, 3, 3, 5],
-        [3, 1, 1, 1, 1, 5, 5, 6, 6, 6, 6, 6, 5, 5, 6, 6, 6, 6, 6, 5, 5, 1, 1, 1, 1, 3]
+        [
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          7,
+          3,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7,
+          7,
+          7,
+          1,
+          1,
+          7
+        ],
+        [
+          7,
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7
+        ],
+        [
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7
+        ],
+        [
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7
+        ],
+        [
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          1,
+          1,
+          7
+        ],
+        [
+          7,
+          7,
+          2,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          1,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          1,
+          7
+        ],
+        [
+          7,
+          7,
+          2,
+          2,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          6,
+          6,
+          7,
+          2,
+          7
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          6,
+          6,
+          6,
+          3,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
       ]
     }
   },
@@ -11227,7 +20559,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 3,
+        "color": 6,
         "points": [
           {
             "x": 2,
@@ -11246,11 +20578,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 20
+        "capacity": 19
       },
       {
         "id": "t2",
-        "color": 4,
+        "color": 5,
         "points": [
           {
             "x": 9,
@@ -11269,11 +20601,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 8
           }
         ],
-        "capacity": 20
+        "capacity": 22
       },
       {
         "id": "t3",
-        "color": 7,
+        "color": 1,
         "points": [
           {
             "x": 0,
@@ -11289,11 +20621,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 20
+        "capacity": 16
       },
       {
         "id": "t4",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 11,
@@ -11309,11 +20641,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 20
+        "capacity": 16
       },
       {
         "id": "t5",
-        "color": 5,
+        "color": 4,
         "points": [
           {
             "x": 0,
@@ -11324,11 +20656,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 12
+        "capacity": 4
       },
       {
         "id": "t6",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 11,
@@ -11339,11 +20671,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 12
+        "capacity": 9
       },
       {
         "id": "t7",
-        "color": 7,
+        "color": 6,
         "points": [
           {
             "x": 5,
@@ -11359,11 +20691,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 22
+        "capacity": 8
       },
       {
         "id": "t8",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 6,
@@ -11379,11 +20711,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 22
+        "capacity": 17
       },
       {
         "id": "t9",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 4,
@@ -11398,11 +20730,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 20
+        "capacity": 16
       },
       {
         "id": "t10",
-        "color": 7,
+        "color": 5,
         "points": [
           {
             "x": 7,
@@ -11417,7 +20749,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 20
+        "capacity": 21
       },
       {
         "id": "t11",
@@ -11433,11 +20765,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 10
+        "capacity": 4
       },
       {
         "id": "t12",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 11,
@@ -11449,11 +20781,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 10
+        "capacity": 17
       },
       {
         "id": "t13",
-        "color": 3,
+        "color": 5,
         "points": [
           {
             "x": 1,
@@ -11468,11 +20800,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 18
+        "capacity": 22
       },
       {
         "id": "t14",
-        "color": 4,
+        "color": 2,
         "points": [
           {
             "x": 10,
@@ -11487,11 +20819,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 18
+        "capacity": 7
       },
       {
         "id": "t15",
-        "color": 5,
+        "color": 0,
         "points": [
           {
             "x": 2,
@@ -11506,11 +20838,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 10
+        "capacity": 4
       },
       {
         "id": "t16",
-        "color": 6,
+        "color": 1,
         "points": [
           {
             "x": 9,
@@ -11525,11 +20857,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 10
+        "capacity": 16
       },
       {
         "id": "t17",
-        "color": 1,
+        "color": 2,
         "points": [
           {
             "x": 4,
@@ -11544,11 +20876,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 12
+        "capacity": 4
       },
       {
         "id": "t18",
-        "color": 3,
+        "color": 1,
         "points": [
           {
             "x": 7,
@@ -11563,11 +20895,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 12
+        "capacity": 17
       },
       {
         "id": "t19",
-        "color": 6,
+        "color": 5,
         "points": [
           {
             "x": 8,
@@ -11578,11 +20910,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 6
+        "capacity": 22
       },
       {
         "id": "t20",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 3,
@@ -11593,11 +20925,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 8
           }
         ],
-        "capacity": 6
+        "capacity": 17
       },
       {
         "id": "t21",
-        "color": 0,
+        "color": 3,
         "points": [
           {
             "x": 9,
@@ -11608,11 +20940,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 6
+        "capacity": 22
       },
       {
         "id": "t22",
-        "color": 0,
+        "color": 6,
         "points": [
           {
             "x": 2,
@@ -11623,23 +20955,363 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 8
           }
         ],
-        "capacity": 6
+        "capacity": 20
       }
     ],
     "passengers": {
       "grid": [
-        [6, 5, 7, 6, 1, 6, 6, 5, 5, 2, 6, 7, 7, 7, 7, 6, 2, 5, 5, 6, 6, 1, 6, 7, 5, 6],
-        [7, 5, 7, 3, 1, 1, 1, 5, 5, 2, 2, 7, 7, 7, 7, 2, 2, 5, 5, 1, 1, 1, 3, 7, 5, 7],
-        [1, 3, 7, 3, 1, 1, 1, 7, 7, 2, 2, 5, 7, 7, 5, 2, 2, 7, 7, 1, 1, 1, 3, 7, 3, 1],
-        [1, 3, 7, 3, 1, 1, 1, 7, 7, 3, 7, 5, 5, 5, 5, 7, 3, 7, 7, 1, 1, 1, 3, 7, 3, 1],
-        [2, 3, 4, 3, 2, 2, 4, 7, 7, 3, 7, 5, 5, 5, 5, 7, 3, 7, 7, 4, 2, 2, 3, 4, 3, 2],
-        [2, 3, 4, 3, 2, 2, 4, 7, 7, 3, 6, 7, 5, 5, 7, 6, 3, 7, 7, 4, 2, 2, 3, 4, 3, 2],
-        [7, 2, 4, 3, 2, 2, 4, 2, 2, 3, 6, 5, 5, 5, 5, 6, 3, 2, 2, 4, 2, 2, 3, 4, 2, 7],
-        [7, 7, 4, 5, 2, 2, 4, 6, 4, 3, 6, 5, 5, 5, 5, 6, 3, 4, 6, 4, 2, 2, 5, 4, 7, 7],
-        [7, 7, 4, 5, 5, 3, 3, 0, 0, 4, 6, 5, 5, 5, 5, 6, 4, 0, 0, 3, 3, 5, 5, 4, 7, 7],
-        [7, 7, 4, 7, 7, 3, 3, 0, 0, 4, 0, 5, 4, 4, 5, 0, 4, 0, 0, 3, 3, 7, 7, 4, 7, 7],
-        [0, 7, 4, 0, 0, 3, 3, 0, 0, 4, 0, 6, 4, 4, 6, 0, 4, 0, 0, 3, 3, 0, 0, 4, 7, 0],
-        [0, 0, 4, 3, 3, 3, 3, 0, 0, 4, 0, 6, 6, 6, 6, 0, 4, 0, 0, 3, 3, 3, 3, 4, 0, 0]
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          4,
+          4,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          6,
+          6,
+          2,
+          2,
+          2,
+          2,
+          4,
+          1,
+          4,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3,
+          3,
+          1,
+          1,
+          1,
+          3,
+          3,
+          6,
+          6,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          3,
+          3,
+          6,
+          1,
+          6,
+          5,
+          5,
+          5,
+          5,
+          6,
+          1,
+          6,
+          5,
+          5,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          5,
+          6,
+          1,
+          1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          1,
+          1,
+          1,
+          6,
+          5,
+          5,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          5,
+          5,
+          6,
+          1,
+          1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          1,
+          1,
+          1,
+          6,
+          5,
+          5,
+          5,
+          1
+        ],
+        [
+          1,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          5,
+          5,
+          1
+        ],
+        [
+          1,
+          5,
+          5,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5,
+          1,
+          1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          5,
+          5,
+          1
+        ],
+        [
+          1,
+          5,
+          5,
+          6,
+          1,
+          1,
+          1,
+          5,
+          5,
+          1,
+          1,
+          5,
+          5,
+          1,
+          1,
+          1,
+          6,
+          5,
+          0,
+          1
+        ],
+        [
+          1,
+          5,
+          5,
+          6,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          6,
+          5,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          5,
+          5,
+          6,
+          1,
+          3,
+          3,
+          3,
+          5,
+          5,
+          3,
+          3,
+          3,
+          1,
+          6,
+          5,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          5,
+          5,
+          6,
+          5,
+          6,
+          5,
+          5,
+          5,
+          5,
+          6,
+          5,
+          6,
+          6,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1,
+          5,
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          2,
+          2,
+          6
+        ]
       ]
     }
   },
@@ -11653,7 +21325,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 6,
+        "color": 7,
         "points": [
           {
             "x": 0,
@@ -11668,7 +21340,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 3
           }
         ],
-        "capacity": 22
+        "capacity": 15
       },
       {
         "id": "t2",
@@ -11687,11 +21359,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 22
+        "capacity": 18
       },
       {
         "id": "t3",
-        "color": 1,
+        "color": 0,
         "points": [
           {
             "x": 6,
@@ -11706,11 +21378,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 24
+        "capacity": 13
       },
       {
         "id": "t4",
-        "color": 6,
+        "color": 7,
         "points": [
           {
             "x": 6,
@@ -11725,7 +21397,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 24
+        "capacity": 16
       },
       {
         "id": "t5",
@@ -11745,11 +21417,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 16
+        "capacity": 19
       },
       {
         "id": "t6",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 6,
@@ -11765,43 +21437,43 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 16
+        "capacity": 18
       },
       {
         "id": "t7",
-        "color": 6,
-        "points": [
-          {
-            "x": 3,
-            "y": 0
-          },
-          {
-            "x": 9,
-            "y": 0
-          }
-        ],
-        "capacity": 22
-      },
-      {
-        "id": "t8",
-        "color": 2,
-        "points": [
-          {
-            "x": 3,
-            "y": 7
-          },
-          {
-            "x": 9,
-            "y": 7
-          }
-        ],
-        "capacity": 22
-      },
-      {
-        "id": "t9",
         "color": 3,
         "points": [
           {
+            "x": 3,
+            "y": 0
+          },
+          {
+            "x": 9,
+            "y": 0
+          }
+        ],
+        "capacity": 18
+      },
+      {
+        "id": "t8",
+        "color": 3,
+        "points": [
+          {
+            "x": 3,
+            "y": 7
+          },
+          {
+            "x": 9,
+            "y": 7
+          }
+        ],
+        "capacity": 18
+      },
+      {
+        "id": "t9",
+        "color": 1,
+        "points": [
+          {
             "x": 4,
             "y": 3
           },
@@ -11811,11 +21483,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L2",
-        "capacity": 10
+        "capacity": 18
       },
       {
         "id": "t10",
-        "color": 0,
+        "color": 7,
         "points": [
           {
             "x": 4,
@@ -11827,11 +21499,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L2",
-        "capacity": 10
+        "capacity": 15
       },
       {
         "id": "t11",
-        "color": 4,
+        "color": 7,
         "points": [
           {
             "x": 10,
@@ -11846,11 +21518,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 1
           }
         ],
-        "capacity": 14
+        "capacity": 20
       },
       {
         "id": "t12",
-        "color": 7,
+        "color": 1,
         "points": [
           {
             "x": 10,
@@ -11865,7 +21537,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 6
           }
         ],
-        "capacity": 14
+        "capacity": 18
       },
       {
         "id": "t13",
@@ -11884,11 +21556,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 10
+        "capacity": 23
       },
       {
         "id": "t14",
-        "color": 5,
+        "color": 6,
         "points": [
           {
             "x": 8,
@@ -11903,83 +21575,83 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 10
+        "capacity": 9
       },
       {
         "id": "t15",
-        "color": 0,
-        "points": [
-          {
-            "x": 8,
-            "y": 3
-          },
-          {
-            "x": 11,
-            "y": 3
-          },
-          {
-            "x": 11,
-            "y": 0
-          }
-        ],
-        "linkedGroupId": "L1",
-        "capacity": 22
-      },
-      {
-        "id": "t16",
-        "color": 3,
-        "points": [
-          {
-            "x": 8,
-            "y": 4
-          },
-          {
-            "x": 11,
-            "y": 4
-          },
-          {
-            "x": 11,
-            "y": 7
-          }
-        ],
-        "linkedGroupId": "L1",
-        "capacity": 22
-      },
-      {
-        "id": "t17",
-        "color": 2,
-        "points": [
-          {
-            "x": 5,
-            "y": 2
-          },
-          {
-            "x": 5,
-            "y": 0
-          }
-        ],
-        "capacity": 8
-      },
-      {
-        "id": "t18",
-        "color": 5,
-        "points": [
-          {
-            "x": 5,
-            "y": 5
-          },
-          {
-            "x": 5,
-            "y": 7
-          }
-        ],
-        "capacity": 8
-      },
-      {
-        "id": "t19",
         "color": 1,
         "points": [
           {
+            "x": 8,
+            "y": 3
+          },
+          {
+            "x": 11,
+            "y": 3
+          },
+          {
+            "x": 11,
+            "y": 0
+          }
+        ],
+        "linkedGroupId": "L1",
+        "capacity": 18
+      },
+      {
+        "id": "t16",
+        "color": 7,
+        "points": [
+          {
+            "x": 8,
+            "y": 4
+          },
+          {
+            "x": 11,
+            "y": 4
+          },
+          {
+            "x": 11,
+            "y": 7
+          }
+        ],
+        "linkedGroupId": "L1",
+        "capacity": 15
+      },
+      {
+        "id": "t17",
+        "color": 0,
+        "points": [
+          {
+            "x": 5,
+            "y": 2
+          },
+          {
+            "x": 5,
+            "y": 0
+          }
+        ],
+        "capacity": 14
+      },
+      {
+        "id": "t18",
+        "color": 3,
+        "points": [
+          {
+            "x": 5,
+            "y": 5
+          },
+          {
+            "x": 5,
+            "y": 7
+          }
+        ],
+        "capacity": 19
+      },
+      {
+        "id": "t19",
+        "color": 2,
+        "points": [
+          {
             "x": 4,
             "y": 5
           },
@@ -11988,11 +21660,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 8
+        "capacity": 16
       },
       {
         "id": "t20",
-        "color": 0,
+        "color": 2,
         "points": [
           {
             "x": 4,
@@ -12003,23 +21675,375 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 8
+        "capacity": 16
       }
     ],
     "passengers": {
       "grid": [
-        [4, 7, 4, 4, 4, 7, 7, 7, 1, 7, 7, 7, 7, 7, 7, 7, 7, 1, 7, 7, 7, 4, 4, 4, 7, 4],
-        [6, 6, 4, 7, 1, 4, 4, 4, 1, 1, 4, 4, 4, 4, 4, 4, 1, 1, 4, 4, 4, 1, 7, 4, 6, 6],
-        [6, 6, 7, 7, 1, 1, 6, 6, 1, 1, 6, 6, 6, 6, 6, 6, 1, 1, 6, 6, 1, 1, 7, 7, 6, 6],
-        [6, 6, 7, 2, 7, 1, 6, 1, 1, 1, 6, 6, 6, 6, 6, 6, 1, 1, 1, 6, 1, 7, 2, 7, 6, 6],
-        [6, 6, 2, 2, 7, 7, 1, 1, 0, 1, 1, 6, 6, 6, 6, 1, 1, 0, 1, 1, 7, 7, 2, 2, 6, 6],
-        [6, 4, 2, 2, 2, 0, 1, 0, 6, 6, 1, 1, 6, 6, 1, 1, 6, 6, 0, 1, 0, 2, 2, 2, 4, 6],
-        [6, 4, 2, 6, 0, 2, 0, 2, 6, 6, 6, 1, 6, 6, 1, 6, 6, 6, 2, 0, 2, 0, 6, 2, 4, 6],
-        [4, 2, 3, 3, 2, 2, 2, 0, 0, 0, 6, 6, 1, 1, 6, 6, 0, 0, 0, 2, 2, 2, 3, 3, 2, 4],
-        [4, 5, 5, 5, 2, 3, 2, 0, 0, 0, 0, 6, 1, 1, 6, 0, 0, 0, 0, 2, 3, 2, 5, 5, 5, 4],
-        [1, 3, 3, 3, 3, 3, 3, 5, 5, 5, 0, 0, 6, 6, 0, 0, 5, 5, 5, 3, 3, 3, 3, 3, 3, 1],
-        [5, 3, 3, 3, 3, 3, 5, 5, 5, 5, 5, 0, 6, 6, 0, 5, 5, 5, 5, 5, 3, 3, 3, 3, 3, 5],
-        [0, 0, 0, 0, 3, 3, 1, 1, 1, 1, 5, 5, 0, 0, 5, 5, 1, 1, 1, 1, 3, 3, 0, 0, 0, 0]
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          3,
+          3,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          3,
+          7
+        ],
+        [
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          7,
+          7,
+          3,
+          7
+        ],
+        [
+          1,
+          5,
+          5,
+          5,
+          6,
+          5,
+          3,
+          3,
+          5,
+          5,
+          5,
+          5,
+          6,
+          1,
+          5,
+          7,
+          3,
+          7,
+          0,
+          0,
+          0,
+          7,
+          7,
+          7
+        ],
+        [
+          1,
+          3,
+          3,
+          3,
+          3,
+          5,
+          3,
+          3,
+          5,
+          3,
+          3,
+          3,
+          3,
+          1,
+          5,
+          3,
+          7,
+          7,
+          0,
+          0,
+          0,
+          0,
+          7,
+          7
+        ],
+        [
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          7
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          7
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          6,
+          1,
+          1,
+          1,
+          1,
+          6,
+          6,
+          6,
+          6,
+          7
+        ],
+        [
+          7,
+          7,
+          1,
+          3,
+          3,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          1,
+          3,
+          3,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          1,
+          3,
+          3,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          1,
+          3,
+          3,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          7
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          7
+        ]
       ]
     }
   },
@@ -12033,250 +22057,250 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 2,
-        "points": [
-          {
-            "x": 4,
-            "y": 0
-          },
-          {
-            "x": 0,
-            "y": 0
-          }
-        ],
-        "capacity": 16
-      },
-      {
-        "id": "t2",
-        "color": 0,
-        "points": [
-          {
-            "x": 7,
-            "y": 0
-          },
-          {
-            "x": 11,
-            "y": 0
-          }
-        ],
-        "capacity": 16
-      },
-      {
-        "id": "t3",
-        "color": 0,
-        "points": [
-          {
-            "x": 4,
-            "y": 7
-          },
-          {
-            "x": 0,
-            "y": 7
-          }
-        ],
-        "capacity": 16
-      },
-      {
-        "id": "t4",
-        "color": 0,
-        "points": [
-          {
-            "x": 7,
-            "y": 7
-          },
-          {
-            "x": 11,
-            "y": 7
-          }
-        ],
-        "capacity": 16
-      },
-      {
-        "id": "t5",
-        "color": 4,
-        "points": [
-          {
-            "x": 3,
-            "y": 1
-          },
-          {
-            "x": 0,
-            "y": 1
-          }
-        ],
-        "capacity": 10
-      },
-      {
-        "id": "t6",
-        "color": 1,
-        "points": [
-          {
-            "x": 8,
-            "y": 1
-          },
-          {
-            "x": 11,
-            "y": 1
-          }
-        ],
-        "capacity": 10
-      },
-      {
-        "id": "t7",
-        "color": 1,
-        "points": [
-          {
-            "x": 3,
-            "y": 6
-          },
-          {
-            "x": 0,
-            "y": 6
-          }
-        ],
-        "capacity": 10
-      },
-      {
-        "id": "t8",
-        "color": 1,
-        "points": [
-          {
-            "x": 8,
-            "y": 6
-          },
-          {
-            "x": 11,
-            "y": 6
-          }
-        ],
-        "capacity": 10
-      },
-      {
-        "id": "t9",
-        "color": 2,
-        "points": [
-          {
-            "x": 2,
-            "y": 3
-          },
-          {
-            "x": 0,
-            "y": 3
-          },
-          {
-            "x": 0,
-            "y": 2
-          }
-        ],
-        "linkedGroupId": "L1",
-        "capacity": 10
-      },
-      {
-        "id": "t10",
-        "color": 4,
-        "points": [
-          {
-            "x": 9,
-            "y": 3
-          },
-          {
-            "x": 11,
-            "y": 3
-          },
-          {
-            "x": 11,
-            "y": 2
-          }
-        ],
-        "linkedGroupId": "L1",
-        "capacity": 10
-      },
-      {
-        "id": "t11",
-        "color": 4,
-        "points": [
-          {
-            "x": 2,
-            "y": 4
-          },
-          {
-            "x": 0,
-            "y": 4
-          },
-          {
-            "x": 0,
-            "y": 5
-          }
-        ],
-        "linkedGroupId": "L1b",
-        "capacity": 10
-      },
-      {
-        "id": "t12",
-        "color": 7,
-        "points": [
-          {
-            "x": 9,
-            "y": 4
-          },
-          {
-            "x": 11,
-            "y": 4
-          },
-          {
-            "x": 11,
-            "y": 5
-          }
-        ],
-        "linkedGroupId": "L1b",
-        "capacity": 10
-      },
-      {
-        "id": "t13",
         "color": 3,
         "points": [
           {
             "x": 4,
-            "y": 1
+            "y": 0
           },
           {
-            "x": 4,
-            "y": 2
-          },
-          {
-            "x": 1,
-            "y": 2
+            "x": 0,
+            "y": 0
           }
         ],
-        "isDoubleHeaded": true,
-        "capacity": 16
+        "capacity": 14
       },
       {
-        "id": "t14",
-        "color": 5,
+        "id": "t2",
+        "color": 2,
         "points": [
           {
             "x": 7,
-            "y": 1
+            "y": 0
           },
           {
-            "x": 7,
-            "y": 2
-          },
-          {
-            "x": 10,
-            "y": 2
+            "x": 11,
+            "y": 0
           }
         ],
-        "isDoubleHeaded": true,
-        "capacity": 16
+        "capacity": 14
       },
       {
-        "id": "t15",
+        "id": "t3",
         "color": 7,
         "points": [
           {
             "x": 4,
+            "y": 7
+          },
+          {
+            "x": 0,
+            "y": 7
+          }
+        ],
+        "capacity": 22
+      },
+      {
+        "id": "t4",
+        "color": 1,
+        "points": [
+          {
+            "x": 7,
+            "y": 7
+          },
+          {
+            "x": 11,
+            "y": 7
+          }
+        ],
+        "capacity": 13
+      },
+      {
+        "id": "t5",
+        "color": 1,
+        "points": [
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 0,
+            "y": 1
+          }
+        ],
+        "capacity": 13
+      },
+      {
+        "id": "t6",
+        "color": 7,
+        "points": [
+          {
+            "x": 8,
+            "y": 1
+          },
+          {
+            "x": 11,
+            "y": 1
+          }
+        ],
+        "capacity": 19
+      },
+      {
+        "id": "t7",
+        "color": 2,
+        "points": [
+          {
+            "x": 3,
+            "y": 6
+          },
+          {
+            "x": 0,
+            "y": 6
+          }
+        ],
+        "capacity": 14
+      },
+      {
+        "id": "t8",
+        "color": 4,
+        "points": [
+          {
+            "x": 8,
+            "y": 6
+          },
+          {
+            "x": 11,
+            "y": 6
+          }
+        ],
+        "capacity": 5
+      },
+      {
+        "id": "t9",
+        "color": 7,
+        "points": [
+          {
+            "x": 2,
+            "y": 3
+          },
+          {
+            "x": 0,
+            "y": 3
+          },
+          {
+            "x": 0,
+            "y": 2
+          }
+        ],
+        "linkedGroupId": "L1",
+        "capacity": 19
+      },
+      {
+        "id": "t10",
+        "color": 2,
+        "points": [
+          {
+            "x": 9,
+            "y": 3
+          },
+          {
+            "x": 11,
+            "y": 3
+          },
+          {
+            "x": 11,
+            "y": 2
+          }
+        ],
+        "linkedGroupId": "L1",
+        "capacity": 14
+      },
+      {
+        "id": "t11",
+        "color": 3,
+        "points": [
+          {
+            "x": 2,
+            "y": 4
+          },
+          {
+            "x": 0,
+            "y": 4
+          },
+          {
+            "x": 0,
+            "y": 5
+          }
+        ],
+        "linkedGroupId": "L1b",
+        "capacity": 13
+      },
+      {
+        "id": "t12",
+        "color": 5,
+        "points": [
+          {
+            "x": 9,
+            "y": 4
+          },
+          {
+            "x": 11,
+            "y": 4
+          },
+          {
+            "x": 11,
+            "y": 5
+          }
+        ],
+        "linkedGroupId": "L1b",
+        "capacity": 7
+      },
+      {
+        "id": "t13",
+        "color": 1,
+        "points": [
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 4,
+            "y": 2
+          },
+          {
+            "x": 1,
+            "y": 2
+          }
+        ],
+        "isDoubleHeaded": true,
+        "capacity": 13
+      },
+      {
+        "id": "t14",
+        "color": 3,
+        "points": [
+          {
+            "x": 7,
+            "y": 1
+          },
+          {
+            "x": 7,
+            "y": 2
+          },
+          {
+            "x": 10,
+            "y": 2
+          }
+        ],
+        "isDoubleHeaded": true,
+        "capacity": 14
+      },
+      {
+        "id": "t15",
+        "color": 1,
+        "points": [
+          {
+            "x": 4,
             "y": 6
           },
           {
@@ -12289,11 +22313,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 16
+        "capacity": 8
       },
       {
         "id": "t16",
-        "color": 5,
+        "color": 0,
         "points": [
           {
             "x": 7,
@@ -12309,11 +22333,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 16
+        "capacity": 3
       },
       {
         "id": "t17",
-        "color": 6,
+        "color": 1,
         "points": [
           {
             "x": 3,
@@ -12329,11 +22353,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 18
+        "capacity": 12
       },
       {
         "id": "t18",
-        "color": 7,
+        "color": 3,
         "points": [
           {
             "x": 8,
@@ -12349,11 +22373,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 18
+        "capacity": 14
       },
       {
         "id": "t19",
-        "color": 2,
+        "color": 7,
         "points": [
           {
             "x": 3,
@@ -12369,7 +22393,7 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 18
+        "capacity": 21
       },
       {
         "id": "t20",
@@ -12389,7 +22413,7 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 18
+        "capacity": 13
       },
       {
         "id": "t21",
@@ -12404,11 +22428,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 8
+        "capacity": 13
       },
       {
         "id": "t22",
-        "color": 6,
+        "color": 2,
         "points": [
           {
             "x": 9,
@@ -12419,11 +22443,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 7
           }
         ],
-        "capacity": 8
+        "capacity": 14
       },
       {
         "id": "t23",
-        "color": 5,
+        "color": 3,
         "points": [
           {
             "x": 2,
@@ -12434,11 +22458,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 8
+        "capacity": 14
       },
       {
         "id": "t24",
-        "color": 6,
+        "color": 3,
         "points": [
           {
             "x": 9,
@@ -12449,23 +22473,363 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 8
+        "capacity": 14
       }
     ],
     "passengers": {
       "grid": [
-        [5, 3, 6, 5, 5, 3, 3, 6, 2, 5, 5, 5, 5, 5, 5, 5, 5, 2, 6, 3, 3, 5, 5, 6, 3, 5],
-        [3, 7, 6, 3, 5, 3, 3, 6, 2, 5, 5, 5, 5, 5, 5, 5, 5, 2, 6, 3, 3, 5, 3, 6, 7, 3],
-        [3, 7, 7, 6, 4, 4, 6, 6, 2, 2, 5, 0, 5, 5, 0, 5, 2, 2, 6, 6, 4, 4, 6, 7, 7, 3],
-        [7, 7, 7, 7, 4, 4, 6, 0, 0, 2, 7, 0, 5, 5, 0, 7, 2, 0, 0, 6, 4, 4, 7, 7, 7, 7],
-        [7, 3, 3, 3, 7, 7, 6, 2, 2, 7, 7, 0, 5, 5, 0, 7, 7, 2, 2, 6, 7, 7, 3, 3, 3, 7],
-        [7, 3, 3, 3, 3, 0, 4, 2, 2, 7, 7, 7, 0, 0, 7, 7, 7, 2, 2, 4, 0, 3, 3, 3, 3, 7],
-        [1, 3, 3, 4, 0, 0, 2, 2, 2, 7, 7, 7, 0, 0, 7, 7, 7, 2, 2, 2, 0, 0, 4, 3, 3, 1],
-        [1, 1, 4, 4, 0, 0, 2, 0, 0, 1, 7, 2, 0, 0, 2, 7, 1, 0, 0, 2, 0, 0, 4, 4, 1, 1],
-        [1, 1, 4, 4, 0, 0, 2, 6, 6, 1, 1, 2, 7, 7, 2, 1, 1, 6, 6, 2, 0, 0, 4, 4, 1, 1],
-        [2, 2, 4, 4, 4, 0, 0, 6, 6, 1, 1, 2, 2, 2, 2, 1, 1, 6, 6, 0, 0, 4, 4, 4, 2, 2],
-        [5, 5, 4, 1, 1, 0, 0, 0, 6, 6, 3, 3, 2, 2, 3, 3, 6, 6, 0, 0, 0, 1, 1, 4, 5, 5],
-        [5, 5, 4, 1, 1, 1, 0, 0, 6, 6, 3, 3, 2, 2, 3, 3, 6, 6, 0, 0, 1, 1, 1, 4, 5, 5]
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          7,
+          1,
+          1,
+          1,
+          7,
+          7,
+          7,
+          7,
+          1,
+          1,
+          7,
+          7,
+          3,
+          3,
+          3,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          7,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          7,
+          3,
+          3,
+          5,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          3,
+          3,
+          7,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          7,
+          3,
+          1,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          1,
+          7,
+          7,
+          1,
+          1,
+          3,
+          7,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          7,
+          7,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          3,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          1,
+          7,
+          1,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          1,
+          3,
+          7,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          1,
+          1,
+          1,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          1,
+          3,
+          1,
+          1,
+          3,
+          1,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          7,
+          7,
+          7
+        ],
+        [
+          7,
+          1,
+          1,
+          1,
+          1,
+          3,
+          1,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          1,
+          1,
+          7
+        ],
+        [
+          7,
+          3,
+          1,
+          4,
+          1,
+          3,
+          1,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          1,
+          3,
+          7
+        ],
+        [
+          7,
+          4,
+          4,
+          1,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          1,
+          1,
+          5,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          1,
+          3,
+          3,
+          3,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          0,
+          5,
+          1,
+          3,
+          3,
+          3,
+          1,
+          5,
+          5,
+          5,
+          4,
+          4,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          5,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
       ]
     }
   },
@@ -12479,7 +22843,7 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 5,
+        "color": 1,
         "points": [
           {
             "x": 2,
@@ -12495,7 +22859,7 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 14
+        "capacity": 24
       },
       {
         "id": "t2",
@@ -12515,11 +22879,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L1",
-        "capacity": 14
+        "capacity": 13
       },
       {
         "id": "t3",
-        "color": 1,
+        "color": 5,
         "points": [
           {
             "x": 1,
@@ -12535,11 +22899,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L2",
-        "capacity": 20
+        "capacity": 17
       },
       {
         "id": "t4",
-        "color": 6,
+        "color": 5,
         "points": [
           {
             "x": 10,
@@ -12555,11 +22919,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "linkedGroupId": "L2",
-        "capacity": 20
+        "capacity": 16
       },
       {
         "id": "t5",
-        "color": 2,
+        "color": 1,
         "points": [
           {
             "x": 0,
@@ -12574,7 +22938,7 @@ export const PREMADE_LEVELS: Level[] = [
       },
       {
         "id": "t6",
-        "color": 1,
+        "color": 3,
         "points": [
           {
             "x": 11,
@@ -12585,11 +22949,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "capacity": 12
+        "capacity": 13
       },
       {
         "id": "t7",
-        "color": 0,
+        "color": 6,
         "points": [
           {
             "x": 0,
@@ -12606,91 +22970,91 @@ export const PREMADE_LEVELS: Level[] = [
           {
             "x": 5,
             "y": 7
-          }
-        ],
-        "isDoubleHeaded": true,
-        "capacity": 20
-      },
-      {
-        "id": "t8",
-        "color": 3,
-        "points": [
-          {
-            "x": 11,
-            "y": 7
-          },
-          {
-            "x": 11,
-            "y": 8
-          },
-          {
-            "x": 6,
-            "y": 8
-          },
-          {
-            "x": 6,
-            "y": 7
-          }
-        ],
-        "isDoubleHeaded": true,
-        "capacity": 20
-      },
-      {
-        "id": "t9",
-        "color": 7,
-        "points": [
-          {
-            "x": 2,
-            "y": 3
-          },
-          {
-            "x": 2,
-            "y": 6
-          }
-        ],
-        "capacity": 8
-      },
-      {
-        "id": "t10",
-        "color": 7,
-        "points": [
-          {
-            "x": 9,
-            "y": 3
-          },
-          {
-            "x": 9,
-            "y": 6
-          }
-        ],
-        "capacity": 8
-      },
-      {
-        "id": "t11",
-        "color": 5,
-        "points": [
-          {
-            "x": 2,
-            "y": 7
-          },
-          {
-            "x": 4,
-            "y": 7
-          },
-          {
-            "x": 4,
-            "y": 1
           }
         ],
         "isDoubleHeaded": true,
         "capacity": 24
       },
       {
-        "id": "t12",
+        "id": "t8",
+        "color": 6,
+        "points": [
+          {
+            "x": 11,
+            "y": 7
+          },
+          {
+            "x": 11,
+            "y": 8
+          },
+          {
+            "x": 6,
+            "y": 8
+          },
+          {
+            "x": 6,
+            "y": 7
+          }
+        ],
+        "isDoubleHeaded": true,
+        "capacity": 24
+      },
+      {
+        "id": "t9",
+        "color": 2,
+        "points": [
+          {
+            "x": 2,
+            "y": 3
+          },
+          {
+            "x": 2,
+            "y": 6
+          }
+        ],
+        "capacity": 10
+      },
+      {
+        "id": "t10",
         "color": 1,
         "points": [
           {
             "x": 9,
+            "y": 3
+          },
+          {
+            "x": 9,
+            "y": 6
+          }
+        ],
+        "capacity": 24
+      },
+      {
+        "id": "t11",
+        "color": 1,
+        "points": [
+          {
+            "x": 2,
+            "y": 7
+          },
+          {
+            "x": 4,
+            "y": 7
+          },
+          {
+            "x": 4,
+            "y": 1
+          }
+        ],
+        "isDoubleHeaded": true,
+        "capacity": 12
+      },
+      {
+        "id": "t12",
+        "color": 7,
+        "points": [
+          {
+            "x": 9,
             "y": 7
           },
           {
@@ -12703,11 +23067,11 @@ export const PREMADE_LEVELS: Level[] = [
           }
         ],
         "isDoubleHeaded": true,
-        "capacity": 24
+        "capacity": 20
       },
       {
         "id": "t13",
-        "color": 2,
+        "color": 6,
         "points": [
           {
             "x": 3,
@@ -12718,11 +23082,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 18
+        "capacity": 12
       },
       {
         "id": "t14",
-        "color": 4,
+        "color": 6,
         "points": [
           {
             "x": 8,
@@ -12733,11 +23097,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 18
+        "capacity": 24
       },
       {
         "id": "t15",
-        "color": 4,
+        "color": 3,
         "points": [
           {
             "x": 5,
@@ -12752,11 +23116,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 20
+        "capacity": 12
       },
       {
         "id": "t16",
-        "color": 6,
+        "color": 5,
         "points": [
           {
             "x": 6,
@@ -12771,11 +23135,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 20
+        "capacity": 16
       },
       {
         "id": "t17",
-        "color": 0,
+        "color": 1,
         "points": [
           {
             "x": 4,
@@ -12786,11 +23150,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 12
+        "capacity": 24
       },
       {
         "id": "t18",
-        "color": 0,
+        "color": 3,
         "points": [
           {
             "x": 7,
@@ -12801,11 +23165,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 4
           }
         ],
-        "capacity": 12
+        "capacity": 13
       },
       {
         "id": "t19",
-        "color": 2,
+        "color": 6,
         "points": [
           {
             "x": 6,
@@ -12816,11 +23180,11 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 8
+        "capacity": 13
       },
       {
         "id": "t20",
-        "color": 6,
+        "color": 5,
         "points": [
           {
             "x": 5,
@@ -12831,23 +23195,385 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 5
           }
         ],
-        "capacity": 8
+        "capacity": 17
       }
     ],
     "passengers": {
       "grid": [
-        [5, 5, 5, 1, 5, 5, 5, 1, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 1, 5, 5, 5, 1, 5, 5, 5],
-        [0, 0, 5, 1, 5, 5, 5, 1, 3, 7, 7, 5, 5, 5, 5, 7, 7, 3, 1, 5, 5, 5, 1, 5, 0, 0],
-        [0, 0, 1, 6, 0, 0, 0, 6, 3, 3, 3, 0, 0, 0, 0, 3, 3, 3, 6, 0, 0, 0, 6, 1, 0, 0],
-        [4, 4, 1, 6, 1, 4, 4, 6, 2, 3, 3, 7, 0, 0, 7, 3, 3, 2, 6, 4, 4, 1, 6, 1, 4, 4],
-        [4, 4, 6, 6, 1, 1, 1, 4, 2, 2, 2, 4, 4, 4, 4, 2, 2, 2, 4, 1, 1, 1, 6, 6, 4, 4],
-        [4, 6, 5, 5, 6, 1, 1, 4, 4, 2, 2, 3, 4, 4, 3, 2, 2, 4, 4, 1, 1, 6, 5, 5, 6, 4],
-        [2, 5, 5, 5, 6, 6, 6, 2, 4, 4, 4, 3, 2, 2, 3, 4, 4, 4, 2, 6, 6, 6, 5, 5, 5, 2],
-        [2, 5, 3, 3, 5, 6, 6, 1, 2, 4, 4, 4, 2, 2, 4, 4, 4, 2, 1, 6, 6, 5, 3, 3, 5, 2],
-        [2, 3, 3, 3, 3, 2, 2, 1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1, 2, 2, 3, 3, 3, 3, 2],
-        [2, 3, 6, 6, 6, 6, 1, 1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1, 1, 6, 6, 6, 6, 3, 2],
-        [2, 6, 6, 6, 6, 6, 0, 0, 1, 1, 1, 1, 3, 3, 1, 1, 1, 1, 0, 0, 6, 6, 6, 6, 6, 2],
-        [6, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 6]
+        [
+          1,
+          1,
+          7,
+          7,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          7,
+          7,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          7,
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1,
+          1,
+          7,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          7,
+          7,
+          1,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          7,
+          7,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          7,
+          7,
+          3,
+          5,
+          6,
+          6,
+          6,
+          3,
+          3,
+          3,
+          3,
+          6,
+          6,
+          6,
+          5,
+          3,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          7,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          7,
+          6,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          1,
+          1
+        ],
+        [
+          1,
+          7,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          3,
+          3,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          1,
+          1
+        ],
+        [
+          1,
+          7,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          3,
+          3,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          1,
+          1
+        ],
+        [
+          1,
+          7,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          3,
+          3,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          3,
+          3,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          2,
+          1
+        ],
+        [
+          7,
+          2,
+          1,
+          5,
+          5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          1,
+          1,
+          2,
+          1
+        ],
+        [
+          7,
+          2,
+          6,
+          6,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          2,
+          1
+        ],
+        [
+          7,
+          2,
+          6,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          5,
+          6,
+          6,
+          2,
+          1
+        ],
+        [
+          3,
+          2,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          3,
+          1
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5,
+          3,
+          3,
+          3,
+          3,
+          3,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
       ]
     }
   }
