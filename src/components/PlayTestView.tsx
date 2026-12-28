@@ -49,6 +49,10 @@ interface PlayTestViewProps {
   onBackToEditor: () => void;
   onNextLevel?: () => void;
   hasNextLevel?: boolean;
+  /** Label for the back button (default: "Back to Editor"). */
+  backLabel?: string;
+  /** Called once when the level is won. */
+  onWin?: () => void;
 }
 
 export const PlayTestView: React.FC<PlayTestViewProps> = ({
@@ -56,7 +60,11 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
   onBackToEditor,
   onNextLevel,
   hasNextLevel = false,
+  backLabel = 'Back to Editor',
+  onWin,
 }) => {
+  const onWinRef = useRef(onWin);
+  onWinRef.current = onWin;
   const [activeArrows, setActiveArrows] = useState<Arrow[]>([]);
   const [lives, setLives] = useState<number>(3);
   const [blockedTapId, setBlockedTapId] = useState<string | null>(null);
@@ -105,6 +113,7 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
           endedRef.current = true;
           sound.playVictory();
           setIsWon(true);
+          onWinRef.current?.();
           confetti({ particleCount: 120, spread: 70, origin: { y: 0.6 } });
         } else if (
           isRailStuck(sim) ||
@@ -441,7 +450,7 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
             className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-700 hover:bg-slate-600 text-xs font-bold transition-all active:scale-95"
           >
             <ArrowLeft className="w-4 h-4" />
-            <span>Back to Editor</span>
+            <span>{backLabel}</span>
           </button>
           <div className="h-5 w-px bg-slate-600" />
           <span className="text-sm font-bold text-slate-200">{level.name}</span>
@@ -746,7 +755,7 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
                     onClick={onBackToEditor}
                     className="w-full py-2 px-4 text-slate-500 hover:text-slate-800 font-semibold text-xs transition-all"
                   >
-                    Return to Level Editor
+                    {backLabel}
                   </button>
                 </div>
               </div>
@@ -781,7 +790,7 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
                     onClick={onBackToEditor}
                     className="w-full py-2 px-4 text-slate-500 hover:text-slate-800 font-semibold text-xs transition-all"
                   >
-                    Return to Level Editor
+                    {backLabel}
                   </button>
                 </div>
               </div>

@@ -30,6 +30,7 @@ export const FLY_TIME = 0.32; // seconds for a passenger to fly into a train
 export interface SimPassenger {
   id: number;
   color: number;
+  row: number; // place in the picture, counted from the bottom row (passengers keep it: the picture gets eaten)
 }
 
 export interface RailTrain {
@@ -69,13 +70,13 @@ export function createRailSim(grid: number[][], slots: number): RailSim {
     const q: SimPassenger[] = [];
     for (let r = grid.length - 1; r >= 0; r--) {
       const color = grid[r]?.[c];
-      if (typeof color === 'number' && color >= 0) q.push({ id: nextId++, color });
+      if (typeof color === 'number' && color >= 0) q.push({ id: nextId++, color, row: grid.length - 1 - r });
     }
     columns.push(q);
   }
   return {
     columns,
-    initialRows: columns.reduce((m, q) => Math.max(m, q.length), 0),
+    initialRows: grid.length,
     trains: [],
     pending: [],
     flyers: [],
@@ -104,15 +105,18 @@ export function passengersLeft(sim: RailSim): number {
 
 // ---- Layout helpers -------------------------------------------------------
 
-export function columnX(sim: RailSim, col: number): number {
-  const colW = (CANVAS_X1 - CANVAS_X0) / Math.max(1, sim.columns.length);
-  return CANVAS_X0 + colW * (col + 0.5);
-}
-
+/** Square cell size so the passenger canvas keeps the picture's proportions. */
 export function passengerSize(sim: RailSim): number {
   const colW = (CANVAS_X1 - CANVAS_X0) / Math.max(1, sim.columns.length);
   const rowH = (CANVAS_BOTTOM - CANVAS_TOP - 6) / Math.max(1, sim.initialRows);
-  return Math.max(8, Math.min(26, colW, rowH));
+  return Math.max(3, Math.min(26, colW, rowH));
+}
+
+/** Columns sit one cell apart, centred in the canvas. */
+export function columnX(sim: RailSim, col: number): number {
+  const size = passengerSize(sim);
+  const left = (CANVAS_X0 + CANVAS_X1) / 2 - (size * sim.columns.length) / 2;
+  return left + size * (col + 0.5);
 }
 
 export function passengerY(sim: RailSim, indexFromBottom: number): number {
@@ -242,7 +246,7 @@ export function stepRailSim(sim: RailSim, dt: number): number {
             id: sim.nextId++,
             color: p.color,
             fromX: cx,
-            fromY: passengerY(sim, k),
+            fromY: passengerY(sim, p.row),
             trainId: t.id,
             t: -k * 0.05,
           });
