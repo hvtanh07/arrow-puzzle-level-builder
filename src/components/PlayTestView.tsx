@@ -32,7 +32,6 @@ import confetti from 'canvas-confetti';
 import {
   RotateCcw,
   ArrowLeft,
-  Heart,
   Smartphone,
   Maximize2,
   Trophy,
@@ -66,7 +65,6 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
   const onWinRef = useRef(onWin);
   onWinRef.current = onWin;
   const [activeArrows, setActiveArrows] = useState<Arrow[]>([]);
-  const [lives, setLives] = useState<number>(3);
   const [blockedTapId, setBlockedTapId] = useState<string | null>(null);
   const [escapingAnimState, setEscapingAnimState] = useState<{
     animatingArrowIds: string[];
@@ -83,7 +81,6 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
   // Passenger rail simulation (mutable, re-rendered every frame)
   const simRef = useRef<RailSim>(createRailSim([], 5));
   const [, setFrame] = useState(0);
-  const [gameOverReason, setGameOverReason] = useState<'lives' | 'stuck'>('lives');
   const [railFullAt, setRailFullAt] = useState<number | null>(null);
   const activeArrowsRef = useRef<Arrow[]>([]);
   const endedRef = useRef(false);
@@ -121,7 +118,6 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
         ) {
           endedRef.current = true;
           sound.playGameOver();
-          setGameOverReason('stuck');
           setIsGameOver(true);
         }
       }
@@ -184,9 +180,7 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
     activeArrowsRef.current = [...level.arrows];
     simRef.current = createRailSim(getEffectivePassengerGrid(level).grid, getRailSlots(level));
     endedRef.current = false;
-    setGameOverReason('lives');
     setRailFullAt(null);
-    setLives(3);
     setBlockedTapId(null);
     setEscapingAnimState(null);
     setHintArrowId(null);
@@ -250,16 +244,7 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
         setTimeout(() => setHintArrowId(null), 1200);
       }
       setTimeout(() => setBlockedTapId(null), 400);
-
-      const newLives = lives - 1;
-      setLives(newLives);
-
-      if (newLives <= 0) {
-        endedRef.current = true;
-        sound.playGameOver();
-        setGameOverReason('lives');
-        setIsGameOver(true);
-      }
+      // No penalty for tapping a blocked train: railway stuck is the only way to lose.
       return;
     }
 
@@ -495,16 +480,6 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
               <span className="text-sm font-black text-slate-800 tracking-wide leading-tight">
                 {level.name.includes(':') ? level.name.split(':')[0] : level.name}
               </span>
-              <div className="flex items-center gap-1 mt-0.5">
-                {[1, 2, 3].map((h) => (
-                  <Heart
-                    key={h}
-                    className={`w-4 h-4 transition-all duration-300 ${
-                      h <= lives ? 'fill-rose-500 stroke-rose-600' : 'fill-slate-200 stroke-slate-300 opacity-60'
-                    }`}
-                  />
-                ))}
-              </div>
             </div>
             <button
               onClick={resetGame}
@@ -720,22 +695,6 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
                   Cleared in <b className="text-slate-700">{movesCount}</b> taps!
                 </p>
 
-                {/* Stars */}
-                <div className="flex gap-1.5 my-4">
-                  {[1, 2, 3].map((star) => (
-                    <span
-                      key={star}
-                      className={`text-3xl ${
-                        star <= (lives === 3 ? 3 : lives === 2 ? 2 : 1)
-                          ? 'text-amber-400 drop-shadow-sm'
-                          : 'text-slate-200'
-                      }`}
-                    >
-                      ★
-                    </span>
-                  ))}
-                </div>
-
                 <div className="flex flex-col gap-2 w-full mt-2">
                   {hasNextLevel && onNextLevel && (
                     <button
@@ -771,12 +730,10 @@ export const PlayTestView: React.FC<PlayTestViewProps> = ({
                 </div>
 
                 <h3 className="text-xl font-black text-slate-800">
-                  {gameOverReason === 'stuck' ? 'RAILWAY STUCK!' : 'OUT OF LIVES!'}
+                  RAILWAY STUCK!
                 </h3>
                 <p className="text-xs text-slate-500 mt-1">
-                  {gameOverReason === 'stuck'
-                    ? 'Every rail slot is taken and no train can pick up the passengers in front.'
-                    : 'You bumped into obstacles 3 times.'}
+                  Every rail slot is taken and no train can pick up the passengers in front.
                 </p>
 
                 <div className="flex flex-col gap-2 w-full mt-5">

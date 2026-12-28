@@ -303,7 +303,7 @@ Authentic casual mobile game UI featuring:
   1. ✂️ **Remove**: a random free train leaves the board together with as many passengers of its color as its capacity (front passengers first). It does not use a rail slot.
   2. 🔀 **Shuffle**: the trains that can leave the board now take the colors of up to 3 colors waiting at the front of the queues (read row by row from the bottom). Color + capacity are swapped with blocked trains, so passengers per color still match the trains.
   3. ⚡ **Erase** (was Highlight): up to 3 trains on the rail with the most seats left leave the rail together with that many passengers of their color.
-- **Lives System**: 3 Hearts (❤️❤️❤️). Blocked arrows wobble, play bump sound, and deduct 1 life.
+- **No lives**: blocked arrows wobble and play the bump sound, with no penalty. The only way to lose is a stuck railway.
 - **Sound Engine (`sound.ts`)**: Procedural audio using `AudioContext` oscillators (whoosh, bump, pop, click, victory fanfare).
 
 ---
