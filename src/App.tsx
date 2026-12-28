@@ -21,7 +21,7 @@ import {
 } from 'lucide-react';
 
 // v7: level 7 and levels 11-40 redesigned with elements (custom levels from older versions are kept)
-const STORAGE_KEY = 'arrow_levels_v7';
+const STORAGE_KEY = 'arrow_levels_v8';
 
 export const App: React.FC = () => {
   // Level manager state
@@ -37,6 +37,7 @@ export const App: React.FC = () => {
     }
     // Check previous versions to preserve any custom user levels, while updating premade levels
     const oldSaved =
+      localStorage.getItem('arrow_levels_v7') ||
       localStorage.getItem('arrow_levels_v6') ||
       localStorage.getItem('arrow_levels_v5') ||
       localStorage.getItem('arrow_levels_v4') ||
