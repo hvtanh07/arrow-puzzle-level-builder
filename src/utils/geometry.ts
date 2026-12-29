@@ -195,6 +195,9 @@ export function analyzeIndividualArrowExit(
     }
   }
 
+  // The train's own body blocks its own head, as in the game
+  const ownCells = new Set(myOccupied.map((p) => `${p.x},${p.y}`));
+
   // Check forward head exit ray
   const head = arrow.points[arrow.points.length - 1];
   const dir = getHeadDirection(arrow);
@@ -208,7 +211,8 @@ export function analyzeIndividualArrowExit(
 
     if (!isPointInBounds({ x: checkX, y: checkY }, gridSize)) break;
 
-    const blockerId = pointToArrowId.get(`${checkX},${checkY}`);
+    const key = `${checkX},${checkY}`;
+    const blockerId = ownCells.has(key) ? arrow.id : pointToArrowId.get(key);
     if (blockerId) {
       blockedBySet.add(blockerId);
       if (!firstObstacle) {
@@ -234,7 +238,8 @@ export function analyzeIndividualArrowExit(
 
       if (!isPointInBounds({ x: checkX, y: checkY }, gridSize)) break;
 
-      const blockerId = pointToArrowId.get(`${checkX},${checkY}`);
+      const key = `${checkX},${checkY}`;
+      const blockerId = ownCells.has(key) ? arrow.id : pointToArrowId.get(key);
       if (blockerId) {
         isBlockedByReverseHead = true;
         blockedBySet.add(blockerId);
