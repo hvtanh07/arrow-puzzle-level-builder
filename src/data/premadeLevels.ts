@@ -11,32 +11,32 @@ export const PREMADE_LEVELS: Level[] = [
     "arrows": [
       {
         "id": "t1",
-        "color": 4,
-        "points": [
-          {
-            "x": 2,
-            "y": 0
-          },
-          {
-            "x": 2,
-            "y": 2
-          },
-          {
-            "x": 0,
-            "y": 2
-          },
-          {
-            "x": 0,
-            "y": 0
-          }
-        ],
-        "capacity": 5
-      },
-      {
-        "id": "t2",
         "color": 0,
         "points": [
           {
+            "x": 2,
+            "y": 0
+          },
+          {
+            "x": 2,
+            "y": 2
+          },
+          {
+            "x": 0,
+            "y": 2
+          },
+          {
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "capacity": 26
+      },
+      {
+        "id": "t2",
+        "color": 1,
+        "points": [
+          {
             "x": 3,
             "y": 0
           },
@@ -53,7 +53,7 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 0
           }
         ],
-        "capacity": 41
+        "capacity": 26
       }
     ],
     "passengers": {
@@ -65,73 +65,68 @@ export const PREMADE_LEVELS: Level[] = [
           -1,
           -1,
           -1,
-          0,
-          0,
+          -1,
+          1,
+          1,
           -1
         ],
         [
           0,
-          4,
-          4,
+          0,
+          0,
           0,
           -1,
-          0,
-          0,
-          0,
-          0
+          -1,
+          1,
+          1,
+          1,
+          1
         ],
         [
           0,
-          4,
           0,
           0,
           0,
           0,
-          0,
-          0,
-          0
+          1,
+          1,
+          1,
+          1,
+          1
         ],
         [
           0,
-          4,
           0,
           0,
           0,
           0,
-          0,
-          0,
-          0
+          1,
+          1,
+          1,
+          1,
+          1
         ],
         [
           -1,
           0,
-          4,
           0,
           0,
           0,
-          0,
-          0,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          0,
-          0,
-          0,
-          0,
-          0,
-          -1,
+          1,
+          1,
+          1,
+          1,
           -1
         ],
         [
           -1,
           -1,
-          -1,
           0,
           0,
           0,
-          -1,
+          1,
+          1,
+          1,
           -1,
           -1
         ],
@@ -139,8 +134,21 @@ export const PREMADE_LEVELS: Level[] = [
           -1,
           -1,
           -1,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
           -1,
           0,
+          1,
           -1,
           -1,
           -1,
@@ -17975,10 +17983,6 @@ export const PREMADE_LEVELS: Level[] = [
         "color": 5,
         "points": [
           {
-            "x": 5,
-            "y": 7
-          },
-          {
             "x": 4,
             "y": 7
           },
@@ -17992,7 +17996,7 @@ export const PREMADE_LEVELS: Level[] = [
           },
           {
             "x": 5,
-            "y": 6
+            "y": 7
           }
         ],
         "capacity": 10
@@ -18002,10 +18006,6 @@ export const PREMADE_LEVELS: Level[] = [
         "color": 4,
         "points": [
           {
-            "x": 6,
-            "y": 7
-          },
-          {
             "x": 7,
             "y": 7
           },
@@ -18019,7 +18019,7 @@ export const PREMADE_LEVELS: Level[] = [
           },
           {
             "x": 6,
-            "y": 6
+            "y": 7
           }
         ],
         "capacity": 16
@@ -21576,7 +21576,6 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "isDoubleHeaded": true,
         "capacity": 21
       },
       {
@@ -21592,7 +21591,6 @@ export const PREMADE_LEVELS: Level[] = [
             "y": 2
           }
         ],
-        "isDoubleHeaded": true,
         "capacity": 17
       },
       {

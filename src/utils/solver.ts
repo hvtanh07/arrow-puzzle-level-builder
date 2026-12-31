@@ -1,5 +1,5 @@
 import { Arrow, GridSize, SolvabilityResult } from '../types';
-import { analyzeArrowExit, buildBoardIndex, checkArrowOverlaps } from './geometry';
+import { analyzeArrowExit, buildBoardIndex, checkArrowOverlaps, getArrowOccupiedPoints } from './geometry';
 
 export function solveLevel(arrows: Arrow[], gridSize: GridSize): SolvabilityResult {
   if (arrows.length === 0) {
@@ -46,6 +46,22 @@ export function solveLevel(arrows: Arrow[], gridSize: GridSize): SolvabilityResu
           message: `Invalid Level: Arrow "${arrow.id}" contains non-orthogonal (diagonal) segments or duplicate points.`,
         };
       }
+    }
+  }
+
+  // 0b. Dual-Head trains: the game splits them into two halves of at least 2 cells each,
+  // so a Dual-Head train needs at least 4 cells or the game rejects the level.
+  for (const arrow of arrows) {
+    if (arrow.isDoubleHeaded && getArrowOccupiedPoints(arrow).length < 4) {
+      return {
+        isSolvable: false,
+        hasOverlaps: false,
+        overlaps: [],
+        stepOrder: [],
+        deadlockedArrowIds: [arrow.id],
+        blockingGraph: {},
+        message: `Invalid Level: Dual-Head arrow "${arrow.id}" must be at least 4 cells long.`,
+      };
     }
   }
 
